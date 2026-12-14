@@ -1,0 +1,154 @@
+{
+  "plan_id": "A-19102026-1530",
+  "run_id": "19102026-1530",
+  "member": "A",
+  "experiment_id": "E2a",
+  "created_at_et": "2026-10-19T15:31:16-04:00",
+  "status": "submitted",
+  "strategy": "rotation",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 97999.32,
+  "cash": 2125.23,
+  "orders": [],
+  "skipped": [
+    {
+      "symbol": "PLTR",
+      "action": "TRIM",
+      "why": "anti-churn: bought today, minimum hold 1 day"
+    },
+    {
+      "symbol": "RVTY",
+      "action": "TRIM",
+      "why": "anti-churn: bought today, minimum hold 1 day"
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "why": "already near target ($17,408 of $17,640)"
+    },
+    {
+      "symbol": "V",
+      "action": "BUY",
+      "why": "already near target ($17,347 of $17,640)"
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "why": "not enough cash (available $165)"
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "why": "already near target ($17,745 of $17,640)"
+    },
+    {
+      "symbol": "MSFT",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    }
+  ],
+  "risk_notes": [
+    "rotation targets (top 5): VEEV, MPC, V, TEAM, MSFT"
+  ],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "ANTI-CHURN bought today -> HOLD (was TRIM: Neutral composite and risk\u2011off regime suggest reducing exposure to this high\u2011beta stock.)"
+    },
+    {
+      "symbol": "HPE",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Weak negative composite; no position and no reason to add in a risk\u2011off market."
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Negative composite and caution flag; stay out while markets are risk\u2011averse."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "ANTI-CHURN bought today -> HOLD (was TRIM: Neutral composite despite strong trend; cut half to limit high\u2011beta risk.)"
+    },
+    {
+      "symbol": "MSFT",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 5, score +0.42, composite +0.52, in top 5 (PM said HOLD: Composite still positive but earnings upcoming; keep existing small position.)"
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 4, score +0.69, composite +0.72, in top 5 (PM said HOLD: Strong composite and trend outweigh the caution flag; retain full position.)"
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 2, score +0.79, composite +0.78, in top 5 (PM said HOLD: High composite and solid trend make this a core holding in a down market.)"
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 1, score +0.93, composite +0.89, in top 5 (PM said HOLD: Top composite and strong momentum; keep despite being slightly stretched.)"
+    },
+    {
+      "symbol": "TMO",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Moderate composite but earnings risk and risk\u2011off stance keep us from adding."
+    },
+    {
+      "symbol": "V",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 3, score +0.69, composite +0.85, in top 5 (PM said HOLD: High composite and trend; maintain position despite upcoming earnings.)"
+    },
+    {
+      "symbol": "NDSN",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite; no reason to initiate a position in a defensive environment."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "VETO due earnings tomorrow; stay out and avoid new exposure."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [
+      "MPC",
+      "NDSN",
+      "PLTR",
+      "RVTY",
+      "SCCO",
+      "TEAM",
+      "V",
+      "VEEV"
+    ],
+    "sold": [
+      "MSFT",
+      "TMO"
+    ]
+  },
+  "built_by": "risk_manager_agent"
+}

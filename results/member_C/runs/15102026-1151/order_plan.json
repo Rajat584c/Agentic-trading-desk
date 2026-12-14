@@ -1,0 +1,180 @@
+{
+  "plan_id": "C-15102026-1151",
+  "run_id": "15102026-1151",
+  "member": "C",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-15T11:52:21-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 98838.57,
+  "cash": 47791.52,
+  "orders": [
+    {
+      "symbol": "ZS",
+      "side": "sell",
+      "qty": 9,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 216.9,
+      "est_value": 1952.1,
+      "conviction": 0.5,
+      "composite": 0.538,
+      "sentiment": "no news",
+      "reason": "Moderate composite but current loss and weakening momentum suggest trimming half.",
+      "client_order_id": "C-15102026-1151-ZS-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "323c25bc-aa68-49a5-8eda-54e1e1c5b25c"
+    },
+    {
+      "symbol": "PSX",
+      "side": "buy",
+      "qty": 5,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 292.77,
+      "est_value": 1463.85,
+      "conviction": 0.9,
+      "composite": 0.829,
+      "sentiment": "no news",
+      "reason": "High composite and solid trend; we increase exposure.",
+      "client_order_id": "C-15102026-1151-PSX-buy",
+      "status": "pending_new",
+      "stop_loss": 276.51,
+      "take_profit": 325.3,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "6d5283fd-d292-42c8-888d-52f0e69ceabc"
+    },
+    {
+      "symbol": "XOM",
+      "side": "buy",
+      "qty": 48,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 175.0,
+      "est_value": 8400.0,
+      "conviction": 0.9,
+      "composite": 0.807,
+      "sentiment": "positive",
+      "reason": "Strong composite, trend and momentum in a bullish market; we initiate a sizable position.",
+      "client_order_id": "C-15102026-1151-XOM-buy",
+      "status": "pending_new",
+      "stop_loss": 168.25,
+      "take_profit": 188.51,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "16d2133f-bd5e-41b4-88b8-3170154d6fcb"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "why": "already near target ($7,972 of $8,451)"
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "why": "already near target ($9,928 of $9,489)"
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "why": "already near target ($7,173 of $6,672)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite and trend are strongly negative, so no exposure is warranted."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and trend outweigh any upside, so we stay out."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and upcoming earnings create uncertainty; we wait."
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite just above 0.3 with positive trend; we add to the existing position."
+    },
+    {
+      "symbol": "ZS",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Moderate composite but current loss and weakening momentum suggest trimming half."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite and no catalyst; we remain flat."
+    },
+    {
+      "symbol": "XOM",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Strong composite, trend and momentum in a bullish market; we initiate a sizable position."
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "High composite and solid trend; we increase exposure."
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Solid trend and decent composite support a modest addition."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive fundamentals but earnings caution; we hold current stake."
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top\u2011ranked composite and momentum; we add aggressively."
+    },
+    {
+      "symbol": "MET",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite modest but trend weakening and current loss; we hold."
+    }
+  ],
+  "summary": {
+    "buys": 2,
+    "sells": 1,
+    "buy_value": 9863.85,
+    "sell_value": 1952.1
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-15T11:52:43-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

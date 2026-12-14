@@ -1,0 +1,166 @@
+{
+  "plan_id": "A-16102026-1530",
+  "run_id": "16102026-1530",
+  "member": "A",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-16T15:31:15-04:00",
+  "status": "submitted",
+  "regime": "neutral",
+  "size_multiplier": 1.0,
+  "equity": 97636.03,
+  "cash": 53506.89,
+  "orders": [
+    {
+      "symbol": "MSFT",
+      "side": "sell",
+      "qty": 6,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 526.21,
+      "est_value": 3157.26,
+      "conviction": 0.5,
+      "composite": 0.474,
+      "sentiment": "neutral",
+      "reason": "Decent composite but earnings within 3 days warrant reducing exposure.",
+      "client_order_id": "A-16102026-1530-MSFT-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "fc622690-2dab-4f99-a8af-3f928011ee3b"
+    },
+    {
+      "symbol": "TMO",
+      "side": "sell",
+      "qty": 4,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 688.02,
+      "est_value": 2752.08,
+      "conviction": 0.5,
+      "composite": 0.678,
+      "sentiment": "no news",
+      "reason": "Good composite but upcoming earnings call suggests scaling back.",
+      "client_order_id": "A-16102026-1530-TMO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "f876fea0-12d3-4709-9e36-cf51a28fa0ea"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "NDSN",
+      "action": "TRIM",
+      "why": "no position to sell"
+    },
+    {
+      "symbol": "SCCO",
+      "action": "SELL",
+      "why": "no position to sell"
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "why": "already near target ($8,582 of $6,590)"
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "why": "already near target ($7,444 of $6,224)"
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "why": "already near target ($9,279 of $7,811)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite 0.23 is below the buy threshold and momentum is weak, so no new position."
+    },
+    {
+      "symbol": "HPE",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and trend indicate no upside for a new or larger position."
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Both composite and trend are negative, making it unattractive."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Solid composite (0.48) and strong uptrend justify adding to the existing long position."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Decent composite but earnings within 3 days warrant reducing exposure."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "High composite and positive trend make it a strong winner to add to."
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Top-ranked composite and perfect trend merit increasing the position."
+    },
+    {
+      "symbol": "VEEV",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Very high composite but RSI overbought suggests pausing new buys."
+    },
+    {
+      "symbol": "TMO",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Good composite but upcoming earnings call suggests scaling back."
+    },
+    {
+      "symbol": "V",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Strong composite but RSI above 70 signals caution on further buying."
+    },
+    {
+      "symbol": "NDSN",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Weak composite and near-zero trend suggest reducing the short exposure."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "SELL",
+      "conviction": 0.7,
+      "reason": "Low composite, weak trend and earnings risk justify closing the short position."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 2,
+    "buy_value": 0,
+    "sell_value": 5909.34
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-16T15:31:36-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

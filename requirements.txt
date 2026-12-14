@@ -1,0 +1,17 @@
+# Tested together on Python 3.12/3.13 (Oct 2026). Pinned where APIs change fast.
+crewai==1.15.27
+crewai-tools[mcp]==1.15.27
+mcp==1.28.1
+alpaca-py==0.44.0
+apscheduler==3.11.3
+streamlit==1.65.0
+vaderSentiment==3.3.2
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.9
+pyyaml>=6.0
+python-dotenv>=1.0
+requests>=2.31
+openpyxl>=3.1
+tabulate>=0.9
+pytest>=8.0

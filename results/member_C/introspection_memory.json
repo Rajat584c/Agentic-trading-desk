@@ -1,0 +1,166 @@
+[
+  {
+    "run_id": "26102026-1151",
+    "at_et": "2026-10-26T12:06:44-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "EMR had 6 closed trades, 0 wins and a $-416 loss, plus 2 early sells that missed up to +2.9% \u2013 avoid adding new money.",
+      "ZS recorded 5 consecutive losing trades (0 wins, $-306) and an early sell that missed a +22.7% rally \u2013 protect the current profit and do not add more.",
+      "DELL, FCX, MET and KEYS each have a single losing closed trade (losses of $-882, $-340, $-249, $-223) and are flagged CAUTION \u2013 halve any new position size.",
+      "A and PSX show early\u2011sell habits (1 early sell each, missing +2.3% and +3.7% moves) while holding modest profits \u2013 keep the positions and avoid premature exits."
+    ],
+    "avoid": [
+      "EMR",
+      "ZS"
+    ],
+    "caution": [
+      "DELL",
+      "FCX",
+      "KEYS",
+      "MET",
+      "PSX"
+    ],
+    "hold": [
+      "A",
+      "EMR",
+      "PSX",
+      "ZS"
+    ]
+  },
+  {
+    "run_id": "26102026-1240",
+    "at_et": "2026-10-26T12:40:15-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "EMR logged 6 closed trades, all losses, and 2 early exits that missed up to +3% \u2013 do not add new money.",
+      "ZS recorded 5 consecutive losing trades and an early sell that missed a 22.8% rally \u2013 protect current profit and avoid more exposure.",
+      "DELL, FCX, KEYS and MET each have a single losing trade (1 loss) \u2013 halve any new position size.",
+      "A\u2019s sole trade lost 1.1% and an early sell later missed a 2% rise \u2013 keep the position and avoid premature exits."
+    ],
+    "avoid": [
+      "EMR",
+      "ZS"
+    ],
+    "caution": [
+      "DELL",
+      "FCX",
+      "KEYS",
+      "MET",
+      "PSX"
+    ],
+    "hold": [
+      "A",
+      "EMR",
+      "PSX",
+      "ZS"
+    ]
+  },
+  {
+    "run_id": "26102026-1540",
+    "at_et": "2026-10-26T15:40:14-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "Lesson 1: EMR logged 6 closed trades with 0 wins and a $\u2011416 loss \u2013 avoid adding new money.",
+      "Lesson 2: ZS recorded 5 losing trades and missed a 22.7% rally after an early exit \u2013 protect profit, no new buys.",
+      "Lesson 3: DELL, FCX, KEYS and MET each have only 1 loss \u2013 new positions should be limited to half size.",
+      "Lesson 4: XOM achieved 5 wins with no early sells \u2013 it can continue receiving full allocation."
+    ],
+    "avoid": [
+      "EMR",
+      "ZS"
+    ],
+    "caution": [
+      "DELL",
+      "FCX",
+      "KEYS",
+      "MET",
+      "PSX"
+    ],
+    "hold": [
+      "EMR",
+      "PSX",
+      "ZS"
+    ]
+  },
+  {
+    "run_id": "27102026-1010",
+    "at_et": "2026-10-27T10:10:14-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "Lesson 2: EMR's six closed trades (0 wins, $\u2011416 loss) and two early exits that missed up to +3% mean no new money should be added.",
+      "Lesson 9: ZS's six trades (1 win, $\u2011268 loss) and an early exit that missed a +22% rally require protecting the profit and avoiding further buys.",
+      "Lesson 1: DELL, FCX, KEYS and MET each have only one losing trade; new positions in these should be limited to half size.",
+      "Lesson 10: XOM's five consecutive winning trades with no early exits justify keeping full allocation."
+    ],
+    "avoid": [
+      "EMR",
+      "ZS"
+    ],
+    "caution": [
+      "DELL",
+      "FCX",
+      "KEYS",
+      "MET",
+      "PSX"
+    ],
+    "hold": [
+      "A",
+      "EMR",
+      "ZS"
+    ]
+  },
+  {
+    "run_id": "27102026-1240",
+    "at_et": "2026-10-27T12:40:15-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "Lesson 2: EMR\u2019s six closed losing trades and two premature exits that missed up\u2011to\u2011+4.5% gains mean no new capital should be added.",
+      "Lesson 9: ZS\u2019s early exit that missed a +22.8% rally, despite a modest win, requires protecting the current profit and avoiding fresh buys.",
+      "Lesson 1/3/5/6: DELL, FCX, KEYS and MET each have a single loss; new positions in these should be capped at half the normal size.",
+      "Lesson 10: XOM\u2019s five consecutive wins with zero early sells support keeping its full allocation."
+    ],
+    "avoid": [
+      "EMR",
+      "ZS"
+    ],
+    "caution": [
+      "DELL",
+      "FCX",
+      "KEYS",
+      "MET",
+      "PSX"
+    ],
+    "hold": [
+      "A",
+      "EMR",
+      "ZS"
+    ]
+  },
+  {
+    "run_id": "27102026-1540",
+    "at_et": "2026-10-27T15:40:15-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "Lesson 2: EMR\u2019s six losing trades and two premature exits mean no new capital should be allocated.",
+      "Lesson 9: ZS\u2019s early exit missed a >20% rally; protect existing profit and stop fresh buys.",
+      "Lesson 1: DELL, FCX, KEYS and MET each have only a single loss; limit new positions to half the usual size.",
+      "Lesson 10: XOM\u2019s five straight wins with zero early sells support keeping its full allocation."
+    ],
+    "avoid": [
+      "EMR",
+      "ZS"
+    ],
+    "caution": [
+      "DELL",
+      "FCX",
+      "KEYS",
+      "MET",
+      "PSX"
+    ],
+    "hold": [
+      "A",
+      "EMR",
+      "ZS"
+    ]
+  }
+]

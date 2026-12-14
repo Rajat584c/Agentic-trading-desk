@@ -1,0 +1,107 @@
+[
+  {
+    "run_id": "26102026-1230",
+    "at_et": "2026-10-26T12:30:16-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "Lesson 1 \u2013 PLTR logged 3 closed trades, all losses ($-1,370), so further allocation should be avoided.",
+      "Lesson 2 \u2013 MPC logged 3 closed trades, all losses ($-553), placing it on the avoid list.",
+      "Lesson 3 \u2013 HPE\u2019s sole closed trade was a loss of $-763 and its current position is only modestly up (4.8%); new buys should be limited.",
+      "Lesson 4 \u2013 Member A\u2019s experiment series shows a net negative return (-2.20% in E1), underscoring the need for tighter risk on new ideas."
+    ],
+    "avoid": [
+      "MPC",
+      "PLTR"
+    ],
+    "caution": [
+      "HPE",
+      "MSFT",
+      "SCCO"
+    ],
+    "hold": []
+  },
+  {
+    "run_id": "26102026-1530",
+    "at_et": "2026-10-26T15:30:15-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "Three consecutive PLTR trades (3 closed, total -$1,370) confirm that no new money should be allocated to PLTR.",
+      "MPC also recorded 3 closed trades, all losses (total -$553), reinforcing its avoid status.",
+      "HPE's single closed loss of $-763 (1 loss) and only modest unrealized gain suggest new buys should be limited to half size.",
+      "MSFT suffered 3 straight losing trades (3 losses, total -$223), indicating a need to cut new exposure in half."
+    ],
+    "avoid": [
+      "MPC",
+      "PLTR"
+    ],
+    "caution": [
+      "HPE",
+      "MSFT",
+      "SCCO"
+    ],
+    "hold": []
+  },
+  {
+    "run_id": "27102026-1000",
+    "at_et": "2026-10-27T10:00:18-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "Three PLTR trades all lost, totalling -$1,370, so no new allocation should be made.",
+      "MPC recorded three losing trades for a total loss of -$553, indicating it should be avoided.",
+      "HPE had one closed loss of -$763 and only a 7.2% unrealized gain, so any new buys should be limited to half size.",
+      "MSFT suffered three straight losses (-$223); new exposure should be reduced by half."
+    ],
+    "avoid": [
+      "MPC",
+      "PLTR"
+    ],
+    "caution": [
+      "HPE",
+      "MSFT",
+      "SCCO"
+    ],
+    "hold": []
+  },
+  {
+    "run_id": "27102026-1230",
+    "at_et": "2026-10-27T12:30:16-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "Lesson 1 \u2013 PLTR recorded 3 closed trades, all losses totaling $\u20111,370, so no new capital should be allocated.",
+      "Lesson 2 \u2013 MPC also logged 3 closed trades with a combined loss of $\u2011553, confirming it belongs on the avoid list.",
+      "Lesson 3 \u2013 HPE has 1 closed loss of $\u2011763 and an 8.8% unrealised gain; new purchases should be limited to half the usual size.",
+      "Lesson 4 \u2013 MSFT suffered 3 consecutive losing trades (\u2011$223 total), indicating new exposure should be reduced by half."
+    ],
+    "avoid": [
+      "MPC",
+      "PLTR"
+    ],
+    "caution": [
+      "HPE",
+      "MSFT",
+      "SCCO"
+    ],
+    "hold": []
+  },
+  {
+    "run_id": "27102026-1530",
+    "at_et": "2026-10-27T15:30:16-04:00",
+    "source": "agent+rules",
+    "lessons": [
+      "Lesson 1 (PLTR): Three consecutive losing trades totalling $\u20111,370 confirm PLTR should receive no new capital.",
+      "Lesson 2 (MPC): All three closed trades were losses (\u2011$553 total), so MPC belongs on the avoid list.",
+      "Lesson 3 (HPE): One closed loss of $\u2011763 with an 8% unrealised gain means any new HPE buys should be limited to half size.",
+      "Lesson 4 (MSFT): Three straight losses (\u2011$223 total) indicate new MSFT exposure should be cut by half."
+    ],
+    "avoid": [
+      "MPC",
+      "PLTR"
+    ],
+    "caution": [
+      "HPE",
+      "MSFT",
+      "SCCO"
+    ],
+    "hold": []
+  }
+]

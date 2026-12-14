@@ -1,0 +1,42 @@
+# ---------------------------------------------------------------
+# One block per group member. Each member trades a separate Alpaca
+# paper account with their own keys (set in .env).
+# 'overrides' lets one member run a different experiment config
+# in the same window, e.g. different weights or LLM.
+# ---------------------------------------------------------------
+
+A:
+  name: Member A
+  alpaca_key_env: ALPACA_KEY_A
+  alpaca_secret_env: ALPACA_SECRET_A
+  high_beta: [PLTR, HPE, LITE, RVTY]
+  general: [MSFT, TEAM, MPC, VEEV, TMO, V, NDSN, SCCO]
+  overrides:                 # E2a (19-21 Oct): concentrated relative-strength rotation
+    strategy:
+      mode: rotation
+      top_n: 5
+      target_weight: 0.18
+    risk:
+      max_position_pct: 0.20
+    regime:                  # leaders are bought on strength, so size is cut less in a bear tape
+      multipliers: {bull: 1.1, neutral: 1.0, bear: 0.8}
+
+B:
+  name: Member B
+  alpaca_key_env: ALPACA_KEY_B
+  alpaca_secret_env: ALPACA_SECRET_B
+  high_beta: [AMD, ANET, ZBRA, CRL]
+  general: [SNOW, NTAP, VLO, NTRA, MTD, RGA, EXPD, SN]
+  overrides:                 # E2b (19-21 Oct): long/short, shorts the weakest names when risk-off
+    strategy:
+      mode: long_short
+      max_shorts: 3
+      short_weight: 0.08
+
+C:
+  name: Member C
+  alpaca_key_env: ALPACA_KEY_C
+  alpaca_secret_env: ALPACA_SECRET_C
+  high_beta: [DELL, KEYS, FCX, EMR]
+  general: [ZS, CRWD, XOM, PSX, A, ABBV, MCK, MET]
+  overrides: {}              # E2c (19-21 Oct): control, standard strategy with the E2 fixes only

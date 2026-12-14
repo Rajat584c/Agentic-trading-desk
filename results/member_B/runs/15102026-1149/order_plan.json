@@ -1,0 +1,256 @@
+{
+  "plan_id": "B-15102026-1149",
+  "run_id": "15102026-1149",
+  "member": "B",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-15T11:50:46-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 98758.47,
+  "cash": 52114.3,
+  "orders": [
+    {
+      "symbol": "VLO",
+      "side": "sell",
+      "qty": 4,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 445.9,
+      "est_value": 1783.6,
+      "conviction": 0.6,
+      "composite": 0.749,
+      "sentiment": "no news",
+      "reason": "High beta, stretched return and upcoming earnings prompt reducing exposure.",
+      "client_order_id": "B-15102026-1149-VLO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "3aeef5e3-8671-4502-a7f2-9644afa64999"
+    },
+    {
+      "symbol": "MTD",
+      "side": "sell",
+      "qty": 2,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 1632.97,
+      "est_value": 3265.94,
+      "conviction": 0.6,
+      "composite": 0.787,
+      "sentiment": "no news",
+      "reason": "Strong trend but RSI at 75 and earnings looming indicate taking profits.",
+      "client_order_id": "B-15102026-1149-MTD-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "dd5da47e-3366-44f5-a23e-5d72bbfa0265"
+    },
+    {
+      "symbol": "RGA",
+      "side": "buy",
+      "qty": 3,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 263.39,
+      "est_value": 790.17,
+      "conviction": 0.9,
+      "composite": 0.799,
+      "sentiment": "neutral",
+      "reason": "Top composite and robust trend merit increasing the position.",
+      "client_order_id": "B-15102026-1149-RGA-buy",
+      "status": "pending_new",
+      "stop_loss": 254.58,
+      "take_profit": 281.02,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "b5a3c854-f3d6-4d90-9746-7afb01982ef3"
+    },
+    {
+      "symbol": "SN",
+      "side": "buy",
+      "qty": 6,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 192.84,
+      "est_value": 1157.04,
+      "conviction": 0.8,
+      "composite": 0.711,
+      "sentiment": "no news",
+      "reason": "Strong trend and solid composite support expanding the position.",
+      "client_order_id": "B-15102026-1149-SN-buy",
+      "status": "pending_new",
+      "stop_loss": 182.04,
+      "take_profit": 214.43,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "33293d02-831a-44ac-b887-9b9e8bc7bd83"
+    },
+    {
+      "symbol": "CRL",
+      "side": "buy",
+      "qty": 17,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 305.81,
+      "est_value": 5198.77,
+      "conviction": 0.7,
+      "composite": 0.602,
+      "sentiment": "no news",
+      "reason": "Solid composite and strong trend justify adding to the existing position.",
+      "client_order_id": "B-15102026-1149-CRL-buy",
+      "status": "pending_new",
+      "stop_loss": 284.98,
+      "take_profit": 347.48,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "c83b67e3-78e1-4f30-92ae-684168b313aa"
+    },
+    {
+      "symbol": "ZBRA",
+      "side": "buy",
+      "qty": 12,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 374.23,
+      "est_value": 4490.76,
+      "conviction": 0.6,
+      "composite": 0.407,
+      "sentiment": "positive",
+      "reason": "Positive composite, bullish sentiment and still room for upside in a risk\u2011on market.",
+      "client_order_id": "B-15102026-1149-ZBRA-buy",
+      "status": "pending_new",
+      "stop_loss": 356.11,
+      "take_profit": 410.47,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "265d13e7-eb35-4fb7-b159-da5b4074d78a"
+    },
+    {
+      "symbol": "NTAP",
+      "side": "buy",
+      "qty": 30,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 216.41,
+      "est_value": 6492.3,
+      "conviction": 0.5,
+      "composite": 0.387,
+      "sentiment": "no news",
+      "reason": "Modest positive composite and acceptable trend support a small addition.",
+      "client_order_id": "B-15102026-1149-NTAP-buy",
+      "status": "pending_new",
+      "stop_loss": 199.12,
+      "take_profit": 250.99,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "351ca77a-4f8f-456e-8030-586a55fee2a7"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "why": "already near target ($6,665 of $6,666)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and weak trend make it unattractive despite positive sentiment."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and downtrend suggest staying out."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Positive composite, bullish sentiment and still room for upside in a risk\u2011on market."
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Solid composite and strong trend justify adding to the existing position."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and weak momentum warrant no new exposure."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Modest positive composite and acceptable trend support a small addition."
+    },
+    {
+      "symbol": "VLO",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "High beta, stretched return and upcoming earnings prompt reducing exposure."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Weak momentum but positive composite suggests maintaining the current stake."
+    },
+    {
+      "symbol": "MTD",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Strong trend but RSI at 75 and earnings looming indicate taking profits."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top composite and robust trend merit increasing the position."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Positive composite and neutral trend justify a modest addition."
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Strong trend and solid composite support expanding the position."
+    }
+  ],
+  "summary": {
+    "buys": 5,
+    "sells": 2,
+    "buy_value": 18129.04,
+    "sell_value": 5049.54
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-15T11:51:00-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

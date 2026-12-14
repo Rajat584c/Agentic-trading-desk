@@ -1,0 +1,135 @@
+{
+  "plan_id": "C-20102026-1540",
+  "run_id": "20102026-1540",
+  "member": "C",
+  "experiment_id": "E2c",
+  "created_at_et": "2026-10-20T15:41:13-04:00",
+  "status": "submitted",
+  "strategy": "standard",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 98918.41,
+  "cash": 72336.93,
+  "orders": [
+    {
+      "symbol": "MCK",
+      "side": "sell",
+      "qty": 1,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 1023.89,
+      "est_value": 1023.89,
+      "conviction": 0.6,
+      "composite": 0.9,
+      "sentiment": "neutral",
+      "reason": "Overbought RSI (78) and strong run; trimming half locks gains while staying invested.",
+      "client_order_id": "C-20102026-1540-MCK-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "f64b8b8e-d21f-4230-ab72-b867fdf2e963"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Composite is strongly negative and the stock is high\u2011beta, unsuitable for a risk\u2011off environment."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Weak composite and negative trend make it unattractive in the current risk\u2011off regime."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Negative composite and upcoming earnings create caution; no position to adjust."
+    },
+    {
+      "symbol": "EMR",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Composite is low (0.27) and the stock is weak; we avoid adding exposure now."
+    },
+    {
+      "symbol": "ZS",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Modest positive composite (0.39) and defensive profile justify keeping the existing small stake."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Weak composite and negative momentum; no position to manage."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Strong composite but earnings caution and risk\u2011off bias lead us to maintain the current exposure."
+    },
+    {
+      "symbol": "PSX",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Solid composite (0.67) and defensive nature merit keeping the position."
+    },
+    {
+      "symbol": "A",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Modest composite (0.48) with limited upside; we retain the position without adding."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "High composite (0.80) but upcoming earnings suggest a cautious hold."
+    },
+    {
+      "symbol": "MCK",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Overbought RSI (78) and strong run; trimming half locks gains while staying invested."
+    },
+    {
+      "symbol": "MET",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Decent composite (0.61) and defensive profile support keeping the current stake."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 1,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 1023.89
+  },
+  "traded_today": {
+    "bought": [
+      "ABBV"
+    ],
+    "sold": [
+      "MCK",
+      "PSX",
+      "XOM",
+      "ZS"
+    ]
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-20T15:41:30-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

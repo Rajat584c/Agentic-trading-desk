@@ -1,0 +1,196 @@
+{
+  "plan_id": "A-13102026-1530",
+  "run_id": "13102026-1530",
+  "member": "A",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-13T15:31:13-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 99776.92,
+  "cash": 14344.23,
+  "orders": [
+    {
+      "symbol": "TEAM",
+      "side": "sell",
+      "qty": 18,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 208.84,
+      "est_value": 3759.12,
+      "conviction": 0.5,
+      "composite": 0.767,
+      "sentiment": "negative",
+      "reason": "Negative sentiment and modest momentum justify selling half to lock in gains.",
+      "client_order_id": "A-13102026-1530-TEAM-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "d0693ac6-ab11-4d33-805e-74e5a34cf76c"
+    },
+    {
+      "symbol": "TMO",
+      "side": "sell",
+      "qty": 9,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 661.53,
+      "est_value": 5953.81,
+      "conviction": 0.7,
+      "composite": 0.331,
+      "sentiment": "positive",
+      "reason": "Weak composite, low momentum and earnings risk call for a full exit.",
+      "client_order_id": "A-13102026-1530-TMO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "866b2b34-0ad3-4b02-b0d0-23871735c10f"
+    },
+    {
+      "symbol": "NDSN",
+      "side": "sell",
+      "qty": 19,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 329.56,
+      "est_value": 6261.64,
+      "conviction": 0.6,
+      "composite": 0.415,
+      "sentiment": "no news",
+      "reason": "Technical view flags it as weak; exiting removes exposure to a marginal performer.",
+      "client_order_id": "A-13102026-1530-NDSN-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "9eb6b63a-b5b5-40e0-a5ba-b1b68ec38548"
+    },
+    {
+      "symbol": "SCCO",
+      "side": "sell",
+      "qty": 30,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 206.55,
+      "est_value": 6196.5,
+      "conviction": 0.6,
+      "composite": 0.398,
+      "sentiment": "no news",
+      "reason": "Weak composite and trend warrant a full exit to free capital for stronger bets.",
+      "client_order_id": "A-13102026-1530-SCCO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "bcb0cf3d-5361-4b53-847a-30a373eb92c1"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "why": "already near target ($8,506 of $8,531)"
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "why": "already near target ($7,854 of $8,082)"
+    },
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "why": "already near target ($10,617 of $10,776)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Composite 0.83, strong trend and high\u2011beta momentum make it a top pick in a risk\u2011on market."
+    },
+    {
+      "symbol": "HPE",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Moderate composite and high\u2011beta exposure justify keeping the position but not expanding it."
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Very weak composite and momentum suggest no new exposure despite the high\u2011beta label."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Composite 0.58 and strong trend keep it in the portfolio, but low momentum limits additional size."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Strong fundamentals but upcoming earnings warrant a wait\u2011and\u2011see stance."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Negative sentiment and modest momentum justify selling half to lock in gains."
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Highest composite (0.89) with robust trend makes it a prime addition in the bullish regime."
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Strong composite and momentum support expanding the position."
+    },
+    {
+      "symbol": "TMO",
+      "action": "SELL",
+      "conviction": 0.7,
+      "reason": "Weak composite, low momentum and earnings risk call for a full exit."
+    },
+    {
+      "symbol": "V",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Neutral composite and earnings caution suggest staying flat for now."
+    },
+    {
+      "symbol": "NDSN",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Technical view flags it as weak; exiting removes exposure to a marginal performer."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Weak composite and trend warrant a full exit to free capital for stronger bets."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 4,
+    "buy_value": 0,
+    "sell_value": 22171.07
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-13T15:31:35-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

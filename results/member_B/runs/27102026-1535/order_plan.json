@@ -1,0 +1,187 @@
+{
+  "plan_id": "B-27102026-1535",
+  "run_id": "27102026-1535",
+  "member": "B",
+  "experiment_id": "E3",
+  "created_at_et": "2026-10-27T15:36:22-04:00",
+  "status": "submitted",
+  "introspection": {
+    "avoid": [
+      "AMD",
+      "NTAP",
+      "NTRA",
+      "SNOW",
+      "ZBRA"
+    ],
+    "caution": [
+      "RGA",
+      "VLO"
+    ],
+    "hold": [
+      "CRL",
+      "SN"
+    ],
+    "risk_manager_vetoes": [
+      "NTAP",
+      "ZBRA"
+    ]
+  },
+  "strategy": "bounce",
+  "regime": "neutral",
+  "risk_off": false,
+  "size_multiplier": 1.0,
+  "equity": 101805.71,
+  "cash": 7677.04,
+  "orders": [
+    {
+      "symbol": "SN",
+      "side": "buy",
+      "qty": 3,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 196.62,
+      "est_value": 589.86,
+      "conviction": 1.0,
+      "composite": 0.596,
+      "sentiment": "neutral",
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Strong trend and solid composite, keep current holding.)",
+      "client_order_id": "B-27102026-1535-SN-buy",
+      "status": "pending_new",
+      "stop_loss": 188.76,
+      "take_profit": 219.71,
+      "rule_notes": [
+        "bounce target 12.5% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "9c6b5b6e-f135-4b26-bc6a-c2de7eb18a25"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "why": "already near target ($12,476 of $12,726)"
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "why": "introspection AVOID: repeated losses in our record, no new money"
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    },
+    {
+      "symbol": "SNOW",
+      "action": "BUY",
+      "why": "introspection AVOID: repeated losses in our record, no new money"
+    },
+    {
+      "symbol": "AMD",
+      "action": "BUY",
+      "why": "introspection AVOID: repeated losses in our record, no new money"
+    },
+    {
+      "symbol": "ANET",
+      "action": "BUY",
+      "why": "already near target ($16,039 of $15,271)"
+    }
+  ],
+  "risk_notes": [
+    "bounce basket: AMD, ANET, NTRA, SNOW; leaders: SN, CRL, RGA"
+  ],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said TRIM: Held position is weak with negative 20\u2011day return and low composite, so reduce exposure.)"
+    },
+    {
+      "symbol": "ANET",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Composite below -0.2 and trend negative, cut loss.)"
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "STRATEGY bounce: not in the final basket (PM said BUY: Composite 0.39 and positive trend meet buy criteria.)"
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said TRIM: High composite but stretched RSI and upcoming earnings, take partial profit.)"
+    },
+    {
+      "symbol": "SNOW",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said TRIM: Weak composite and negative trend, reduce position.)"
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "STRATEGY bounce: not in the final basket (PM said BUY: Composite just above threshold with solid trend, add exposure.)"
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Negative composite and earnings risk, no position to hold."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Solid composite and trend, keep existing position.)"
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "VETO due to earnings risk, avoid new exposure."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Positive composite and trend, maintain position.)"
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "STRATEGY bounce: not in the final basket (PM said BUY: Composite 0.57 and decent trend justify new position.)"
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Strong trend and solid composite, keep current holding.)"
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 589.86,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": [
+      "RGA"
+    ]
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-27T15:36:44-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

@@ -1,0 +1,154 @@
+{
+  "plan_id": "C-19102026-1540",
+  "run_id": "19102026-1540",
+  "member": "C",
+  "experiment_id": "E2c",
+  "created_at_et": "2026-10-19T15:41:10-04:00",
+  "status": "submitted",
+  "strategy": "standard",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 98786.87,
+  "cash": 62643.28,
+  "orders": [
+    {
+      "symbol": "MET",
+      "side": "sell",
+      "qty": 38,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 99.87,
+      "est_value": 3795.06,
+      "conviction": 0.6,
+      "composite": 0.477,
+      "sentiment": "no news",
+      "reason": "Weakening momentum despite positive composite, so reduce exposure.",
+      "client_order_id": "C-19102026-1540-MET-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "5e15b2e2-335c-4588-8f63-25c76e89f0dc"
+    },
+    {
+      "symbol": "ZS",
+      "side": "buy",
+      "qty": 26,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 212.92,
+      "est_value": 5535.92,
+      "conviction": 0.5,
+      "composite": 0.433,
+      "sentiment": "no news",
+      "reason": "Positive composite and trend make it a solid low\u2011beta addition in a selective portfolio.",
+      "client_order_id": "C-19102026-1540-ZS-buy",
+      "status": "pending_new",
+      "stop_loss": 202.27,
+      "take_profit": 244.86,
+      "rule_notes": [
+        "regime x1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "8cd787ed-aa4e-42d5-b6bf-e6902c175a8b"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and trend make it unsuitable in a risk\u2011off environment."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and downtrend, not a candidate for new exposure."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Near\u2011zero composite and earnings risk discourage buying now."
+    },
+    {
+      "symbol": "EMR",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Composite just above threshold but weak momentum and high beta suggest waiting."
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Positive composite and trend make it a solid low\u2011beta addition in a selective portfolio."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and weak momentum keep it out of the current list."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "Strong composite and trend; we keep the existing position but add no new size."
+    },
+    {
+      "symbol": "PSX",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "High composite and trend; maintain the current holding."
+    },
+    {
+      "symbol": "A",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Neutral composite with decent trend; keep the position unchanged."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Strong composite but upcoming earnings create caution; no new entry now."
+    },
+    {
+      "symbol": "MCK",
+      "action": "HOLD",
+      "conviction": 0.9,
+      "reason": "Top\u2011ranked composite and trend; retain the position."
+    },
+    {
+      "symbol": "MET",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Weakening momentum despite positive composite, so reduce exposure."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 1,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 5535.92,
+    "sell_value": 3795.06
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": [
+      "A",
+      "ABBV"
+    ]
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-19T15:41:13-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

@@ -1,0 +1,354 @@
+{
+  "plan_id": "B-23102026-1005",
+  "run_id": "23102026-1005",
+  "member": "B",
+  "experiment_id": "E3",
+  "created_at_et": "2026-10-23T10:06:39-04:00",
+  "status": "submitted",
+  "strategy": "bounce",
+  "regime": "bear",
+  "risk_off": true,
+  "size_multiplier": 0.6,
+  "equity": 97784.93,
+  "cash": 68068.6,
+  "orders": [
+    {
+      "symbol": "ZBRA",
+      "side": "sell",
+      "qty": 5,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "high_beta",
+      "est_price": 385.04,
+      "est_value": 1925.2,
+      "conviction": 1.0,
+      "composite": 0.428,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Low composite and weak momentum; not in the bounce basket, so exit the position.)",
+      "client_order_id": "B-23102026-1005-ZBRA-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "a53e559c-6065-4707-9833-42c356fcf3de"
+    },
+    {
+      "symbol": "VLO",
+      "side": "sell",
+      "qty": 1,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 424.27,
+      "est_value": 424.27,
+      "conviction": 1.0,
+      "composite": 0.328,
+      "sentiment": "positive",
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Weak composite and upcoming earnings risk; exit to reduce exposure.)",
+      "client_order_id": "B-23102026-1005-VLO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "ba0c8f9f-6202-4528-b632-37cdc6c6e036"
+    },
+    {
+      "symbol": "MTD",
+      "side": "sell",
+      "qty": 2,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 1681.26,
+      "est_value": 3362.52,
+      "conviction": 1.0,
+      "composite": 0.802,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Earnings caution and not in the bounce basket despite decent composite; liquidate.)",
+      "client_order_id": "B-23102026-1005-MTD-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "14926336-0d9c-4084-acf7-eab5688331ee"
+    },
+    {
+      "symbol": "EXPD",
+      "side": "sell",
+      "qty": 34,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 195.26,
+      "est_value": 6638.84,
+      "conviction": 1.0,
+      "composite": 0.393,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Weak composite and not part of the bounce basket; exit the holding.)",
+      "client_order_id": "B-23102026-1005-EXPD-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "7441a95e-c2e9-4abe-863e-aa2cfc83705c"
+    },
+    {
+      "symbol": "CRL",
+      "side": "buy",
+      "qty": 22,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 342.12,
+      "est_value": 7526.64,
+      "conviction": 1.0,
+      "composite": 0.823,
+      "sentiment": "negative",
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Highest composite and strong uptrend; keep the existing position.)",
+      "client_order_id": "B-23102026-1005-CRL-buy",
+      "status": "pending_new",
+      "stop_loss": 328.44,
+      "take_profit": 390.89,
+      "rule_notes": [
+        "bounce target 12.5% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "b701f841-4601-477f-aa55-3029e58f102b"
+    },
+    {
+      "symbol": "RGA",
+      "side": "buy",
+      "qty": 21,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 268.92,
+      "est_value": 5647.32,
+      "conviction": 1.0,
+      "composite": 0.793,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Strong composite and trend; retain the position.)",
+      "client_order_id": "B-23102026-1005-RGA-buy",
+      "status": "pending_new",
+      "stop_loss": 260.93,
+      "take_profit": 284.91,
+      "rule_notes": [
+        "bounce target 12.5% (no regime multiplier)"
+      ],
+      "broker_order_id": "1dd6e8a8-0a21-4c23-acdd-a2338587ae0c"
+    },
+    {
+      "symbol": "SN",
+      "side": "buy",
+      "qty": 28,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 197.7,
+      "est_value": 5535.6,
+      "conviction": 1.0,
+      "composite": 0.667,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Solid trend and positive 20\u2011day return; keep existing shares.)",
+      "client_order_id": "B-23102026-1005-SN-buy",
+      "status": "pending_new",
+      "stop_loss": 189.79,
+      "take_profit": 220.53,
+      "rule_notes": [
+        "bounce target 12.5% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "481cb793-97c3-44c2-a442-fb0671d29f08"
+    },
+    {
+      "symbol": "NTRA",
+      "side": "buy",
+      "qty": 35,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 407.77,
+      "est_value": 14271.95,
+      "conviction": 1.0,
+      "composite": 0.386,
+      "sentiment": "neutral",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Positive trend but low composite; remain out until strength improves.)",
+      "client_order_id": "B-23102026-1005-NTRA-buy",
+      "status": "pending_new",
+      "stop_loss": 391.46,
+      "take_profit": 468.94,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "cf6366f9-9b92-40fc-9610-ecc53ac1ea49"
+    },
+    {
+      "symbol": "SNOW",
+      "side": "buy",
+      "qty": 46,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 316.76,
+      "est_value": 14571.19,
+      "conviction": 1.0,
+      "composite": -0.232,
+      "sentiment": "positive",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Negative composite and downtrend; avoid adding in a risk\u2011off environment.)",
+      "client_order_id": "B-23102026-1005-SNOW-buy",
+      "status": "pending_new",
+      "stop_loss": 304.09,
+      "take_profit": 364.28,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "81fa24c9-ceeb-4ad8-9ac6-37525530a534"
+    },
+    {
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": 28,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 515.56,
+      "est_value": 14435.68,
+      "conviction": 1.0,
+      "composite": -0.434,
+      "sentiment": "neutral",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Composite is negative and trend weak, so no new exposure in a risk\u2011off market.)",
+      "client_order_id": "B-23102026-1005-AMD-buy",
+      "status": "pending_new",
+      "stop_loss": 494.94,
+      "take_profit": 592.89,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "f1f45626-56f2-45da-a4e2-81fc25129e73"
+    },
+    {
+      "symbol": "ANET",
+      "side": "buy",
+      "qty": 85,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 172.36,
+      "est_value": 14650.6,
+      "conviction": 1.0,
+      "composite": -0.573,
+      "sentiment": "positive",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Negative composite and poor momentum make it unsuitable for new risk in the current regime.)",
+      "client_order_id": "B-23102026-1005-ANET-buy",
+      "status": "pending_new",
+      "stop_loss": 165.47,
+      "take_profit": 198.21,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "df80a38a-f4ba-4eee-b450-bede728bc87c"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [
+    "bounce basket: AMD, ANET, NTRA, SNOW; leaders: SN, CRL, RGA"
+  ],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Composite is negative and trend weak, so no new exposure in a risk\u2011off market.)"
+    },
+    {
+      "symbol": "ANET",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Negative composite and poor momentum make it unsuitable for new risk in the current regime.)"
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Low composite and weak momentum; not in the bounce basket, so exit the position.)"
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Highest composite and strong uptrend; keep the existing position.)"
+    },
+    {
+      "symbol": "SNOW",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Negative composite and downtrend; avoid adding in a risk\u2011off environment.)"
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Very weak composite and no clear upside, so stay out."
+    },
+    {
+      "symbol": "VLO",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Weak composite and upcoming earnings risk; exit to reduce exposure.)"
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Positive trend but low composite; remain out until strength improves.)"
+    },
+    {
+      "symbol": "MTD",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Earnings caution and not in the bounce basket despite decent composite; liquidate.)"
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Strong composite and trend; retain the position.)"
+    },
+    {
+      "symbol": "EXPD",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Weak composite and not part of the bounce basket; exit the holding.)"
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Solid trend and positive 20\u2011day return; keep existing shares.)"
+    }
+  ],
+  "summary": {
+    "buys": 7,
+    "sells": 4,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 76638.98,
+    "sell_value": 12350.83
+  },
+  "traded_today": {
+    "bought": [
+      "AMD",
+      "ANET",
+      "SNOW"
+    ],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-23T10:07:00-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

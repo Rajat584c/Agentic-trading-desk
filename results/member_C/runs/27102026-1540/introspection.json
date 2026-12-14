@@ -1,0 +1,412 @@
+{
+  "source": "agent+rules",
+  "evidence": {
+    "member": "C",
+    "as_of": "2026-10-27",
+    "lookback_days": 10,
+    "totals": {
+      "closed_trades": 40,
+      "wins": 13,
+      "realised_pnl": -1385.89,
+      "early_sells": 4,
+      "flip_flops": 0,
+      "stop_outs_recent": 5
+    },
+    "per_symbol": [
+      {
+        "symbol": "DELL",
+        "trips": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl": -882.24,
+        "worst_pct": -9.6,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "KEYS",
+        "trips": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl": -223.0,
+        "worst_pct": -2.42,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "FCX",
+        "trips": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl": -340.26,
+        "worst_pct": -4.38,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "EMR",
+        "trips": 6,
+        "wins": 0,
+        "losses": 6,
+        "pnl": -416.41,
+        "worst_pct": -3.91,
+        "stop_outs_recent": 1,
+        "last_stop": "2026-10-22",
+        "early_sells": 2,
+        "missed_pct": [
+          5.6,
+          5.2
+        ],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "ZS",
+        "trips": 6,
+        "wins": 1,
+        "losses": 5,
+        "pnl": 268.38,
+        "worst_pct": -8.2,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 1,
+        "missed_pct": [
+          23.0
+        ],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "XOM",
+        "trips": 5,
+        "wins": 5,
+        "losses": 0,
+        "pnl": 330.52,
+        "worst_pct": 0.0,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "PSX",
+        "trips": 6,
+        "wins": 2,
+        "losses": 4,
+        "pnl": -297.06,
+        "worst_pct": -5.86,
+        "stop_outs_recent": 1,
+        "last_stop": "2026-10-22",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "A",
+        "trips": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl": -34.96,
+        "worst_pct": -1.06,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 1,
+        "missed_pct": [
+          4.0
+        ],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "ABBV",
+        "trips": 4,
+        "wins": 1,
+        "losses": 3,
+        "pnl": 72.78,
+        "worst_pct": -1.9,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "MCK",
+        "trips": 5,
+        "wins": 4,
+        "losses": 1,
+        "pnl": 385.68,
+        "worst_pct": -0.82,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "MET",
+        "trips": 4,
+        "wins": 0,
+        "losses": 4,
+        "pnl": -249.32,
+        "worst_pct": -3.87,
+        "stop_outs_recent": 3,
+        "last_stop": "2026-10-23",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      }
+    ],
+    "rule_flags": {
+      "avoid": [
+        "EMR"
+      ],
+      "caution": [
+        "DELL",
+        "KEYS",
+        "FCX",
+        "PSX",
+        "MET"
+      ],
+      "hold": [
+        "EMR",
+        "ZS",
+        "A"
+      ],
+      "why": {
+        "DELL": "CAUTION: losing record (0 wins, 1 losses, $-882)",
+        "KEYS": "CAUTION: losing record (0 wins, 1 losses, $-223)",
+        "FCX": "CAUTION: losing record (0 wins, 1 losses, $-340)",
+        "EMR": "AVOID: lost money in 6 of 6 closed trades ($-416); HOLD: sold early 2 time(s), price rose up to 5.6% afterwards",
+        "ZS": "HOLD: sold early 1 time(s), price rose up to 23.0% afterwards",
+        "PSX": "CAUTION: stopped out on 2026-10-22",
+        "A": "HOLD: sold early 1 time(s), price rose up to 4.0% afterwards",
+        "MET": "CAUTION: stopped out on 2026-10-23"
+      }
+    },
+    "rule_lessons": [
+      "We sold or trimmed 4 positions in the last 10 days that then rose 2.0% or more: protect winners instead of trimming them.",
+      "Repeated losers for us: EMR. No new money until their record improves.",
+      "5 stop-outs in the last week: re-enter those names only at smaller size."
+    ],
+    "group_results": {
+      "A": [
+        {
+          "experiment": "E1",
+          "start": "2026-10-13",
+          "end": "2026-10-16",
+          "start_equity": 100000.0,
+          "end_equity": 97803.68,
+          "return_pct": -2.2
+        },
+        {
+          "experiment": "E2a",
+          "start": "2026-10-19",
+          "end": "2026-10-22",
+          "start_equity": 97803.68,
+          "end_equity": 99437.4,
+          "return_pct": 1.67
+        },
+        {
+          "experiment": "E3",
+          "start": "2026-10-23",
+          "end": "2026-10-26",
+          "start_equity": 99437.4,
+          "end_equity": 100788.63,
+          "return_pct": 1.36
+        }
+      ],
+      "B": [
+        {
+          "experiment": "E1",
+          "start": "2026-10-13",
+          "end": "2026-10-16",
+          "start_equity": 100000.0,
+          "end_equity": 97636.69,
+          "return_pct": -2.36
+        },
+        {
+          "experiment": "E2b",
+          "start": "2026-10-19",
+          "end": "2026-10-22",
+          "start_equity": 97636.69,
+          "end_equity": 98242.47,
+          "return_pct": 0.62
+        },
+        {
+          "experiment": "E3",
+          "start": "2026-10-23",
+          "end": "2026-10-26",
+          "start_equity": 98242.47,
+          "end_equity": 99806.66,
+          "return_pct": 1.59
+        }
+      ],
+      "C": [
+        {
+          "experiment": "E1",
+          "start": "2026-10-13",
+          "end": "2026-10-16",
+          "start_equity": 100000.0,
+          "end_equity": 99056.72,
+          "return_pct": -0.94
+        },
+        {
+          "experiment": "E2c",
+          "start": "2026-10-19",
+          "end": "2026-10-22",
+          "start_equity": 99056.72,
+          "end_equity": 98858.06,
+          "return_pct": -0.2
+        },
+        {
+          "experiment": "E3",
+          "start": "2026-10-23",
+          "end": "2026-10-26",
+          "start_equity": 98858.06,
+          "end_equity": 99815.73,
+          "return_pct": 0.97
+        }
+      ]
+    },
+    "memory": [
+      {
+        "run_id": "26102026-1540",
+        "at_et": "2026-10-26T15:40:14-04:00",
+        "source": "agent+rules",
+        "lessons": [
+          "Lesson 1: EMR logged 6 closed trades with 0 wins and a $\u2011416 loss \u2013 avoid adding new money.",
+          "Lesson 2: ZS recorded 5 losing trades and missed a 22.7% rally after an early exit \u2013 protect profit, no new buys.",
+          "Lesson 3: DELL, FCX, KEYS and MET each have only 1 loss \u2013 new positions should be limited to half size.",
+          "Lesson 4: XOM achieved 5 wins with no early sells \u2013 it can continue receiving full allocation."
+        ],
+        "avoid": [
+          "EMR",
+          "ZS"
+        ],
+        "caution": [
+          "DELL",
+          "FCX",
+          "KEYS",
+          "MET",
+          "PSX"
+        ],
+        "hold": [
+          "EMR",
+          "PSX",
+          "ZS"
+        ]
+      },
+      {
+        "run_id": "27102026-1010",
+        "at_et": "2026-10-27T10:10:14-04:00",
+        "source": "agent+rules",
+        "lessons": [
+          "Lesson 2: EMR's six closed trades (0 wins, $\u2011416 loss) and two early exits that missed up to +3% mean no new money should be added.",
+          "Lesson 9: ZS's six trades (1 win, $\u2011268 loss) and an early exit that missed a +22% rally require protecting the profit and avoiding further buys.",
+          "Lesson 1: DELL, FCX, KEYS and MET each have only one losing trade; new positions in these should be limited to half size.",
+          "Lesson 10: XOM's five consecutive winning trades with no early exits justify keeping full allocation."
+        ],
+        "avoid": [
+          "EMR",
+          "ZS"
+        ],
+        "caution": [
+          "DELL",
+          "FCX",
+          "KEYS",
+          "MET",
+          "PSX"
+        ],
+        "hold": [
+          "A",
+          "EMR",
+          "ZS"
+        ]
+      },
+      {
+        "run_id": "27102026-1240",
+        "at_et": "2026-10-27T12:40:15-04:00",
+        "source": "agent+rules",
+        "lessons": [
+          "Lesson 2: EMR\u2019s six closed losing trades and two premature exits that missed up\u2011to\u2011+4.5% gains mean no new capital should be added.",
+          "Lesson 9: ZS\u2019s early exit that missed a +22.8% rally, despite a modest win, requires protecting the current profit and avoiding fresh buys.",
+          "Lesson 1/3/5/6: DELL, FCX, KEYS and MET each have a single loss; new positions in these should be capped at half the normal size.",
+          "Lesson 10: XOM\u2019s five consecutive wins with zero early sells support keeping its full allocation."
+        ],
+        "avoid": [
+          "EMR",
+          "ZS"
+        ],
+        "caution": [
+          "DELL",
+          "FCX",
+          "KEYS",
+          "MET",
+          "PSX"
+        ],
+        "hold": [
+          "A",
+          "EMR",
+          "ZS"
+        ]
+      }
+    ]
+  },
+  "agent": {
+    "lessons": [
+      "Lesson 2: EMR\u2019s six losing trades and two premature exits mean no new capital should be allocated.",
+      "Lesson 9: ZS\u2019s early exit missed a >20% rally; protect existing profit and stop fresh buys.",
+      "Lesson 1: DELL, FCX, KEYS and MET each have only a single loss; limit new positions to half the usual size.",
+      "Lesson 10: XOM\u2019s five straight wins with zero early sells support keeping its full allocation."
+    ],
+    "avoid_symbols": [
+      "EMR",
+      "ZS"
+    ],
+    "caution_symbols": [
+      "DELL",
+      "FCX",
+      "KEYS",
+      "MET",
+      "PSX"
+    ],
+    "hold_symbols": [
+      "A",
+      "ZS"
+    ],
+    "message_to_risk_manager": "Avoid new money for EMR and ZS, halve size for DELL, FCX, KEYS, MET and PSX, and watch A and ZS for premature profit taking while keeping XOM fully funded."
+  },
+  "lessons": [
+    "Lesson 2: EMR\u2019s six losing trades and two premature exits mean no new capital should be allocated.",
+    "Lesson 9: ZS\u2019s early exit missed a >20% rally; protect existing profit and stop fresh buys.",
+    "Lesson 1: DELL, FCX, KEYS and MET each have only a single loss; limit new positions to half the usual size.",
+    "Lesson 10: XOM\u2019s five straight wins with zero early sells support keeping its full allocation."
+  ],
+  "final": {
+    "avoid": [
+      "EMR",
+      "ZS"
+    ],
+    "caution": [
+      "DELL",
+      "FCX",
+      "KEYS",
+      "MET",
+      "PSX"
+    ],
+    "hold": [
+      "A",
+      "EMR",
+      "ZS"
+    ]
+  },
+  "message_to_risk_manager": "Avoid new money for EMR and ZS, halve size for DELL, FCX, KEYS, MET and PSX, and watch A and ZS for premature profit taking while keeping XOM fully funded."
+}

@@ -1,0 +1,170 @@
+{
+  "plan_id": "C-21102026-1240",
+  "run_id": "21102026-1240",
+  "member": "C",
+  "experiment_id": "E2c",
+  "created_at_et": "2026-10-21T12:41:15-04:00",
+  "status": "submitted",
+  "strategy": "standard",
+  "regime": "neutral",
+  "risk_off": false,
+  "size_multiplier": 1.0,
+  "equity": 99077.13,
+  "cash": 48138.45,
+  "orders": [
+    {
+      "symbol": "EMR",
+      "side": "buy",
+      "qty": 5,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 164.36,
+      "est_value": 821.8,
+      "conviction": 0.6,
+      "composite": 0.482,
+      "sentiment": "no news",
+      "reason": "Composite above 0.35 with positive trend; already owned, so add to the position.",
+      "client_order_id": "C-21102026-1240-EMR-buy",
+      "status": "pending_new",
+      "stop_loss": 157.02,
+      "take_profit": 179.04,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "b1dd7e7b-e5d9-406c-894b-62d4914f9419"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "why": "already near target ($6,039 of $5,945)"
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "why": "already near target ($6,345 of $5,945)"
+    },
+    {
+      "symbol": "ABBV",
+      "action": "BUY",
+      "why": "already near target ($6,498 of $5,945)"
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "why": "already near target ($6,029 of $5,945)"
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "why": "already near target ($6,295 of $5,945)"
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "why": "already near target ($5,945 of $5,945)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite is strongly negative and trend is down, so no new exposure."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite and negative trend make it unattractive despite no VETO."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "VETO flag due to earnings and negative composite discourage any position."
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite above 0.35 with positive trend; already owned, so add to the position."
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Solid composite and upward momentum justify increasing the existing stake."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and weak trend indicate no new buying opportunity."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Strong composite but negative news creates caution; keep current position."
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "High composite and very strong trend support adding to the existing holding."
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Positive composite and strong trend merit expanding the current position."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Robust composite and momentum justify increasing the stake."
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Top composite score with strong trend makes it a prime add\u2011on."
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "High composite and positive trend support adding more shares."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 821.8,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [
+      "A",
+      "ABBV",
+      "EMR",
+      "MCK",
+      "MET",
+      "PSX",
+      "XOM",
+      "ZS"
+    ],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-21T12:41:33-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

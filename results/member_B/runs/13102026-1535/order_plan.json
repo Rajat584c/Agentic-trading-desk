@@ -1,0 +1,254 @@
+{
+  "plan_id": "B-13102026-1535",
+  "run_id": "13102026-1535",
+  "member": "B",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-13T15:36:08-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 99911.15,
+  "cash": 76546.58,
+  "orders": [
+    {
+      "symbol": "NTAP",
+      "side": "buy",
+      "qty": 36,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 236.55,
+      "est_value": 8515.8,
+      "conviction": 0.9,
+      "composite": 0.878,
+      "sentiment": "no news",
+      "reason": "Top composite score with strong trend and momentum; prime candidate in a bull market.",
+      "client_order_id": "B-13102026-1535-NTAP-buy",
+      "status": "pending_new",
+      "stop_loss": 221.17,
+      "take_profit": 267.32,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "780a5171-602b-4829-9ba3-3acdba8fcf9b"
+    },
+    {
+      "symbol": "ZBRA",
+      "side": "buy",
+      "qty": 26,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 385.05,
+      "est_value": 10011.3,
+      "conviction": 0.7,
+      "composite": 0.643,
+      "sentiment": "no news",
+      "reason": "Strong composite, positive trend and high\u2011beta fit the bullish risk\u2011on environment.",
+      "client_order_id": "B-13102026-1535-ZBRA-buy",
+      "status": "pending_new",
+      "stop_loss": 367.34,
+      "take_profit": 420.47,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "b8c403cf-f7cb-4382-94cb-66f1e9b62764"
+    },
+    {
+      "symbol": "VLO",
+      "side": "buy",
+      "qty": 15,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 453.56,
+      "est_value": 6803.4,
+      "conviction": 0.6,
+      "composite": 0.799,
+      "sentiment": "neutral",
+      "reason": "High composite and trend but earnings risk warrants a moderate size.",
+      "client_order_id": "B-13102026-1535-VLO-buy",
+      "status": "pending_new",
+      "stop_loss": 422.16,
+      "take_profit": 516.36,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "e7a11835-3fce-4d86-918b-5d75646dd750"
+    },
+    {
+      "symbol": "MTD",
+      "side": "buy",
+      "qty": 4,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 1590.86,
+      "est_value": 6363.44,
+      "conviction": 0.6,
+      "composite": 0.676,
+      "sentiment": "neutral",
+      "reason": "Strong composite and momentum, though earnings caution limits size.",
+      "client_order_id": "B-13102026-1535-MTD-buy",
+      "status": "pending_new",
+      "stop_loss": 1514.77,
+      "take_profit": 1743.03,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "5f8726dd-85d1-47a5-a8d7-70251bf17fc8"
+    },
+    {
+      "symbol": "SN",
+      "side": "buy",
+      "qty": 35,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 188.01,
+      "est_value": 6580.35,
+      "conviction": 0.5,
+      "composite": 0.602,
+      "sentiment": "no news",
+      "reason": "Decent composite and trend; fits aggressive growth tilt.",
+      "client_order_id": "B-13102026-1535-SN-buy",
+      "status": "pending_new",
+      "stop_loss": 177.57,
+      "take_profit": 208.9,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "eff1b597-84f5-47f7-ac40-0b828989a754"
+    },
+    {
+      "symbol": "EXPD",
+      "side": "buy",
+      "qty": 34,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 195.25,
+      "est_value": 6638.33,
+      "conviction": 0.5,
+      "composite": 0.524,
+      "sentiment": "positive",
+      "reason": "Moderate composite and neutral trend make it a reasonable addition.",
+      "client_order_id": "B-13102026-1535-EXPD-buy",
+      "status": "pending_new",
+      "stop_loss": 188.25,
+      "take_profit": 209.24,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "23ea083e-0484-4c20-a293-f4d7840c5e95"
+    },
+    {
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": 14,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 602.12,
+      "est_value": 8429.61,
+      "conviction": 0.5,
+      "composite": 0.274,
+      "sentiment": "positive",
+      "reason": "High\u2011beta with positive sentiment; regime permits aggressive play despite weak composite.",
+      "client_order_id": "B-13102026-1535-AMD-buy",
+      "status": "pending_new",
+      "stop_loss": 554.13,
+      "take_profit": 698.09,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "e88b0377-c794-4870-af50-20387710856a"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "High\u2011beta with positive sentiment; regime permits aggressive play despite weak composite."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Weak trend and low composite suggest waiting for clearer momentum."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong composite, positive trend and high\u2011beta fit the bullish risk\u2011on environment."
+    },
+    {
+      "symbol": "CRL",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Position is near break\u2011even with modest upside; no clear downside to cut."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Moderate composite and trend support keeping the existing position."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top composite score with strong trend and momentum; prime candidate in a bull market."
+    },
+    {
+      "symbol": "VLO",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "High composite and trend but earnings risk warrants a moderate size."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Weak composite and negative sentiment; not attractive for new exposure."
+    },
+    {
+      "symbol": "MTD",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Strong composite and momentum, though earnings caution limits size."
+    },
+    {
+      "symbol": "RGA",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "High composite and solid trend justify maintaining the position."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Moderate composite and neutral trend make it a reasonable addition."
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Decent composite and trend; fits aggressive growth tilt."
+    }
+  ],
+  "summary": {
+    "buys": 7,
+    "sells": 0,
+    "buy_value": 53342.23,
+    "sell_value": 0
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-13T15:36:24-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

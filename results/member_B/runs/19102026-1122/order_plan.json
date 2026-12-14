@@ -1,0 +1,202 @@
+{
+  "plan_id": "B-19102026-1122",
+  "run_id": "19102026-1122",
+  "member": "B",
+  "experiment_id": "E2b",
+  "created_at_et": "2026-10-19T12:07:27-04:00",
+  "status": "submitted",
+  "strategy": "long_short",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 97812.11,
+  "cash": 58698.88,
+  "orders": [
+    {
+      "symbol": "ANET",
+      "side": "sell",
+      "qty": 42,
+      "action": "SHORT",
+      "order_kind": "short",
+      "stock_type": "high_beta",
+      "est_price": 183.93,
+      "est_value": 7725.06,
+      "conviction": 1.0,
+      "composite": -0.426,
+      "sentiment": "no news",
+      "reason": "STRATEGY short: composite -0.43, 20d return -10.6%, market risk-off (PM said HOLD)",
+      "client_order_id": "B-19102026-1122-ANET-short",
+      "status": "pending_new",
+      "stop_loss": 193.13,
+      "take_profit": 156.34,
+      "rule_notes": [
+        "short: no regime multiplier",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "c651078b-fcf7-45ca-ad40-e22754dd68b4"
+    },
+    {
+      "symbol": "SNOW",
+      "side": "sell",
+      "qty": 24,
+      "action": "SHORT",
+      "order_kind": "short",
+      "stock_type": "general",
+      "est_price": 316.49,
+      "est_value": 7595.76,
+      "conviction": 1.0,
+      "composite": -0.342,
+      "sentiment": "no news",
+      "reason": "STRATEGY short: composite -0.34, 20d return -6.8%, market risk-off (PM said HOLD)",
+      "client_order_id": "B-19102026-1122-SNOW-short",
+      "status": "pending_new",
+      "stop_loss": 332.31,
+      "take_profit": 269.02,
+      "rule_notes": [
+        "short: no regime multiplier",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "5ae86f99-3f27-46ac-9a9c-85154f4904c6"
+    },
+    {
+      "symbol": "VLO",
+      "side": "buy",
+      "qty": 14,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 439.79,
+      "est_value": 6157.06,
+      "conviction": 0.7,
+      "composite": 0.662,
+      "sentiment": "positive",
+      "reason": "Strong composite, positive trend and solid 20\u2011day return make it a top pick for limited risk\u2011off exposure.",
+      "client_order_id": "B-19102026-1122-VLO-buy",
+      "status": "pending_new",
+      "stop_loss": 417.8,
+      "take_profit": 502.28,
+      "rule_notes": [
+        "regime x1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "3066ce12-4ea4-4ebc-a24c-fa87490ec953"
+    },
+    {
+      "symbol": "ZBRA",
+      "side": "buy",
+      "qty": 20,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 378.89,
+      "est_value": 7577.8,
+      "conviction": 0.6,
+      "composite": 0.496,
+      "sentiment": "no news",
+      "reason": "Positive composite, strong trend and 8% 20\u2011day return fit the selective risk\u2011off buying criteria.",
+      "client_order_id": "B-19102026-1122-ZBRA-buy",
+      "status": "pending_new",
+      "stop_loss": 360.43,
+      "take_profit": 415.81,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "240781ad-8027-4aba-8790-d2875dbd8a6a"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [
+    "ANET: new short 42 sh",
+    "SNOW: new short 24 sh"
+  ],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Weak composite and negative trend make it unsuitable for buying in a risk\u2011off environment."
+    },
+    {
+      "symbol": "ANET",
+      "action": "SHORT",
+      "conviction": 1.0,
+      "reason": "STRATEGY short: composite -0.43, 20d return -10.6%, market risk-off (PM said HOLD)"
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Positive composite, strong trend and 8% 20\u2011day return fit the selective risk\u2011off buying criteria."
+    },
+    {
+      "symbol": "CRL",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Already owned with modest upside; no need to add or trim while the market stays risk\u2011off."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "SHORT",
+      "conviction": 1.0,
+      "reason": "STRATEGY short: composite -0.34, 20d return -6.8%, market risk-off (PM said HOLD)"
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Near\u2011zero composite and weak trend do not merit buying in the current regime."
+    },
+    {
+      "symbol": "VLO",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong composite, positive trend and solid 20\u2011day return make it a top pick for limited risk\u2011off exposure."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite below 0.35 and caution flag suggest staying out for now."
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "High composite and trend but already held; we keep the position without adding."
+    },
+    {
+      "symbol": "RGA",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Best technical score and positive return, but we already own it and will not increase exposure."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Positive composite but modest momentum; we retain the existing stake."
+    },
+    {
+      "symbol": "SN",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Decent composite and trend; existing position is kept unchanged."
+    }
+  ],
+  "summary": {
+    "buys": 2,
+    "sells": 0,
+    "shorts": 2,
+    "covers": 0,
+    "buy_value": 13734.86,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-19T12:07:32-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

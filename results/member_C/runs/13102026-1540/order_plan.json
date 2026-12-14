@@ -1,0 +1,228 @@
+{
+  "plan_id": "C-13102026-1540",
+  "run_id": "13102026-1540",
+  "member": "C",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-13T15:41:03-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 99971.08,
+  "cash": 53328.41,
+  "orders": [
+    {
+      "symbol": "ZS",
+      "side": "sell",
+      "qty": 18,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 230.47,
+      "est_value": 4148.37,
+      "conviction": 0.5,
+      "composite": 0.749,
+      "sentiment": "no news",
+      "reason": "Overbought RSI and strong recent gains suggest locking in profit by selling half.",
+      "client_order_id": "C-13102026-1540-ZS-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "8bb6a82c-e3cb-48e1-b0bc-463cd6072300"
+    },
+    {
+      "symbol": "PSX",
+      "side": "sell",
+      "qty": 14,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 291.22,
+      "est_value": 4077.08,
+      "conviction": 0.5,
+      "composite": 0.828,
+      "sentiment": "neutral",
+      "reason": "High RSI and strong recent rally call for reducing exposure to capture gains.",
+      "client_order_id": "C-13102026-1540-PSX-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "39a28532-f55d-4689-9b70-bbfe8bf5c8bb"
+    },
+    {
+      "symbol": "EMR",
+      "side": "buy",
+      "qty": 62,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 163.39,
+      "est_value": 10130.18,
+      "conviction": 0.7,
+      "composite": 0.578,
+      "sentiment": "no news",
+      "reason": "High beta, solid composite and positive trend justify a sizable addition.",
+      "client_order_id": "C-13102026-1540-EMR-buy",
+      "status": "pending_new",
+      "stop_loss": 156.39,
+      "take_profit": 177.4,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "38ac7306-fb54-4356-adcf-0c323e860cff"
+    },
+    {
+      "symbol": "KEYS",
+      "side": "buy",
+      "qty": 25,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 369.39,
+      "est_value": 9234.88,
+      "conviction": 0.6,
+      "composite": 0.488,
+      "sentiment": "no news",
+      "reason": "Positive trend and high beta support a new position even though RSI is elevated.",
+      "client_order_id": "C-13102026-1540-KEYS-buy",
+      "status": "pending_new",
+      "stop_loss": 349.07,
+      "take_profit": 410.05,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "1a84fe46-09fb-4ce6-9b3b-e449c1a533b5"
+    },
+    {
+      "symbol": "DELL",
+      "side": "buy",
+      "qty": 16,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 572.86,
+      "est_value": 9165.76,
+      "conviction": 0.6,
+      "composite": 0.45,
+      "sentiment": "neutral",
+      "reason": "Strong uptrend and high beta make it attractive despite a stretched RSI.",
+      "client_order_id": "C-13102026-1540-DELL-buy",
+      "status": "pending_new",
+      "stop_loss": 519.39,
+      "take_profit": 679.8,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "b15eba1a-87ab-4291-a53a-2b244223ad88"
+    },
+    {
+      "symbol": "FCX",
+      "side": "buy",
+      "qty": 107,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 72.52,
+      "est_value": 7759.64,
+      "conviction": 0.3,
+      "composite": 0.335,
+      "sentiment": "no news",
+      "reason": "Composite is just above the threshold but earnings risk and weak momentum call for a small stake.",
+      "client_order_id": "C-13102026-1540-FCX-buy",
+      "status": "pending_new",
+      "stop_loss": 67.71,
+      "take_profit": 82.15,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "238cc892-32e0-4481-b4c1-9fcc0ef76a68"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Strong uptrend and high beta make it attractive despite a stretched RSI."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Positive trend and high beta support a new position even though RSI is elevated."
+    },
+    {
+      "symbol": "FCX",
+      "action": "BUY",
+      "conviction": 0.3,
+      "reason": "Composite is just above the threshold but earnings risk and weak momentum call for a small stake."
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "High beta, solid composite and positive trend justify a sizable addition."
+    },
+    {
+      "symbol": "ZS",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Overbought RSI and strong recent gains suggest locking in profit by selling half."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Neutral composite and stretched RSI advise waiting for a better entry point."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive trend and decent composite, but earnings caution warrants staying flat."
+    },
+    {
+      "symbol": "PSX",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "High RSI and strong recent rally call for reducing exposure to capture gains."
+    },
+    {
+      "symbol": "A",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Neutral composite and modest momentum make it a wait\u2011and\u2011see candidate."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive trend and solid composite, but earnings risk suggests no new buying."
+    },
+    {
+      "symbol": "MCK",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Strong trend and composite support keeping the existing position."
+    },
+    {
+      "symbol": "MET",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive composite and trend justify maintaining the current stake."
+    }
+  ],
+  "summary": {
+    "buys": 4,
+    "sells": 2,
+    "buy_value": 36290.46,
+    "sell_value": 8225.45
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-13T15:41:09-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

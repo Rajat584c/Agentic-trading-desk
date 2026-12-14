@@ -1,0 +1,79 @@
+{
+  "decided_by": "portfolio_manager_agent",
+  "market_view": "The market is in a risk\u2011on regime with strong short\u2011 and long\u2011term uptrends, favoring high\u2011beta, momentum\u2011driven stocks.",
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Composite is negative and trend is down, so buying is not justified."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and falling momentum make it unsuitable for a long position."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Strong composite and positive trend in a risk\u2011on market support adding to the high\u2011beta position."
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "High composite, near\u2011perfect trend and strong 20\u2011day return merit increasing the winning position."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and weak trend advise against buying."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Composite is low and momentum is weak, so no new exposure is taken."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Positive composite but upcoming earnings create caution, so keep the existing small stake."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Solid composite and trend in a bullish regime justify adding to the position."
+    },
+    {
+      "symbol": "MTD",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top\u2011ranked stock with the strongest trend and momentum; aggressive addition aligns with risk\u2011on bias."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Highest composite and strong trend make it a prime candidate to let winners run."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Positive composite and decent momentum warrant a moderate increase."
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong composite, trend and high 20\u2011day return support expanding the winning position."
+    }
+  ],
+  "issues": []
+}

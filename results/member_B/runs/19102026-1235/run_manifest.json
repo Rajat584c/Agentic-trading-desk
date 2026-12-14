@@ -1,0 +1,195 @@
+{
+  "run_id": "19102026-1235",
+  "member": "B",
+  "experiment_id": "E2b",
+  "started_et": "2026-10-19T12:35:00-04:00",
+  "started_ist": "2026-10-19T22:05:00+05:30",
+  "symbols": [
+    "AMD",
+    "ANET",
+    "ZBRA",
+    "CRL",
+    "SNOW",
+    "NTAP",
+    "VLO",
+    "NTRA",
+    "MTD",
+    "RGA",
+    "EXPD",
+    "SN"
+  ],
+  "settings": {
+    "experiment_id": "E2b",
+    "weights": {
+      "trend": 0.25,
+      "momentum": 0.25,
+      "volume": 0.15,
+      "volatility": 0.15,
+      "statistics": 0.2
+    },
+    "enabled_indicators": [
+      "ema_alignment",
+      "adx_direction",
+      "dist_ema50",
+      "rsi",
+      "macd_hist",
+      "roc10",
+      "tsi",
+      "cmf",
+      "obv_slope",
+      "mfi",
+      "bb_pctb",
+      "natr",
+      "bb_expansion",
+      "zscore20",
+      "risk_adj_mom60"
+    ],
+    "thresholds": {
+      "buy": {
+        "bull": 0.3,
+        "neutral": 0.35,
+        "bear": 0.5
+      },
+      "sell": -0.2
+    },
+    "regime_multipliers": {
+      "bull": 1.2,
+      "neutral": 1.0,
+      "bear": 0.6
+    },
+    "risk": {
+      "base_weight": {
+        "high_beta": 0.1,
+        "general": 0.075
+      },
+      "max_position_pct": 0.15,
+      "min_cash_pct": 0.02,
+      "min_trade_value": 500,
+      "stop_atr_mult": 2.0,
+      "take_profit_atr_mult": 4.0,
+      "earnings_days_cut": 1,
+      "earnings_size_mult": 0.5,
+      "hard_stop_loss_pct": -0.08,
+      "force_exit_score": -0.3,
+      "trim_fraction": 0.5,
+      "min_buy_composite": 0.1,
+      "max_stop_pct": 0.05,
+      "max_take_profit_pct": 0.15,
+      "trailing": {
+        "enabled": true,
+        "atr_mult": 2.0,
+        "breakeven_trigger_pct": 0.03,
+        "min_step_pct": 0.005
+      },
+      "anti_churn": {
+        "min_hold_days": 1,
+        "reentry_cooldown_days": 1
+      }
+    },
+    "llm_profiles": {
+      "analyst": {
+        "provider": "ollama",
+        "model": "llama3.1:8b",
+        "temperature": 0.2
+      },
+      "decision": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.1
+      },
+      "operator": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "temperature": 0.0
+      }
+    },
+    "llm_agents": {
+      "regime_analyst": "analyst",
+      "technical_analyst": "analyst",
+      "sentiment_analyst": "analyst",
+      "portfolio_manager": "decision",
+      "risk_manager": "decision",
+      "execution_trader": "operator"
+    },
+    "crew": {
+      "analysts_parallel": true,
+      "analyst_tools": false,
+      "planning": false,
+      "verbose": false
+    },
+    "dry_run": false,
+    "require_approval": false,
+    "broker_mode": "alpaca"
+  },
+  "status": "ok",
+  "fallbacks": [],
+  "warnings": [],
+  "session": "regular",
+  "mcp_tools": [
+    "build_order_plan",
+    "compute_scores",
+    "ensure_stop_losses",
+    "get_account_and_positions",
+    "get_bars_batch",
+    "get_earnings_flags",
+    "get_indicator_detail",
+    "get_market_regime",
+    "get_news_sentiment",
+    "get_portfolio_history",
+    "reconcile_positions",
+    "submit_orders"
+  ],
+  "reconcile": {
+    "session": "regular",
+    "actions": []
+  },
+  "regime": "neutral",
+  "llms": {
+    "regime_analyst": "ollama:llama3.1:8b",
+    "technical_analyst": "ollama:llama3.1:8b",
+    "sentiment_analyst": "ollama:llama3.1:8b",
+    "portfolio_manager": "groq:openai/gpt-oss-120b",
+    "risk_manager": "groq:openai/gpt-oss-120b",
+    "execution_trader": "groq:openai/gpt-oss-20b"
+  },
+  "token_usage": {
+    "total_tokens": 33391,
+    "prompt_tokens": 24646,
+    "cached_prompt_tokens": 63,
+    "completion_tokens": 8745,
+    "reasoning_tokens": 3848,
+    "cache_creation_tokens": 0,
+    "successful_requests": 18
+  },
+  "stops": {
+    "stops_placed": [],
+    "stops_trailed": [],
+    "skipped_closed_this_run": [],
+    "count": 0
+  },
+  "logs": [
+    "technicalAnalyst19102026-12:35.md",
+    "regimeAnalyst19102026-12:35.md",
+    "sentimentAnalyst19102026-12:36.md",
+    "portfolioManager19102026-12:36.md",
+    "riskManager19102026-12:36.md",
+    "executionTrader19102026-12:36.md"
+  ],
+  "pm_decided_by": "portfolio_manager_agent",
+  "pm_issues": [],
+  "plan_status": "submitted",
+  "plan_summary": {
+    "buys": 0,
+    "sells": 3,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 11859.08
+  },
+  "plan_built_by": "risk_manager_agent",
+  "crew_completed": true,
+  "strategy": "long_short",
+  "risk_off": true,
+  "ended_et": "2026-10-19T12:36:34-04:00",
+  "duration_s": 94.0
+}

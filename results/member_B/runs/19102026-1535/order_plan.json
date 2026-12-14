@@ -1,0 +1,193 @@
+{
+  "plan_id": "B-19102026-1535",
+  "run_id": "19102026-1535",
+  "member": "B",
+  "experiment_id": "E2b",
+  "created_at_et": "2026-10-19T15:36:13-04:00",
+  "status": "submitted",
+  "strategy": "long_short",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 97719.76,
+  "cash": 71956.93,
+  "orders": [
+    {
+      "symbol": "MTD",
+      "side": "sell",
+      "qty": 1,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 1627.56,
+      "est_value": 1627.56,
+      "conviction": 0.6,
+      "composite": 0.716,
+      "sentiment": "no news",
+      "reason": "Strong composite but RSI indicates overbought conditions; trim half.",
+      "client_order_id": "B-19102026-1535-MTD-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "c80b4df6-f48d-4909-a72a-a39693bdbbb2"
+    },
+    {
+      "symbol": "RGA",
+      "side": "sell",
+      "qty": 16,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 266.4,
+      "est_value": 4262.48,
+      "conviction": 0.7,
+      "composite": 0.829,
+      "sentiment": "no news",
+      "reason": "Highest composite yet RSI 72 signals stretch; reduce exposure while staying long.",
+      "client_order_id": "B-19102026-1535-RGA-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "9836db88-405f-45cf-b159-c9f4d28f3c80"
+    },
+    {
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": 14,
+      "action": "SHORT",
+      "order_kind": "short",
+      "stock_type": "high_beta",
+      "est_price": 542.28,
+      "est_value": 7591.92,
+      "conviction": 1.0,
+      "composite": -0.305,
+      "sentiment": "negative",
+      "reason": "STRATEGY short: composite -0.30, 20d return -11.9%, market risk-off (PM said SELL)",
+      "client_order_id": "B-19102026-1535-AMD-short",
+      "status": "pending_new",
+      "stop_loss": 569.39,
+      "take_profit": 460.94,
+      "rule_notes": [
+        "short: no regime multiplier",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "4398bd51-63f3-4516-a62a-ca80607e8b06"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "VLO",
+      "action": "TRIM",
+      "why": "anti-churn: bought today, minimum hold 1 day"
+    },
+    {
+      "symbol": "AMD",
+      "action": "SELL",
+      "why": "no position to sell"
+    }
+  ],
+  "risk_notes": [
+    "AMD: new short 14 sh"
+  ],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "SHORT",
+      "conviction": 1.0,
+      "reason": "STRATEGY short: composite -0.30, 20d return -11.9%, market risk-off (PM said SELL)"
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Already short and remains weak, so we keep the short exposure."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive composite and trend justify holding the existing long position."
+    },
+    {
+      "symbol": "CRL",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Composite above 0.4 with a solid trend, suitable to stay in the portfolio."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Weak composite keeps it a short\u2011side play; we maintain the short position."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Near\u2011neutral composite and weak momentum do not merit a new position."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "ANTI-CHURN bought today -> HOLD (was TRIM: Positive outlook but upcoming earnings and high RSI suggest reducing size.)"
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite below the buy threshold; we stay out for now."
+    },
+    {
+      "symbol": "MTD",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Strong composite but RSI indicates overbought conditions; trim half."
+    },
+    {
+      "symbol": "RGA",
+      "action": "TRIM",
+      "conviction": 0.7,
+      "reason": "Highest composite yet RSI 72 signals stretch; reduce exposure while staying long."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Solid composite and trend with no overbought warning; keep the position."
+    },
+    {
+      "symbol": "SN",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive composite and moderate RSI make it a safe hold in the current regime."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 2,
+    "shorts": 1,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 5890.04
+  },
+  "traded_today": {
+    "bought": [
+      "VLO",
+      "ZBRA"
+    ],
+    "sold": [
+      "ANET",
+      "CRL",
+      "MTD",
+      "SN",
+      "SNOW"
+    ]
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-19T15:36:25-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

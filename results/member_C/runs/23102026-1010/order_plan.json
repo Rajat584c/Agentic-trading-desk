@@ -1,0 +1,204 @@
+{
+  "plan_id": "C-23102026-1010",
+  "run_id": "23102026-1010",
+  "member": "C",
+  "experiment_id": "E3",
+  "created_at_et": "2026-10-23T10:11:32-04:00",
+  "status": "submitted",
+  "strategy": "bounce",
+  "regime": "bear",
+  "risk_off": true,
+  "size_multiplier": 0.6,
+  "equity": 98834.97,
+  "cash": 70497.03,
+  "orders": [
+    {
+      "symbol": "XOM",
+      "side": "sell",
+      "qty": 19,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 181.41,
+      "est_value": 3446.79,
+      "conviction": 1.0,
+      "composite": 0.82,
+      "sentiment": "positive",
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Not part of the bounce basket; we exit to stay aligned with the risk\u2011off strategy.)",
+      "client_order_id": "C-23102026-1010-XOM-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "89a0cd6d-8aeb-4275-8d2f-66b0229f8465"
+    },
+    {
+      "symbol": "ABBV",
+      "side": "sell",
+      "qty": 12,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 283.99,
+      "est_value": 3407.82,
+      "conviction": 1.0,
+      "composite": 0.58,
+      "sentiment": "negative",
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: VETO flag from negative news forces a full exit.)",
+      "client_order_id": "C-23102026-1010-ABBV-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "63e9872c-5e36-4bad-a619-20b435921e9a"
+    },
+    {
+      "symbol": "PSX",
+      "side": "buy",
+      "qty": 52,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 284.31,
+      "est_value": 14783.86,
+      "conviction": 1.0,
+      "composite": 0.551,
+      "sentiment": "neutral",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said BUY: Positive composite, strong trend and 20\u2011day return fit the limited upside allocation.)",
+      "client_order_id": "C-23102026-1010-PSX-buy",
+      "status": "pending_new",
+      "stop_loss": 272.93,
+      "take_profit": 318.19,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "3a70fc73-6d08-46a3-a269-9086c8cc73bc"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    },
+    {
+      "symbol": "DELL",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    }
+  ],
+  "risk_notes": [
+    "bounce basket: DELL, A, PSX, EMR; leaders: ZS, MCK, MET"
+  ],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Composite is negative and trend is down, so we avoid adding in a risk\u2011off environment.)"
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and momentum keep it out of the limited risk\u2011off allocation."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Low composite and upcoming earnings create too much uncertainty to buy now."
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Although in the bounce list, its composite is near zero and trend is weak, so we stay on the sidelines.)"
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Strong composite, positive trend and solid 20\u2011day return justify keeping the position.)"
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and weak momentum make it unsuitable for new exposure."
+    },
+    {
+      "symbol": "XOM",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Not part of the bounce basket; we exit to stay aligned with the risk\u2011off strategy.)"
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said BUY: Positive composite, strong trend and 20\u2011day return fit the limited upside allocation.)"
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said TRIM: Slight loss and neutral momentum suggest cutting half to preserve capital.)"
+    },
+    {
+      "symbol": "ABBV",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: VETO flag from negative news forces a full exit.)"
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Top composite and strong trend merit keeping the position.)"
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Solid composite and volume support maintaining the holding.)"
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 2,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 14783.86,
+    "sell_value": 6854.61
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-23T10:12:03-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

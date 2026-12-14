@@ -1,0 +1,185 @@
+{
+  "plan_id": "B-19102026-1235",
+  "run_id": "19102026-1235",
+  "member": "B",
+  "experiment_id": "E2b",
+  "created_at_et": "2026-10-19T12:36:16-04:00",
+  "status": "submitted",
+  "strategy": "long_short",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 97741.45,
+  "cash": 60300.84,
+  "orders": [
+    {
+      "symbol": "CRL",
+      "side": "sell",
+      "qty": 16,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "high_beta",
+      "est_price": 300.71,
+      "est_value": 4811.36,
+      "conviction": 0.6,
+      "composite": 0.431,
+      "sentiment": "no news",
+      "reason": "Stretched and high\u2011beta; pullback likely, so reduce exposure.",
+      "client_order_id": "B-19102026-1235-CRL-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "18f8b652-2de3-4e7d-9835-d49913c81447"
+    },
+    {
+      "symbol": "MTD",
+      "side": "sell",
+      "qty": 2,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 1624.31,
+      "est_value": 3248.62,
+      "conviction": 0.6,
+      "composite": 0.706,
+      "sentiment": "no news",
+      "reason": "Stretched, high RSI and earnings risk; take partial profit.",
+      "client_order_id": "B-19102026-1235-MTD-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "424bcb2b-e299-4d7a-9a73-c28bbbdfac78"
+    },
+    {
+      "symbol": "SN",
+      "side": "sell",
+      "qty": 20,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 189.96,
+      "est_value": 3799.1,
+      "conviction": 0.6,
+      "composite": 0.613,
+      "sentiment": "no news",
+      "reason": "Stretched high\u2011beta with high RSI; trim to lock in gains.",
+      "client_order_id": "B-19102026-1235-SN-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "31849009-1a34-4263-85c5-e5d7993a705c"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "ZBRA",
+      "action": "TRIM",
+      "why": "anti-churn: bought today, minimum hold 1 day"
+    },
+    {
+      "symbol": "VLO",
+      "action": "TRIM",
+      "why": "anti-churn: bought today, minimum hold 1 day"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite is negative and trend is down, unsuitable for buying in a risk\u2011off environment."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Weak composite and negative trend support maintaining the existing short position."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "ANTI-CHURN bought today -> HOLD (was TRIM: Stretched high\u2011beta stock with high RSI; risk\u2011off calls for taking partial profits.)"
+    },
+    {
+      "symbol": "CRL",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Stretched and high\u2011beta; pullback likely, so reduce exposure."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Weak composite and short position aligns with the risk\u2011off short\u2011tool strategy."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Near\u2011zero composite and weak trend give no conviction to trade."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "ANTI-CHURN bought today -> HOLD (was TRIM: Stretched with upcoming earnings; reduce size to manage risk.)"
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite makes it a candidate for shorting, so keep flat for the tool."
+    },
+    {
+      "symbol": "MTD",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Stretched, high RSI and earnings risk; take partial profit."
+    },
+    {
+      "symbol": "RGA",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "Highest composite and strong trend; keep the position as the top long pick."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Moderate composite and no stretch; maintain current exposure."
+    },
+    {
+      "symbol": "SN",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Stretched high\u2011beta with high RSI; trim to lock in gains."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 3,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 11859.08
+  },
+  "traded_today": {
+    "bought": [
+      "VLO",
+      "ZBRA"
+    ],
+    "sold": [
+      "ANET",
+      "SNOW"
+    ]
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-19T12:36:30-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

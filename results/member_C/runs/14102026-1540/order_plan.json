@@ -1,0 +1,178 @@
+{
+  "plan_id": "C-14102026-1540",
+  "run_id": "14102026-1540",
+  "member": "C",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-14T15:41:02-04:00",
+  "status": "submitted",
+  "regime": "neutral",
+  "size_multiplier": 1.0,
+  "equity": 98706.8,
+  "cash": 33882.23,
+  "orders": [
+    {
+      "symbol": "KEYS",
+      "side": "sell",
+      "qty": 25,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "high_beta",
+      "est_price": 359.81,
+      "est_value": 8995.25,
+      "conviction": 0.8,
+      "composite": 0.137,
+      "sentiment": "no news",
+      "reason": "Low composite and weak trend indicate a losing position; cut to preserve capital.",
+      "client_order_id": "C-14102026-1540-KEYS-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "ab86ced3-5738-4b2a-b688-ddd2e38870e9"
+    },
+    {
+      "symbol": "XOM",
+      "side": "sell",
+      "qty": 41,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 177.18,
+      "est_value": 7264.38,
+      "conviction": 0.9,
+      "composite": 0.773,
+      "sentiment": "negative",
+      "reason": "VETO due to negative news; exit immediately.",
+      "client_order_id": "C-14102026-1540-XOM-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "36e34df2-b0c6-4563-948e-355b0de6fdae"
+    },
+    {
+      "symbol": "PSX",
+      "side": "buy",
+      "qty": 8,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 295.75,
+      "est_value": 2366.0,
+      "conviction": 0.9,
+      "composite": 0.867,
+      "sentiment": "neutral",
+      "reason": "Highest composite and strong trend; add aggressively.",
+      "client_order_id": "C-14102026-1540-PSX-buy",
+      "status": "pending_new",
+      "stop_loss": 279.27,
+      "take_profit": 328.71,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "8f6067c2-68fc-4bcd-8a95-2d8db4ac72c4"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "why": "already near target ($7,819 of $7,033)"
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "why": "already near target ($9,990 of $8,390)"
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "why": "already near target ($7,549 of $5,922)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite is negative and momentum weak, so we stay out."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "SELL",
+      "conviction": 0.8,
+      "reason": "Low composite and weak trend indicate a losing position; cut to preserve capital."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and upcoming earnings create uncertainty; we wait."
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Composite 0.49 with positive trend and no news makes it a good high\u2011beta add."
+    },
+    {
+      "symbol": "ZS",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Strong momentum but RSI overbought; we hold pending pullback."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Very low composite and negative sentiment; no entry."
+    },
+    {
+      "symbol": "XOM",
+      "action": "SELL",
+      "conviction": 0.9,
+      "reason": "VETO due to negative news; exit immediately."
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Highest composite and strong trend; add aggressively."
+    },
+    {
+      "symbol": "A",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Solid trend but over\u201120% 20\u2011day gain suggests waiting for pullback."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Strong fundamentals but earnings risk; hold current stake."
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top composite and robust momentum; increase position."
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Neutral composite with decent trend; modest addition."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 2,
+    "buy_value": 2366.0,
+    "sell_value": 16259.63
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-14T15:41:08-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

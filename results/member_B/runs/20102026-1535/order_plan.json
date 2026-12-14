@@ -1,0 +1,156 @@
+{
+  "plan_id": "B-20102026-1535",
+  "run_id": "20102026-1535",
+  "member": "B",
+  "experiment_id": "E2b",
+  "created_at_et": "2026-10-20T15:36:15-04:00",
+  "status": "submitted",
+  "strategy": "long_short",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 98333.15,
+  "cash": 88120.76,
+  "orders": [
+    {
+      "symbol": "ZBRA",
+      "side": "sell",
+      "qty": 5,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "high_beta",
+      "est_price": 384.62,
+      "est_value": 1923.1,
+      "conviction": 0.5,
+      "composite": 0.565,
+      "sentiment": "no news",
+      "reason": "Stretched with high RSI; reduce long exposure to limit risk in a defensive market.",
+      "client_order_id": "B-20102026-1535-ZBRA-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "a8aeffa3-b2a2-4021-bcf1-40f6af228ebc"
+    },
+    {
+      "symbol": "VLO",
+      "side": "sell",
+      "qty": 2,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 434.77,
+      "est_value": 869.54,
+      "conviction": 0.5,
+      "composite": 0.546,
+      "sentiment": "no news",
+      "reason": "Stretched and earnings\u2011risk flag; halve the long position to protect capital.",
+      "client_order_id": "B-20102026-1535-VLO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "66c40e61-0f1c-4f36-bd1b-19c69de9030d"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Weak composite and negative trend make it suitable to keep the short position in a risk\u2011off environment."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Negative composite and trend justify maintaining the short exposure during market weakness."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Stretched with high RSI; reduce long exposure to limit risk in a defensive market."
+    },
+    {
+      "symbol": "CRL",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Strong composite and upward trend keep it among the top long picks despite being stretched."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Weak composite and falling trend support keeping the short position in the current regime."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Low composite score and weak trend make it unattractive for a new long position."
+    },
+    {
+      "symbol": "VLO",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Stretched and earnings\u2011risk flag; halve the long position to protect capital."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Just meets the minimum composite but is not a top pick in a risk\u2011off market."
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "Highest composite and strong trend make it a core long holding despite earnings caution."
+    },
+    {
+      "symbol": "RGA",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "Top composite score and robust trend justify keeping the full long position."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Positive composite and trend keep it in the portfolio, though stretched."
+    },
+    {
+      "symbol": "SN",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Strong upward momentum and high 20\u2011day return merit retaining the long exposure."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 2,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 2792.64
+  },
+  "traded_today": {
+    "bought": [
+      "MTD",
+      "RGA",
+      "SN"
+    ],
+    "sold": [
+      "CRL",
+      "VLO",
+      "ZBRA"
+    ]
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-20T15:36:37-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

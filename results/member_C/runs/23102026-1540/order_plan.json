@@ -1,0 +1,154 @@
+{
+  "plan_id": "C-23102026-1540",
+  "run_id": "23102026-1540",
+  "member": "C",
+  "experiment_id": "E3",
+  "created_at_et": "2026-10-23T15:41:11-04:00",
+  "status": "submitted",
+  "strategy": "bounce",
+  "regime": "bear",
+  "risk_off": true,
+  "size_multiplier": 0.6,
+  "equity": 98620.89,
+  "cash": 15185.44,
+  "orders": [],
+  "skipped": [
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "why": "already near target ($12,423 of $12,328)"
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "why": "already near target ($11,970 of $12,328)"
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "why": "already near target ($14,713 of $14,793)"
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "why": "already near target ($14,978 of $14,793)"
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "why": "already near target ($14,749 of $14,793)"
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    },
+    {
+      "symbol": "DELL",
+      "action": "BUY",
+      "why": "already near target ($14,610 of $14,793)"
+    }
+  ],
+  "risk_notes": [
+    "bounce basket: DELL, A, PSX, EMR; leaders: ZS, MCK, MET"
+  ],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Composite -0.43 and negative trend signal further downside, so exit the position.)"
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and trend make it unattractive in a risk\u2011off environment; no position taken."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and upcoming earnings increase risk; stay out."
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Modest positive composite and trend justify keeping the existing stake but not expanding.)"
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said BUY: High composite (0.67) and strong upward momentum merit adding to the position.)"
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.1,
+      "reason": "VETO due to negative news prevents any exposure."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Strong fundamentals but earnings and negative sentiment warrant patience; hold off buying."
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: VETO flag and negative news trigger a full exit despite a decent composite.)"
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Positive trend but sub\u20110.5 composite suggests maintaining current exposure only.)"
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Solid composite but earnings risk and risk\u2011off stance lead to a wait\u2011and\u2011see approach."
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said BUY: Robust composite and trend support increasing the position.)"
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Weak composite and momentum do not meet the risk\u2011off criteria for entry.)"
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [
+      "A",
+      "DELL",
+      "EMR",
+      "MCK",
+      "MET",
+      "PSX",
+      "ZS"
+    ],
+    "sold": [
+      "ABBV",
+      "MET",
+      "XOM"
+    ]
+  },
+  "built_by": "risk_manager_agent"
+}

@@ -1,0 +1,644 @@
+{
+  "bars": {
+    "member": "C",
+    "request": "single batched StockBarsRequest",
+    "symbols": 16,
+    "lookback_days": 420,
+    "summary": [
+      {
+        "symbol": "DELL",
+        "last_close": 464.62,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 464.62
+      },
+      {
+        "symbol": "KEYS",
+        "last_close": 334.95,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 334.82
+      },
+      {
+        "symbol": "FCX",
+        "last_close": 69.11,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 69.11
+      },
+      {
+        "symbol": "EMR",
+        "last_close": 159.69,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 159.69
+      },
+      {
+        "symbol": "ZS",
+        "last_close": 214.76,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 214.76
+      },
+      {
+        "symbol": "CRWD",
+        "last_close": 226.21,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 226.21
+      },
+      {
+        "symbol": "XOM",
+        "last_close": 176.71,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 176.71
+      },
+      {
+        "symbol": "PSX",
+        "last_close": 289.78,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 289.78
+      },
+      {
+        "symbol": "A",
+        "last_close": 173.49,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 173.515
+      },
+      {
+        "symbol": "ABBV",
+        "last_close": 288.915,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 288.91
+      },
+      {
+        "symbol": "MCK",
+        "last_close": 1019.69,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 1019.69
+      },
+      {
+        "symbol": "MET",
+        "last_close": 100.83,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": 100.83
+      },
+      {
+        "symbol": "SPHB",
+        "last_close": 141.305,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": null
+      },
+      {
+        "symbol": "SPY",
+        "last_close": 769.49,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": null
+      },
+      {
+        "symbol": "VIXY",
+        "last_close": 16.79,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": null
+      },
+      {
+        "symbol": "QQQ",
+        "last_close": 719.735,
+        "last_date": "2026-10-20",
+        "bars": 289,
+        "latest_price": null
+      }
+    ]
+  },
+  "regime": {
+    "regime": "neutral",
+    "points": -1,
+    "size_multiplier": 1.0,
+    "risk_off": true,
+    "mode": "fast",
+    "notes": [
+      "SPY above EMA50",
+      "EMA50 above EMA200 (long-term uptrend)",
+      "SPY below EMA20 (short-term downtrend)",
+      "High beta lagging SPY by 4.8 pp over 5 days (risk aversion)",
+      "QQQ below EMA50",
+      "VIXY above 20-day average",
+      "RISK-OFF: SPHB lagging SPY by 4.8 pp in 5 days"
+    ],
+    "detail": {
+      "spy": {
+        "close": 769.49,
+        "ema20": 769.95,
+        "ema50": 765.07,
+        "ema200": 729.99,
+        "ret5_pct": -1.1,
+        "ret20_pct": -0.51
+      },
+      "high_beta_vs_spy_5d_pct": -4.83,
+      "qqq_above_ema50": false,
+      "vixy": {
+        "close": 16.79,
+        "sma20": 16.63
+      }
+    }
+  },
+  "account": {
+    "account": {
+      "equity": 98898.19,
+      "last_equity": 98720.8,
+      "cash": 66242.49,
+      "buying_power": 356405.93,
+      "status": "AccountStatus.ACTIVE",
+      "trading_blocked": false,
+      "pattern_day_trader": false
+    },
+    "market_open": true,
+    "positions": [
+      {
+        "symbol": "A",
+        "qty": 22.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 172.79,
+        "current_price": 173.515,
+        "market_value": 3817.33,
+        "unrealized_pl": 15.95,
+        "unrealized_plpc": 0.0042,
+        "unrealized_plpc_pct": 0.42,
+        "weight_pct": 3.86
+      },
+      {
+        "symbol": "ABBV",
+        "qty": 20.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 287.86,
+        "current_price": 288.905,
+        "market_value": 5778.1,
+        "unrealized_pl": 20.9,
+        "unrealized_plpc": 0.0036,
+        "unrealized_plpc_pct": 0.36,
+        "weight_pct": 5.84
+      },
+      {
+        "symbol": "MCK",
+        "qty": 4.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 966.91,
+        "current_price": 1019.25,
+        "market_value": 4077.0,
+        "unrealized_pl": 209.36,
+        "unrealized_plpc": 0.0541,
+        "unrealized_plpc_pct": 5.41,
+        "weight_pct": 4.12
+      },
+      {
+        "symbol": "MET",
+        "qty": 38.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 100.45,
+        "current_price": 100.83,
+        "market_value": 3831.54,
+        "unrealized_pl": 14.44,
+        "unrealized_plpc": 0.0038,
+        "unrealized_plpc_pct": 0.38,
+        "weight_pct": 3.87
+      },
+      {
+        "symbol": "PSX",
+        "qty": 28.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 291.5907,
+        "current_price": 289.94,
+        "market_value": 8118.32,
+        "unrealized_pl": -46.22,
+        "unrealized_plpc": -0.0057,
+        "unrealized_plpc_pct": -0.57,
+        "weight_pct": 8.21
+      },
+      {
+        "symbol": "XOM",
+        "qty": 24.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 174.89,
+        "current_price": 176.7468,
+        "market_value": 4241.9232,
+        "unrealized_pl": 44.5632,
+        "unrealized_plpc": 0.0106,
+        "unrealized_plpc_pct": 1.06,
+        "weight_pct": 4.29
+      },
+      {
+        "symbol": "ZS",
+        "qty": 13.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 213.12,
+        "current_price": 214.73,
+        "market_value": 2791.49,
+        "unrealized_pl": 20.93,
+        "unrealized_plpc": 0.0076,
+        "unrealized_plpc_pct": 0.76,
+        "weight_pct": 2.82
+      }
+    ]
+  },
+  "scores": {
+    "regime": "neutral",
+    "weights": {
+      "trend": 0.25,
+      "momentum": 0.25,
+      "volume": 0.15,
+      "volatility": 0.15,
+      "statistics": 0.2
+    },
+    "indicators_used": 15,
+    "buy_threshold": 0.35,
+    "rows": [
+      {
+        "symbol": "MCK",
+        "type": "general",
+        "price": 1019.69,
+        "composite": 0.89,
+        "trend": 0.95,
+        "momentum": 0.889,
+        "volume": 0.873,
+        "volatility": 0.945,
+        "statistics": 0.79,
+        "rsi": 77.5425,
+        "adx": 34.5973,
+        "ret20_pct": 14.3035,
+        "ret60_pct": 19.9706,
+        "natr_pct": 1.9738,
+        "atr": 20.1262,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "ABBV",
+        "type": "general",
+        "price": 288.91,
+        "composite": 0.814,
+        "trend": 0.925,
+        "momentum": 0.804,
+        "volume": 0.503,
+        "volatility": 0.952,
+        "statistics": 0.818,
+        "rsi": 71.8915,
+        "adx": 32.6479,
+        "ret20_pct": 9.5745,
+        "ret60_pct": 13.1802,
+        "natr_pct": 2.1275,
+        "atr": 6.1465,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "XOM",
+        "type": "general",
+        "price": 176.71,
+        "composite": 0.78,
+        "trend": 0.868,
+        "momentum": 0.751,
+        "volume": 0.725,
+        "volatility": 0.862,
+        "statistics": 0.688,
+        "rsi": 66.9738,
+        "adx": 27.9602,
+        "ret20_pct": 11.3625,
+        "ret60_pct": 14.8139,
+        "natr_pct": 2.0027,
+        "atr": 3.5389,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "PSX",
+        "type": "general",
+        "price": 289.78,
+        "composite": 0.643,
+        "trend": 0.971,
+        "momentum": 0.674,
+        "volume": 0.358,
+        "volatility": 0.186,
+        "statistics": 0.75,
+        "rsi": 66.3882,
+        "adx": 37.08,
+        "ret20_pct": 12.8625,
+        "ret60_pct": 40.2274,
+        "natr_pct": 2.9288,
+        "atr": 8.4872,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "MET",
+        "type": "general",
+        "price": 100.83,
+        "composite": 0.596,
+        "trend": 0.696,
+        "momentum": 0.495,
+        "volume": 0.432,
+        "volatility": 0.832,
+        "statistics": 0.545,
+        "rsi": 61.5553,
+        "adx": 15.2716,
+        "ret20_pct": 5.1024,
+        "ret60_pct": 6.2263,
+        "natr_pct": 1.8023,
+        "atr": 1.8173,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "A",
+        "type": "general",
+        "price": 173.515,
+        "composite": 0.496,
+        "trend": 0.949,
+        "momentum": 0.344,
+        "volume": 0.119,
+        "volatility": 0.183,
+        "statistics": 0.635,
+        "rsi": 61.1525,
+        "adx": 36.7739,
+        "ret20_pct": 3.8676,
+        "ret60_pct": 25.9364,
+        "natr_pct": 2.4985,
+        "atr": 4.3346,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "ZS",
+        "type": "general",
+        "price": 214.76,
+        "composite": 0.387,
+        "trend": 0.833,
+        "momentum": 0.196,
+        "volume": -0.042,
+        "volatility": 0.304,
+        "statistics": 0.452,
+        "rsi": 55.5668,
+        "adx": 21.2463,
+        "ret20_pct": 2.2107,
+        "ret60_pct": 45.7087,
+        "natr_pct": 4.6502,
+        "atr": 9.9868,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "EMR",
+        "type": "high_beta",
+        "price": 159.69,
+        "composite": 0.246,
+        "trend": 0.398,
+        "momentum": 0.117,
+        "volume": -0.007,
+        "volatility": 0.555,
+        "statistics": 0.173,
+        "rsi": 53.233,
+        "adx": 10.8507,
+        "ret20_pct": 3.5402,
+        "ret60_pct": 7.2897,
+        "natr_pct": 2.288,
+        "atr": 3.6537,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "FCX",
+        "type": "high_beta",
+        "price": 69.11,
+        "composite": -0.171,
+        "trend": -0.112,
+        "momentum": -0.334,
+        "volume": -0.175,
+        "volatility": 0.075,
+        "statistics": -0.22,
+        "rsi": 42.8557,
+        "adx": 12.0269,
+        "ret20_pct": -6.8473,
+        "ret60_pct": 10.4876,
+        "natr_pct": 3.7081,
+        "atr": 2.5626,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "KEYS",
+        "type": "high_beta",
+        "price": 334.82,
+        "composite": -0.308,
+        "trend": -0.323,
+        "momentum": -0.56,
+        "volume": -0.148,
+        "volatility": -0.029,
+        "statistics": -0.306,
+        "rsi": 39.5419,
+        "adx": 27.5962,
+        "ret20_pct": -3.556,
+        "ret60_pct": 6.8387,
+        "natr_pct": 3.6066,
+        "atr": 12.0805,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "CRWD",
+        "type": "general",
+        "price": 226.21,
+        "composite": -0.427,
+        "trend": -0.297,
+        "momentum": -0.59,
+        "volume": -0.819,
+        "volatility": -0.186,
+        "statistics": -0.274,
+        "rsi": 38.6583,
+        "adx": 23.6596,
+        "ret20_pct": -9.5341,
+        "ret60_pct": 25.6024,
+        "natr_pct": 5.0183,
+        "atr": 11.3518,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "DELL",
+        "type": "high_beta",
+        "price": 464.62,
+        "composite": -0.546,
+        "trend": -0.406,
+        "momentum": -0.7,
+        "volume": -0.67,
+        "volatility": -0.661,
+        "statistics": -0.348,
+        "rsi": 36.9524,
+        "adx": 25.0541,
+        "ret20_pct": -15.2617,
+        "ret60_pct": 9.0478,
+        "natr_pct": 6.4929,
+        "atr": 30.1673,
+        "hint": "HOLD"
+      }
+    ]
+  },
+  "news": {
+    "hours": 24,
+    "articles": 15,
+    "per_symbol": {
+      "DELL": {
+        "score": 0.563,
+        "label": "positive",
+        "articles": 3,
+        "negative_articles": 0,
+        "top_headline": "Elon Musk Just Dropped a Big Hint About SpaceX\u2019s $28.5 Trillion Opportunity \u2014 \u2018It Is Vastly Higher Than That\u2019"
+      },
+      "KEYS": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "FCX": {
+        "score": -0.12,
+        "label": "neutral",
+        "articles": 3,
+        "negative_articles": 1,
+        "top_headline": "Barclays Maintains Overweight on Freeport-McMoRan, Raises Price Target to $84"
+      },
+      "EMR": {
+        "score": 0.0,
+        "label": "neutral",
+        "articles": 1,
+        "negative_articles": 0,
+        "top_headline": "Morgan Stanley Maintains Underweight on Emerson Electric, Raises Price Target to $145"
+      },
+      "ZS": {
+        "score": 0.832,
+        "label": "positive",
+        "articles": 1,
+        "negative_articles": 0,
+        "top_headline": "Dan Ives Sees Cybersecurity Spending Doubling: 5 Stocks That Could Benefit"
+      },
+      "CRWD": {
+        "score": 0.832,
+        "label": "positive",
+        "articles": 1,
+        "negative_articles": 0,
+        "top_headline": "Dan Ives Sees Cybersecurity Spending Doubling: 5 Stocks That Could Benefit"
+      },
+      "XOM": {
+        "score": -0.25,
+        "label": "negative",
+        "articles": 4,
+        "negative_articles": 3,
+        "top_headline": "Chevron, ExxonMobil Stocks Hit 52-Week Highs as Fresh US-Israel Threats Against Iran Push Brent Crude to 5-Month Highs"
+      },
+      "PSX": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "A": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "ABBV": {
+        "score": 0.013,
+        "label": "neutral",
+        "articles": 2,
+        "negative_articles": 0,
+        "top_headline": "AbbVie Says Health Canada Approves Skyrizi For Moderate To Severe Plaque Psoriasis In Patients Aged 6 To Under 18"
+      },
+      "MCK": {
+        "score": 0.0,
+        "label": "neutral",
+        "articles": 1,
+        "negative_articles": 0,
+        "top_headline": "Mizuho Maintains Neutral on McKesson, Raises Price Target to $1020"
+      },
+      "MET": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      }
+    }
+  },
+  "earnings": {
+    "per_symbol": {
+      "DELL": {
+        "next_earnings": "2026-12-01",
+        "trading_days_to": 30,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "KEYS": {
+        "next_earnings": "2026-11-17",
+        "trading_days_to": 20,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "FCX": {
+        "next_earnings": "2026-10-22",
+        "trading_days_to": 2,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "EMR": {
+        "next_earnings": "2026-11-03",
+        "trading_days_to": 10,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "ZS": {
+        "next_earnings": "2026-12-03",
+        "trading_days_to": 32,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "CRWD": {
+        "next_earnings": "2026-11-25",
+        "trading_days_to": 26,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "XOM": {
+        "next_earnings": "2026-10-30",
+        "trading_days_to": 8,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "PSX": {
+        "next_earnings": "2026-11-04",
+        "trading_days_to": 11,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "A": {
+        "next_earnings": "2026-11-25",
+        "trading_days_to": 26,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "ABBV": {
+        "next_earnings": "2026-10-30",
+        "trading_days_to": 8,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "MCK": {
+        "next_earnings": "2026-11-04",
+        "trading_days_to": 11,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "MET": {
+        "next_earnings": "2026-11-04",
+        "trading_days_to": 11,
+        "confirmed": "no",
+        "cut_size": false
+      }
+    }
+  }
+}

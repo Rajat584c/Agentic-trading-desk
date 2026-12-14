@@ -1,0 +1,1803 @@
+timestamp_et,member,run_id,where,error,detail
+2026-10-13T12:31:37-04:00,A,13102026-1230,ensure_stop HPE,"{""available"":""0"",""code"":40310000,""existing_qty"":""102"",""held_for_orders"":""102"",""message"":""insufficient qty available for order (requested: 102, available: 0)"",""related_orders"":[""96c5fc1e-fe19-4281-9043-401cfb43ee96""],""symbol"":""HPE""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""102"",""held_for_orders"":""102"",""message"":""insufficient qty available for order (requested: 102, available: 0)"",""related_orders"":[""96c5fc1e-fe19-4281-9043-401cfb43ee96""],""symbol"":""HPE""}
+"
+2026-10-13T12:31:38-04:00,A,13102026-1230,ensure_stop MPC,"{""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""3bdbdcca-5e4e-4f37-a9de-c06f59870373""],""symbol"":""MPC""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""3bdbdcca-5e4e-4f37-a9de-c06f59870373""],""symbol"":""MPC""}
+"
+2026-10-13T12:31:38-04:00,A,13102026-1230,ensure_stop MSFT,"{""available"":""0"",""code"":40310000,""existing_qty"":""13"",""held_for_orders"":""13"",""message"":""insufficient qty available for order (requested: 12, available: 0)"",""related_orders"":[""79afa54d-49b5-49d7-8194-01837983e9d8""],""symbol"":""MSFT""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""13"",""held_for_orders"":""13"",""message"":""insufficient qty available for order (requested: 12, available: 0)"",""related_orders"":[""79afa54d-49b5-49d7-8194-01837983e9d8""],""symbol"":""MSFT""}
+"
+2026-10-13T12:31:41-04:00,A,13102026-1230,ensure_stop NDSN,"{""available"":""0"",""code"":40310000,""existing_qty"":""19"",""held_for_orders"":""19"",""message"":""insufficient qty available for order (requested: 16, available: 0)"",""related_orders"":[""955823e4-a470-47a7-b3f9-6fe4ab89f904""],""symbol"":""NDSN""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""19"",""held_for_orders"":""19"",""message"":""insufficient qty available for order (requested: 16, available: 0)"",""related_orders"":[""955823e4-a470-47a7-b3f9-6fe4ab89f904""],""symbol"":""NDSN""}
+"
+2026-10-13T12:31:41-04:00,A,13102026-1230,ensure_stop PLTR,"{""available"":""0"",""code"":40310000,""existing_qty"":""51"",""held_for_orders"":""51"",""message"":""insufficient qty available for order (requested: 51, available: 0)"",""related_orders"":[""16bc3165-023f-4c74-9970-b9c6cee64eae""],""symbol"":""PLTR""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""51"",""held_for_orders"":""51"",""message"":""insufficient qty available for order (requested: 51, available: 0)"",""related_orders"":[""16bc3165-023f-4c74-9970-b9c6cee64eae""],""symbol"":""PLTR""}
+"
+2026-10-13T12:31:41-04:00,A,13102026-1230,ensure_stop RVTY,"{""available"":""0"",""code"":40310000,""existing_qty"":""61"",""held_for_orders"":""61"",""message"":""insufficient qty available for order (requested: 58, available: 0)"",""related_orders"":[""86e5bb85-85f9-4225-9dc7-df893ad55e4a""],""symbol"":""RVTY""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""61"",""held_for_orders"":""61"",""message"":""insufficient qty available for order (requested: 58, available: 0)"",""related_orders"":[""86e5bb85-85f9-4225-9dc7-df893ad55e4a""],""symbol"":""RVTY""}
+"
+2026-10-13T12:31:42-04:00,A,13102026-1230,ensure_stop SCCO,"{""available"":""0"",""code"":40310000,""existing_qty"":""30"",""held_for_orders"":""30"",""message"":""insufficient qty available for order (requested: 30, available: 0)"",""related_orders"":[""bb4d82d2-446d-4392-b1ca-e5d31e68abf2""],""symbol"":""SCCO""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""30"",""held_for_orders"":""30"",""message"":""insufficient qty available for order (requested: 30, available: 0)"",""related_orders"":[""bb4d82d2-446d-4392-b1ca-e5d31e68abf2""],""symbol"":""SCCO""}
+"
+2026-10-13T12:31:42-04:00,A,13102026-1230,ensure_stop TEAM,"{""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 36, available: 0)"",""related_orders"":[""f3c6840e-761e-4f59-bb45-24c247342014""],""symbol"":""TEAM""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 36, available: 0)"",""related_orders"":[""f3c6840e-761e-4f59-bb45-24c247342014""],""symbol"":""TEAM""}
+"
+2026-10-13T12:31:42-04:00,A,13102026-1230,ensure_stop TMO,"{""available"":""0"",""code"":40310000,""existing_qty"":""9"",""held_for_orders"":""9"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""f563f5c0-251c-4628-94bb-bb627606acf2""],""symbol"":""TMO""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""9"",""held_for_orders"":""9"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""f563f5c0-251c-4628-94bb-bb627606acf2""],""symbol"":""TMO""}
+"
+2026-10-13T12:31:42-04:00,A,13102026-1230,ensure_stop V,"{""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""4cdf1c73-33b5-4dd7-afe1-46da37057bfc""],""symbol"":""V""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""4cdf1c73-33b5-4dd7-afe1-46da37057bfc""],""symbol"":""V""}
+"
+2026-10-13T12:31:43-04:00,A,13102026-1230,ensure_stop VEEV,"{""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 26, available: 0)"",""related_orders"":[""19baa61c-4206-484d-a570-ab609a5cc77a""],""symbol"":""VEEV""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 26, available: 0)"",""related_orders"":[""19baa61c-4206-484d-a570-ab609a5cc77a""],""symbol"":""VEEV""}
+"
+2026-10-13T12:31:45-04:00,A,13102026-1230,ensure_stop HPE,"{""available"":""0"",""code"":40310000,""existing_qty"":""130"",""held_for_orders"":""130"",""message"":""insufficient qty available for order (requested: 130, available: 0)"",""related_orders"":[""70dfd553-c0a3-4541-a78a-b6907d2d4371""],""symbol"":""HPE""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""130"",""held_for_orders"":""130"",""message"":""insufficient qty available for order (requested: 130, available: 0)"",""related_orders"":[""70dfd553-c0a3-4541-a78a-b6907d2d4371""],""symbol"":""HPE""}
+"
+2026-10-13T12:31:46-04:00,A,13102026-1230,ensure_stop MPC,"{""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""3bdbdcca-5e4e-4f37-a9de-c06f59870373""],""symbol"":""MPC""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""3bdbdcca-5e4e-4f37-a9de-c06f59870373""],""symbol"":""MPC""}
+"
+2026-10-13T12:31:46-04:00,A,13102026-1230,ensure_stop MSFT,"{""available"":""0"",""code"":40310000,""existing_qty"":""13"",""held_for_orders"":""13"",""message"":""insufficient qty available for order (requested: 13, available: 0)"",""related_orders"":[""cd726840-dce4-4e07-b3b4-36dfdeeb46bd""],""symbol"":""MSFT""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""13"",""held_for_orders"":""13"",""message"":""insufficient qty available for order (requested: 13, available: 0)"",""related_orders"":[""cd726840-dce4-4e07-b3b4-36dfdeeb46bd""],""symbol"":""MSFT""}
+"
+2026-10-13T12:31:46-04:00,A,13102026-1230,ensure_stop NDSN,"{""available"":""0"",""code"":40310000,""existing_qty"":""19"",""held_for_orders"":""19"",""message"":""insufficient qty available for order (requested: 19, available: 0)"",""related_orders"":[""955823e4-a470-47a7-b3f9-6fe4ab89f904""],""symbol"":""NDSN""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""19"",""held_for_orders"":""19"",""message"":""insufficient qty available for order (requested: 19, available: 0)"",""related_orders"":[""955823e4-a470-47a7-b3f9-6fe4ab89f904""],""symbol"":""NDSN""}
+"
+2026-10-13T12:31:47-04:00,A,13102026-1230,ensure_stop PLTR,"{""available"":""0"",""code"":40310000,""existing_qty"":""51"",""held_for_orders"":""51"",""message"":""insufficient qty available for order (requested: 51, available: 0)"",""related_orders"":[""16bc3165-023f-4c74-9970-b9c6cee64eae""],""symbol"":""PLTR""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""51"",""held_for_orders"":""51"",""message"":""insufficient qty available for order (requested: 51, available: 0)"",""related_orders"":[""16bc3165-023f-4c74-9970-b9c6cee64eae""],""symbol"":""PLTR""}
+"
+2026-10-13T12:31:47-04:00,A,13102026-1230,ensure_stop RVTY,"{""available"":""0"",""code"":40310000,""existing_qty"":""61"",""held_for_orders"":""61"",""message"":""insufficient qty available for order (requested: 61, available: 0)"",""related_orders"":[""86e5bb85-85f9-4225-9dc7-df893ad55e4a""],""symbol"":""RVTY""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""61"",""held_for_orders"":""61"",""message"":""insufficient qty available for order (requested: 61, available: 0)"",""related_orders"":[""86e5bb85-85f9-4225-9dc7-df893ad55e4a""],""symbol"":""RVTY""}
+"
+2026-10-13T12:31:47-04:00,A,13102026-1230,ensure_stop SCCO,"{""available"":""0"",""code"":40310000,""existing_qty"":""30"",""held_for_orders"":""30"",""message"":""insufficient qty available for order (requested: 30, available: 0)"",""related_orders"":[""bb4d82d2-446d-4392-b1ca-e5d31e68abf2""],""symbol"":""SCCO""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""30"",""held_for_orders"":""30"",""message"":""insufficient qty available for order (requested: 30, available: 0)"",""related_orders"":[""bb4d82d2-446d-4392-b1ca-e5d31e68abf2""],""symbol"":""SCCO""}
+"
+2026-10-13T12:31:48-04:00,A,13102026-1230,ensure_stop TEAM,"{""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 36, available: 0)"",""related_orders"":[""f3c6840e-761e-4f59-bb45-24c247342014""],""symbol"":""TEAM""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 36, available: 0)"",""related_orders"":[""f3c6840e-761e-4f59-bb45-24c247342014""],""symbol"":""TEAM""}
+"
+2026-10-13T12:31:48-04:00,A,13102026-1230,ensure_stop TMO,"{""available"":""0"",""code"":40310000,""existing_qty"":""9"",""held_for_orders"":""9"",""message"":""insufficient qty available for order (requested: 9, available: 0)"",""related_orders"":[""f563f5c0-251c-4628-94bb-bb627606acf2""],""symbol"":""TMO""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""9"",""held_for_orders"":""9"",""message"":""insufficient qty available for order (requested: 9, available: 0)"",""related_orders"":[""f563f5c0-251c-4628-94bb-bb627606acf2""],""symbol"":""TMO""}
+"
+2026-10-13T12:31:48-04:00,A,13102026-1230,ensure_stop V,"{""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""4cdf1c73-33b5-4dd7-afe1-46da37057bfc""],""symbol"":""V""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""4cdf1c73-33b5-4dd7-afe1-46da37057bfc""],""symbol"":""V""}
+"
+2026-10-13T12:31:48-04:00,A,13102026-1230,ensure_stop VEEV,"{""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 26, available: 0)"",""related_orders"":[""19baa61c-4206-484d-a570-ab609a5cc77a""],""symbol"":""VEEV""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 26, available: 0)"",""related_orders"":[""19baa61c-4206-484d-a570-ab609a5cc77a""],""symbol"":""VEEV""}
+"
+2026-10-13T12:36:30-04:00,B,13102026-1235,ensure_stop CRL,"{""available"":""0"",""code"":40310000,""existing_qty"":""9"",""held_for_orders"":""9"",""message"":""insufficient qty available for order (requested: 9, available: 0)"",""related_orders"":[""f9f7db0c-ac2f-4397-bf7c-8a0981c49f79""],""symbol"":""CRL""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""9"",""held_for_orders"":""9"",""message"":""insufficient qty available for order (requested: 9, available: 0)"",""related_orders"":[""f9f7db0c-ac2f-4397-bf7c-8a0981c49f79""],""symbol"":""CRL""}
+"
+2026-10-13T12:36:30-04:00,B,13102026-1235,ensure_stop RGA,"{""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""73704be2-0acc-48c7-82b6-6f235a473f50""],""symbol"":""RGA""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""73704be2-0acc-48c7-82b6-6f235a473f50""],""symbol"":""RGA""}
+"
+2026-10-13T12:36:31-04:00,B,13102026-1235,ensure_stop SNOW,"{""available"":""0"",""code"":40310000,""existing_qty"":""15"",""held_for_orders"":""15"",""message"":""insufficient qty available for order (requested: 9, available: 0)"",""related_orders"":[""23b6875c-bc98-4b39-a8c8-21c3b45c5fbb""],""symbol"":""SNOW""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""15"",""held_for_orders"":""15"",""message"":""insufficient qty available for order (requested: 9, available: 0)"",""related_orders"":[""23b6875c-bc98-4b39-a8c8-21c3b45c5fbb""],""symbol"":""SNOW""}
+"
+2026-10-13T12:36:33-04:00,B,13102026-1235,ensure_stop CRL,"{""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""6c0bc16a-3702-47c1-bc5d-b9ab55d480f6""],""symbol"":""CRL""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""6c0bc16a-3702-47c1-bc5d-b9ab55d480f6""],""symbol"":""CRL""}
+"
+2026-10-13T12:36:33-04:00,B,13102026-1235,ensure_stop RGA,"{""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""73704be2-0acc-48c7-82b6-6f235a473f50""],""symbol"":""RGA""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""73704be2-0acc-48c7-82b6-6f235a473f50""],""symbol"":""RGA""}
+"
+2026-10-13T12:36:34-04:00,B,13102026-1235,ensure_stop SNOW,"{""available"":""0"",""code"":40310000,""existing_qty"":""20"",""held_for_orders"":""20"",""message"":""insufficient qty available for order (requested: 20, available: 0)"",""related_orders"":[""4e2468c3-0c86-438b-a2d9-15f175b10d4a""],""symbol"":""SNOW""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""20"",""held_for_orders"":""20"",""message"":""insufficient qty available for order (requested: 20, available: 0)"",""related_orders"":[""4e2468c3-0c86-438b-a2d9-15f175b10d4a""],""symbol"":""SNOW""}
+"
+2026-10-13T12:41:32-04:00,C,13102026-1240,ensure_stop ABBV,"{""available"":""0"",""code"":40310000,""existing_qty"":""27"",""held_for_orders"":""27"",""message"":""insufficient qty available for order (requested: 27, available: 0)"",""related_orders"":[""a728d250-594a-476f-aeb0-a45739fa791f""],""symbol"":""ABBV""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""27"",""held_for_orders"":""27"",""message"":""insufficient qty available for order (requested: 27, available: 0)"",""related_orders"":[""a728d250-594a-476f-aeb0-a45739fa791f""],""symbol"":""ABBV""}
+"
+2026-10-13T12:41:32-04:00,C,13102026-1240,ensure_stop MCK,"{""available"":""0"",""code"":40310000,""existing_qty"":""8"",""held_for_orders"":""8"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""41706bae-33ec-435e-8974-a15d52ae062a""],""symbol"":""MCK""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""8"",""held_for_orders"":""8"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""41706bae-33ec-435e-8974-a15d52ae062a""],""symbol"":""MCK""}
+"
+2026-10-13T12:41:33-04:00,C,13102026-1240,ensure_stop MET,"{""available"":""0"",""code"":40310000,""existing_qty"":""76"",""held_for_orders"":""76"",""message"":""insufficient qty available for order (requested: 76, available: 0)"",""related_orders"":[""7351044e-fe63-4a7f-920c-d39fa6e583a7""],""symbol"":""MET""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""76"",""held_for_orders"":""76"",""message"":""insufficient qty available for order (requested: 76, available: 0)"",""related_orders"":[""7351044e-fe63-4a7f-920c-d39fa6e583a7""],""symbol"":""MET""}
+"
+2026-10-13T12:41:33-04:00,C,13102026-1240,ensure_stop PSX,"{""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""29a036af-9e04-4fb8-8911-85910a0d510d""],""symbol"":""PSX""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""29a036af-9e04-4fb8-8911-85910a0d510d""],""symbol"":""PSX""}
+"
+2026-10-13T12:41:33-04:00,C,13102026-1240,ensure_stop XOM,"{""available"":""0"",""code"":40310000,""existing_qty"":""41"",""held_for_orders"":""41"",""message"":""insufficient qty available for order (requested: 12, available: 0)"",""related_orders"":[""cce0dc51-a356-469f-8e19-b2fc24900722""],""symbol"":""XOM""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""41"",""held_for_orders"":""41"",""message"":""insufficient qty available for order (requested: 12, available: 0)"",""related_orders"":[""cce0dc51-a356-469f-8e19-b2fc24900722""],""symbol"":""XOM""}
+"
+2026-10-13T12:41:33-04:00,C,13102026-1240,ensure_stop ZS,"{""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 36, available: 0)"",""related_orders"":[""b3dbd6e9-0a76-404e-b3fc-ba7bacc0da16""],""symbol"":""ZS""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 36, available: 0)"",""related_orders"":[""b3dbd6e9-0a76-404e-b3fc-ba7bacc0da16""],""symbol"":""ZS""}
+"
+2026-10-13T12:41:36-04:00,C,13102026-1240,ensure_stop ABBV,"{""available"":""0"",""code"":40310000,""existing_qty"":""27"",""held_for_orders"":""27"",""message"":""insufficient qty available for order (requested: 27, available: 0)"",""related_orders"":[""a728d250-594a-476f-aeb0-a45739fa791f""],""symbol"":""ABBV""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""27"",""held_for_orders"":""27"",""message"":""insufficient qty available for order (requested: 27, available: 0)"",""related_orders"":[""a728d250-594a-476f-aeb0-a45739fa791f""],""symbol"":""ABBV""}
+"
+2026-10-13T12:41:36-04:00,C,13102026-1240,ensure_stop MCK,"{""available"":""0"",""code"":40310000,""existing_qty"":""8"",""held_for_orders"":""8"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""41706bae-33ec-435e-8974-a15d52ae062a""],""symbol"":""MCK""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""8"",""held_for_orders"":""8"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""41706bae-33ec-435e-8974-a15d52ae062a""],""symbol"":""MCK""}
+"
+2026-10-13T12:41:36-04:00,C,13102026-1240,ensure_stop MET,"{""available"":""0"",""code"":40310000,""existing_qty"":""76"",""held_for_orders"":""76"",""message"":""insufficient qty available for order (requested: 76, available: 0)"",""related_orders"":[""7351044e-fe63-4a7f-920c-d39fa6e583a7""],""symbol"":""MET""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""76"",""held_for_orders"":""76"",""message"":""insufficient qty available for order (requested: 76, available: 0)"",""related_orders"":[""7351044e-fe63-4a7f-920c-d39fa6e583a7""],""symbol"":""MET""}
+"
+2026-10-13T12:41:37-04:00,C,13102026-1240,ensure_stop PSX,"{""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""29a036af-9e04-4fb8-8911-85910a0d510d""],""symbol"":""PSX""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""29a036af-9e04-4fb8-8911-85910a0d510d""],""symbol"":""PSX""}
+"
+2026-10-13T12:41:37-04:00,C,13102026-1240,ensure_stop XOM,"{""available"":""0"",""code"":40310000,""existing_qty"":""41"",""held_for_orders"":""41"",""message"":""insufficient qty available for order (requested: 41, available: 0)"",""related_orders"":[""cce0dc51-a356-469f-8e19-b2fc24900722""],""symbol"":""XOM""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""41"",""held_for_orders"":""41"",""message"":""insufficient qty available for order (requested: 41, available: 0)"",""related_orders"":[""cce0dc51-a356-469f-8e19-b2fc24900722""],""symbol"":""XOM""}
+"
+2026-10-13T12:41:37-04:00,C,13102026-1240,ensure_stop ZS,"{""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 36, available: 0)"",""related_orders"":[""b3dbd6e9-0a76-404e-b3fc-ba7bacc0da16""],""symbol"":""ZS""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 36, available: 0)"",""related_orders"":[""b3dbd6e9-0a76-404e-b3fc-ba7bacc0da16""],""symbol"":""ZS""}
+"
+2026-10-13T15:31:36-04:00,A,13102026-1530,ensure_stop HPE,"{""available"":""0"",""code"":40310000,""existing_qty"":""130"",""held_for_orders"":""130"",""message"":""insufficient qty available for order (requested: 130, available: 0)"",""related_orders"":[""70dfd553-c0a3-4541-a78a-b6907d2d4371""],""symbol"":""HPE""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""130"",""held_for_orders"":""130"",""message"":""insufficient qty available for order (requested: 130, available: 0)"",""related_orders"":[""70dfd553-c0a3-4541-a78a-b6907d2d4371""],""symbol"":""HPE""}
+"
+2026-10-13T15:31:37-04:00,A,13102026-1530,ensure_stop MPC,"{""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""3bdbdcca-5e4e-4f37-a9de-c06f59870373""],""symbol"":""MPC""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""3bdbdcca-5e4e-4f37-a9de-c06f59870373""],""symbol"":""MPC""}
+"
+2026-10-13T15:31:37-04:00,A,13102026-1530,ensure_stop MSFT,"{""available"":""0"",""code"":40310000,""existing_qty"":""13"",""held_for_orders"":""13"",""message"":""insufficient qty available for order (requested: 13, available: 0)"",""related_orders"":[""cd726840-dce4-4e07-b3b4-36dfdeeb46bd""],""symbol"":""MSFT""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""13"",""held_for_orders"":""13"",""message"":""insufficient qty available for order (requested: 13, available: 0)"",""related_orders"":[""cd726840-dce4-4e07-b3b4-36dfdeeb46bd""],""symbol"":""MSFT""}
+"
+2026-10-13T15:31:37-04:00,A,13102026-1530,ensure_stop PLTR,"{""available"":""0"",""code"":40310000,""existing_qty"":""51"",""held_for_orders"":""51"",""message"":""insufficient qty available for order (requested: 51, available: 0)"",""related_orders"":[""16bc3165-023f-4c74-9970-b9c6cee64eae""],""symbol"":""PLTR""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""51"",""held_for_orders"":""51"",""message"":""insufficient qty available for order (requested: 51, available: 0)"",""related_orders"":[""16bc3165-023f-4c74-9970-b9c6cee64eae""],""symbol"":""PLTR""}
+"
+2026-10-13T15:31:38-04:00,A,13102026-1530,ensure_stop RVTY,"{""available"":""0"",""code"":40310000,""existing_qty"":""61"",""held_for_orders"":""61"",""message"":""insufficient qty available for order (requested: 61, available: 0)"",""related_orders"":[""86e5bb85-85f9-4225-9dc7-df893ad55e4a""],""symbol"":""RVTY""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""61"",""held_for_orders"":""61"",""message"":""insufficient qty available for order (requested: 61, available: 0)"",""related_orders"":[""86e5bb85-85f9-4225-9dc7-df893ad55e4a""],""symbol"":""RVTY""}
+"
+2026-10-13T15:31:39-04:00,A,13102026-1530,ensure_stop V,"{""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""4cdf1c73-33b5-4dd7-afe1-46da37057bfc""],""symbol"":""V""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""4cdf1c73-33b5-4dd7-afe1-46da37057bfc""],""symbol"":""V""}
+"
+2026-10-13T15:31:39-04:00,A,13102026-1530,ensure_stop VEEV,"{""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 26, available: 0)"",""related_orders"":[""19baa61c-4206-484d-a570-ab609a5cc77a""],""symbol"":""VEEV""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 26, available: 0)"",""related_orders"":[""19baa61c-4206-484d-a570-ab609a5cc77a""],""symbol"":""VEEV""}
+"
+2026-10-13T15:31:42-04:00,A,13102026-1530,ensure_stop HPE,"{""available"":""0"",""code"":40310000,""existing_qty"":""130"",""held_for_orders"":""130"",""message"":""insufficient qty available for order (requested: 130, available: 0)"",""related_orders"":[""70dfd553-c0a3-4541-a78a-b6907d2d4371""],""symbol"":""HPE""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""130"",""held_for_orders"":""130"",""message"":""insufficient qty available for order (requested: 130, available: 0)"",""related_orders"":[""70dfd553-c0a3-4541-a78a-b6907d2d4371""],""symbol"":""HPE""}
+"
+2026-10-13T15:31:43-04:00,A,13102026-1530,ensure_stop MPC,"{""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""3bdbdcca-5e4e-4f37-a9de-c06f59870373""],""symbol"":""MPC""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""3bdbdcca-5e4e-4f37-a9de-c06f59870373""],""symbol"":""MPC""}
+"
+2026-10-13T15:31:43-04:00,A,13102026-1530,ensure_stop MSFT,"{""available"":""0"",""code"":40310000,""existing_qty"":""13"",""held_for_orders"":""13"",""message"":""insufficient qty available for order (requested: 13, available: 0)"",""related_orders"":[""cd726840-dce4-4e07-b3b4-36dfdeeb46bd""],""symbol"":""MSFT""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""13"",""held_for_orders"":""13"",""message"":""insufficient qty available for order (requested: 13, available: 0)"",""related_orders"":[""cd726840-dce4-4e07-b3b4-36dfdeeb46bd""],""symbol"":""MSFT""}
+"
+2026-10-13T15:31:43-04:00,A,13102026-1530,ensure_stop PLTR,"{""available"":""0"",""code"":40310000,""existing_qty"":""51"",""held_for_orders"":""51"",""message"":""insufficient qty available for order (requested: 51, available: 0)"",""related_orders"":[""16bc3165-023f-4c74-9970-b9c6cee64eae""],""symbol"":""PLTR""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""51"",""held_for_orders"":""51"",""message"":""insufficient qty available for order (requested: 51, available: 0)"",""related_orders"":[""16bc3165-023f-4c74-9970-b9c6cee64eae""],""symbol"":""PLTR""}
+"
+2026-10-13T15:31:43-04:00,A,13102026-1530,ensure_stop RVTY,"{""available"":""0"",""code"":40310000,""existing_qty"":""61"",""held_for_orders"":""61"",""message"":""insufficient qty available for order (requested: 61, available: 0)"",""related_orders"":[""86e5bb85-85f9-4225-9dc7-df893ad55e4a""],""symbol"":""RVTY""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""61"",""held_for_orders"":""61"",""message"":""insufficient qty available for order (requested: 61, available: 0)"",""related_orders"":[""86e5bb85-85f9-4225-9dc7-df893ad55e4a""],""symbol"":""RVTY""}
+"
+2026-10-13T15:31:44-04:00,A,13102026-1530,ensure_stop V,"{""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""4cdf1c73-33b5-4dd7-afe1-46da37057bfc""],""symbol"":""V""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""18"",""held_for_orders"":""18"",""message"":""insufficient qty available for order (requested: 18, available: 0)"",""related_orders"":[""4cdf1c73-33b5-4dd7-afe1-46da37057bfc""],""symbol"":""V""}
+"
+2026-10-13T15:31:44-04:00,A,13102026-1530,ensure_stop VEEV,"{""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 26, available: 0)"",""related_orders"":[""19baa61c-4206-484d-a570-ab609a5cc77a""],""symbol"":""VEEV""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 26, available: 0)"",""related_orders"":[""19baa61c-4206-484d-a570-ab609a5cc77a""],""symbol"":""VEEV""}
+"
+2026-10-13T15:36:25-04:00,B,13102026-1535,ensure_stop AMD,"{""available"":""0"",""code"":40310000,""existing_qty"":""12"",""held_for_orders"":""12"",""message"":""insufficient qty available for order (requested: 12, available: 0)"",""related_orders"":[""e88b0377-c794-4870-af50-20387710856a""],""symbol"":""AMD""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""12"",""held_for_orders"":""12"",""message"":""insufficient qty available for order (requested: 12, available: 0)"",""related_orders"":[""e88b0377-c794-4870-af50-20387710856a""],""symbol"":""AMD""}
+"
+2026-10-13T15:36:25-04:00,B,13102026-1535,ensure_stop CRL,"{""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""6c0bc16a-3702-47c1-bc5d-b9ab55d480f6""],""symbol"":""CRL""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""6c0bc16a-3702-47c1-bc5d-b9ab55d480f6""],""symbol"":""CRL""}
+"
+2026-10-13T15:36:26-04:00,B,13102026-1535,ensure_stop MTD,"{""available"":""0"",""code"":40310000,""existing_qty"":""3"",""held_for_orders"":""3"",""message"":""insufficient qty available for order (requested: 3, available: 0)"",""related_orders"":[""5f8726dd-85d1-47a5-a8d7-70251bf17fc8""],""symbol"":""MTD""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""3"",""held_for_orders"":""3"",""message"":""insufficient qty available for order (requested: 3, available: 0)"",""related_orders"":[""5f8726dd-85d1-47a5-a8d7-70251bf17fc8""],""symbol"":""MTD""}
+"
+2026-10-13T15:36:26-04:00,B,13102026-1535,ensure_stop NTAP,"{""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 34, available: 0)"",""related_orders"":[""780a5171-602b-4829-9ba3-3acdba8fcf9b""],""symbol"":""NTAP""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 34, available: 0)"",""related_orders"":[""780a5171-602b-4829-9ba3-3acdba8fcf9b""],""symbol"":""NTAP""}
+"
+2026-10-13T15:36:26-04:00,B,13102026-1535,ensure_stop RGA,"{""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""73704be2-0acc-48c7-82b6-6f235a473f50""],""symbol"":""RGA""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""73704be2-0acc-48c7-82b6-6f235a473f50""],""symbol"":""RGA""}
+"
+2026-10-13T15:36:26-04:00,B,13102026-1535,ensure_stop SN,"{""available"":""0"",""code"":40310000,""existing_qty"":""35"",""held_for_orders"":""35"",""message"":""insufficient qty available for order (requested: 35, available: 0)"",""related_orders"":[""bfa931e5-81f9-4e87-8747-172dd302f4d7""],""symbol"":""SN""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""35"",""held_for_orders"":""35"",""message"":""insufficient qty available for order (requested: 35, available: 0)"",""related_orders"":[""bfa931e5-81f9-4e87-8747-172dd302f4d7""],""symbol"":""SN""}
+"
+2026-10-13T15:36:27-04:00,B,13102026-1535,ensure_stop SNOW,"{""available"":""0"",""code"":40310000,""existing_qty"":""20"",""held_for_orders"":""20"",""message"":""insufficient qty available for order (requested: 20, available: 0)"",""related_orders"":[""4e2468c3-0c86-438b-a2d9-15f175b10d4a""],""symbol"":""SNOW""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""20"",""held_for_orders"":""20"",""message"":""insufficient qty available for order (requested: 20, available: 0)"",""related_orders"":[""4e2468c3-0c86-438b-a2d9-15f175b10d4a""],""symbol"":""SNOW""}
+"
+2026-10-13T15:36:27-04:00,B,13102026-1535,ensure_stop VLO,"{""available"":""0"",""code"":40310000,""existing_qty"":""15"",""held_for_orders"":""15"",""message"":""insufficient qty available for order (requested: 15, available: 0)"",""related_orders"":[""44e7457e-50c6-44b7-9833-90b1e89a5840""],""symbol"":""VLO""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""15"",""held_for_orders"":""15"",""message"":""insufficient qty available for order (requested: 15, available: 0)"",""related_orders"":[""44e7457e-50c6-44b7-9833-90b1e89a5840""],""symbol"":""VLO""}
+"
+2026-10-13T15:36:27-04:00,B,13102026-1535,ensure_stop ZBRA,"{""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""501246bb-ca43-48ce-86ab-28cf87593e70""],""symbol"":""ZBRA""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""501246bb-ca43-48ce-86ab-28cf87593e70""],""symbol"":""ZBRA""}
+"
+2026-10-13T15:36:30-04:00,B,13102026-1535,ensure_stop AMD,"{""available"":""0"",""code"":40310000,""existing_qty"":""14"",""held_for_orders"":""14"",""message"":""insufficient qty available for order (requested: 14, available: 0)"",""related_orders"":[""c2548891-cdc0-4ed0-afa4-3f2552ffa768""],""symbol"":""AMD""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""14"",""held_for_orders"":""14"",""message"":""insufficient qty available for order (requested: 14, available: 0)"",""related_orders"":[""c2548891-cdc0-4ed0-afa4-3f2552ffa768""],""symbol"":""AMD""}
+"
+2026-10-13T15:36:30-04:00,B,13102026-1535,ensure_stop CRL,"{""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""6c0bc16a-3702-47c1-bc5d-b9ab55d480f6""],""symbol"":""CRL""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""6c0bc16a-3702-47c1-bc5d-b9ab55d480f6""],""symbol"":""CRL""}
+"
+2026-10-13T15:36:30-04:00,B,13102026-1535,ensure_stop EXPD,"{""available"":""0"",""code"":40310000,""existing_qty"":""34"",""held_for_orders"":""34"",""message"":""insufficient qty available for order (requested: 34, available: 0)"",""related_orders"":[""a2250a82-95ee-431d-899b-205e1bfbc9ab""],""symbol"":""EXPD""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""34"",""held_for_orders"":""34"",""message"":""insufficient qty available for order (requested: 34, available: 0)"",""related_orders"":[""a2250a82-95ee-431d-899b-205e1bfbc9ab""],""symbol"":""EXPD""}
+"
+2026-10-13T15:36:33-04:00,B,13102026-1535,ensure_stop MTD,"{""available"":""0"",""code"":40310000,""existing_qty"":""4"",""held_for_orders"":""4"",""message"":""insufficient qty available for order (requested: 4, available: 0)"",""related_orders"":[""c080d631-b7f5-4297-8a36-fcb0485181b7""],""symbol"":""MTD""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""4"",""held_for_orders"":""4"",""message"":""insufficient qty available for order (requested: 4, available: 0)"",""related_orders"":[""c080d631-b7f5-4297-8a36-fcb0485181b7""],""symbol"":""MTD""}
+"
+2026-10-13T15:36:33-04:00,B,13102026-1535,ensure_stop NTAP,"{""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 36, available: 0)"",""related_orders"":[""270d9a22-027a-4635-9cba-5e8bbe8977cd""],""symbol"":""NTAP""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""36"",""held_for_orders"":""36"",""message"":""insufficient qty available for order (requested: 36, available: 0)"",""related_orders"":[""270d9a22-027a-4635-9cba-5e8bbe8977cd""],""symbol"":""NTAP""}
+"
+2026-10-13T15:36:34-04:00,B,13102026-1535,ensure_stop RGA,"{""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""73704be2-0acc-48c7-82b6-6f235a473f50""],""symbol"":""RGA""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""29"",""held_for_orders"":""29"",""message"":""insufficient qty available for order (requested: 29, available: 0)"",""related_orders"":[""73704be2-0acc-48c7-82b6-6f235a473f50""],""symbol"":""RGA""}
+"
+2026-10-13T15:36:34-04:00,B,13102026-1535,ensure_stop SN,"{""available"":""0"",""code"":40310000,""existing_qty"":""35"",""held_for_orders"":""35"",""message"":""insufficient qty available for order (requested: 35, available: 0)"",""related_orders"":[""bfa931e5-81f9-4e87-8747-172dd302f4d7""],""symbol"":""SN""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""35"",""held_for_orders"":""35"",""message"":""insufficient qty available for order (requested: 35, available: 0)"",""related_orders"":[""bfa931e5-81f9-4e87-8747-172dd302f4d7""],""symbol"":""SN""}
+"
+2026-10-13T15:36:34-04:00,B,13102026-1535,ensure_stop SNOW,"{""available"":""0"",""code"":40310000,""existing_qty"":""20"",""held_for_orders"":""20"",""message"":""insufficient qty available for order (requested: 20, available: 0)"",""related_orders"":[""4e2468c3-0c86-438b-a2d9-15f175b10d4a""],""symbol"":""SNOW""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""20"",""held_for_orders"":""20"",""message"":""insufficient qty available for order (requested: 20, available: 0)"",""related_orders"":[""4e2468c3-0c86-438b-a2d9-15f175b10d4a""],""symbol"":""SNOW""}
+"
+2026-10-13T15:36:35-04:00,B,13102026-1535,ensure_stop VLO,"{""available"":""0"",""code"":40310000,""existing_qty"":""15"",""held_for_orders"":""15"",""message"":""insufficient qty available for order (requested: 15, available: 0)"",""related_orders"":[""44e7457e-50c6-44b7-9833-90b1e89a5840""],""symbol"":""VLO""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""15"",""held_for_orders"":""15"",""message"":""insufficient qty available for order (requested: 15, available: 0)"",""related_orders"":[""44e7457e-50c6-44b7-9833-90b1e89a5840""],""symbol"":""VLO""}
+"
+2026-10-13T15:36:35-04:00,B,13102026-1535,ensure_stop ZBRA,"{""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 26, available: 0)"",""related_orders"":[""501246bb-ca43-48ce-86ab-28cf87593e70""],""symbol"":""ZBRA""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""26"",""held_for_orders"":""26"",""message"":""insufficient qty available for order (requested: 26, available: 0)"",""related_orders"":[""501246bb-ca43-48ce-86ab-28cf87593e70""],""symbol"":""ZBRA""}
+"
+2026-10-13T15:41:10-04:00,C,13102026-1540,ensure_stop ABBV,"{""available"":""0"",""code"":40310000,""existing_qty"":""27"",""held_for_orders"":""27"",""message"":""insufficient qty available for order (requested: 27, available: 0)"",""related_orders"":[""a728d250-594a-476f-aeb0-a45739fa791f""],""symbol"":""ABBV""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""27"",""held_for_orders"":""27"",""message"":""insufficient qty available for order (requested: 27, available: 0)"",""related_orders"":[""a728d250-594a-476f-aeb0-a45739fa791f""],""symbol"":""ABBV""}
+"
+2026-10-13T15:41:10-04:00,C,13102026-1540,ensure_stop DELL,"{""available"":""0"",""code"":40310000,""existing_qty"":""16"",""held_for_orders"":""16"",""message"":""insufficient qty available for order (requested: 16, available: 0)"",""related_orders"":[""62eaf0d3-a98d-46c5-b060-d333a7717af8""],""symbol"":""DELL""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""16"",""held_for_orders"":""16"",""message"":""insufficient qty available for order (requested: 16, available: 0)"",""related_orders"":[""62eaf0d3-a98d-46c5-b060-d333a7717af8""],""symbol"":""DELL""}
+"
+2026-10-13T15:41:11-04:00,C,13102026-1540,ensure_stop EMR,"{""available"":""0"",""code"":40310000,""existing_qty"":""19"",""held_for_orders"":""19"",""message"":""insufficient qty available for order (requested: 14, available: 0)"",""related_orders"":[""38ac7306-fb54-4356-adcf-0c323e860cff""],""symbol"":""EMR""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""19"",""held_for_orders"":""19"",""message"":""insufficient qty available for order (requested: 14, available: 0)"",""related_orders"":[""38ac7306-fb54-4356-adcf-0c323e860cff""],""symbol"":""EMR""}
+"
+2026-10-13T15:41:11-04:00,C,13102026-1540,ensure_stop KEYS,"{""available"":""0"",""code"":40310000,""existing_qty"":""25"",""held_for_orders"":""25"",""message"":""insufficient qty available for order (requested: 13, available: 0)"",""related_orders"":[""d43683ef-127f-4234-af08-8467f75a635d""],""symbol"":""KEYS""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""25"",""held_for_orders"":""25"",""message"":""insufficient qty available for order (requested: 13, available: 0)"",""related_orders"":[""d43683ef-127f-4234-af08-8467f75a635d""],""symbol"":""KEYS""}
+"
+2026-10-13T15:41:11-04:00,C,13102026-1540,ensure_stop MCK,"{""available"":""0"",""code"":40310000,""existing_qty"":""8"",""held_for_orders"":""8"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""41706bae-33ec-435e-8974-a15d52ae062a""],""symbol"":""MCK""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""8"",""held_for_orders"":""8"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""41706bae-33ec-435e-8974-a15d52ae062a""],""symbol"":""MCK""}
+"
+2026-10-13T15:41:12-04:00,C,13102026-1540,ensure_stop MET,"{""available"":""0"",""code"":40310000,""existing_qty"":""76"",""held_for_orders"":""76"",""message"":""insufficient qty available for order (requested: 76, available: 0)"",""related_orders"":[""7351044e-fe63-4a7f-920c-d39fa6e583a7""],""symbol"":""MET""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""76"",""held_for_orders"":""76"",""message"":""insufficient qty available for order (requested: 76, available: 0)"",""related_orders"":[""7351044e-fe63-4a7f-920c-d39fa6e583a7""],""symbol"":""MET""}
+"
+2026-10-13T15:41:12-04:00,C,13102026-1540,ensure_stop XOM,"{""available"":""0"",""code"":40310000,""existing_qty"":""41"",""held_for_orders"":""41"",""message"":""insufficient qty available for order (requested: 41, available: 0)"",""related_orders"":[""cce0dc51-a356-469f-8e19-b2fc24900722""],""symbol"":""XOM""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""41"",""held_for_orders"":""41"",""message"":""insufficient qty available for order (requested: 41, available: 0)"",""related_orders"":[""cce0dc51-a356-469f-8e19-b2fc24900722""],""symbol"":""XOM""}
+"
+2026-10-13T15:41:15-04:00,C,13102026-1540,ensure_stop ABBV,"{""available"":""0"",""code"":40310000,""existing_qty"":""27"",""held_for_orders"":""27"",""message"":""insufficient qty available for order (requested: 27, available: 0)"",""related_orders"":[""a728d250-594a-476f-aeb0-a45739fa791f""],""symbol"":""ABBV""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""27"",""held_for_orders"":""27"",""message"":""insufficient qty available for order (requested: 27, available: 0)"",""related_orders"":[""a728d250-594a-476f-aeb0-a45739fa791f""],""symbol"":""ABBV""}
+"
+2026-10-13T15:41:15-04:00,C,13102026-1540,ensure_stop DELL,"{""available"":""0"",""code"":40310000,""existing_qty"":""16"",""held_for_orders"":""16"",""message"":""insufficient qty available for order (requested: 16, available: 0)"",""related_orders"":[""62eaf0d3-a98d-46c5-b060-d333a7717af8""],""symbol"":""DELL""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""16"",""held_for_orders"":""16"",""message"":""insufficient qty available for order (requested: 16, available: 0)"",""related_orders"":[""62eaf0d3-a98d-46c5-b060-d333a7717af8""],""symbol"":""DELL""}
+"
+2026-10-13T15:41:16-04:00,C,13102026-1540,ensure_stop EMR,"{""available"":""0"",""code"":40310000,""existing_qty"":""62"",""held_for_orders"":""62"",""message"":""insufficient qty available for order (requested: 62, available: 0)"",""related_orders"":[""7fe99f48-1c80-4702-afff-fbb2ccc91487""],""symbol"":""EMR""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""62"",""held_for_orders"":""62"",""message"":""insufficient qty available for order (requested: 62, available: 0)"",""related_orders"":[""7fe99f48-1c80-4702-afff-fbb2ccc91487""],""symbol"":""EMR""}
+"
+2026-10-13T15:41:16-04:00,C,13102026-1540,ensure_stop FCX,"{""available"":""0"",""code"":40310000,""existing_qty"":""107"",""held_for_orders"":""107"",""message"":""insufficient qty available for order (requested: 107, available: 0)"",""related_orders"":[""ca5fc86a-46cd-4927-9a05-19a456f09d2a""],""symbol"":""FCX""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""107"",""held_for_orders"":""107"",""message"":""insufficient qty available for order (requested: 107, available: 0)"",""related_orders"":[""ca5fc86a-46cd-4927-9a05-19a456f09d2a""],""symbol"":""FCX""}
+"
+2026-10-13T15:41:16-04:00,C,13102026-1540,ensure_stop KEYS,"{""available"":""0"",""code"":40310000,""existing_qty"":""25"",""held_for_orders"":""25"",""message"":""insufficient qty available for order (requested: 25, available: 0)"",""related_orders"":[""d43683ef-127f-4234-af08-8467f75a635d""],""symbol"":""KEYS""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""25"",""held_for_orders"":""25"",""message"":""insufficient qty available for order (requested: 25, available: 0)"",""related_orders"":[""d43683ef-127f-4234-af08-8467f75a635d""],""symbol"":""KEYS""}
+"
+2026-10-13T15:41:17-04:00,C,13102026-1540,ensure_stop MCK,"{""available"":""0"",""code"":40310000,""existing_qty"":""8"",""held_for_orders"":""8"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""41706bae-33ec-435e-8974-a15d52ae062a""],""symbol"":""MCK""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""8"",""held_for_orders"":""8"",""message"":""insufficient qty available for order (requested: 8, available: 0)"",""related_orders"":[""41706bae-33ec-435e-8974-a15d52ae062a""],""symbol"":""MCK""}
+"
+2026-10-13T15:41:17-04:00,C,13102026-1540,ensure_stop MET,"{""available"":""0"",""code"":40310000,""existing_qty"":""76"",""held_for_orders"":""76"",""message"":""insufficient qty available for order (requested: 76, available: 0)"",""related_orders"":[""7351044e-fe63-4a7f-920c-d39fa6e583a7""],""symbol"":""MET""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""76"",""held_for_orders"":""76"",""message"":""insufficient qty available for order (requested: 76, available: 0)"",""related_orders"":[""7351044e-fe63-4a7f-920c-d39fa6e583a7""],""symbol"":""MET""}
+"
+2026-10-13T15:41:17-04:00,C,13102026-1540,ensure_stop XOM,"{""available"":""0"",""code"":40310000,""existing_qty"":""41"",""held_for_orders"":""41"",""message"":""insufficient qty available for order (requested: 41, available: 0)"",""related_orders"":[""cce0dc51-a356-469f-8e19-b2fc24900722""],""symbol"":""XOM""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 249, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""41"",""held_for_orders"":""41"",""message"":""insufficient qty available for order (requested: 41, available: 0)"",""related_orders"":[""cce0dc51-a356-469f-8e19-b2fc24900722""],""symbol"":""XOM""}
+"
+2026-10-14T13:41:34-04:00,A,14102026-1340,submit_order NDSN,"{""code"":40310000,""message"":""cannot open a long buy while a short sell order is open""}","_agents/core/broker.py"", line 250, in _submit
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 250, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""code"":40310000,""message"":""cannot open a long buy while a short sell order is open""}
+"
+2026-10-14T13:44:14-04:00,C,14102026-1343,ensure_stop A,"{""available"":""0"",""code"":40310000,""existing_qty"":""41"",""held_for_orders"":""41"",""message"":""insufficient qty available for order (requested: 20, available: 0)"",""related_orders"":[""574f427d-3484-4d9b-987b-45fd42f69b36""],""symbol"":""A""}","^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 35, in _retry
+    return fn()
+           ^^^^
+  File ""~/Desktop/trading_agents/core/broker.py"", line 250, in <lambda>
+    o = _retry(lambda: self.trading.submit_order(req), attempts=2)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/trading/client.py"", line 100, in submit_order
+    response = self.post(""/orders"", data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 240, in post
+    return self._request(""POST"", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""~/Desktop/trading_agents/.venv/lib/python3.12/site-packages/alpaca/common/rest.py"", line 207, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {""available"":""0"",""code"":40310000,""existing_qty"":""41"",""held_for_orders"":""41"",""message"":""insufficient qty available for order (requested: 20, available: 0)"",""related_orders"":[""574f427d-3484-4d9b-987b-45fd42f69b36""],""symbol"":""A""}
+"

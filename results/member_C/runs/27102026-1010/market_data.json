@@ -1,0 +1,633 @@
+{
+  "bars": {
+    "member": "C",
+    "request": "single batched StockBarsRequest",
+    "symbols": 16,
+    "lookback_days": 420,
+    "summary": [
+      {
+        "symbol": "DELL",
+        "last_close": 487.305,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 487.595
+      },
+      {
+        "symbol": "KEYS",
+        "last_close": 329.79,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 329.79
+      },
+      {
+        "symbol": "FCX",
+        "last_close": 64.905,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 64.96
+      },
+      {
+        "symbol": "EMR",
+        "last_close": 163.01,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 163.01
+      },
+      {
+        "symbol": "ZS",
+        "last_close": 258.645,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 258.645
+      },
+      {
+        "symbol": "CRWD",
+        "last_close": 264.745,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 264.745
+      },
+      {
+        "symbol": "XOM",
+        "last_close": 182.77,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 182.77
+      },
+      {
+        "symbol": "PSX",
+        "last_close": 277.36,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 277.36
+      },
+      {
+        "symbol": "A",
+        "last_close": 176.69,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 176.69
+      },
+      {
+        "symbol": "ABBV",
+        "last_close": 285.675,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 285.675
+      },
+      {
+        "symbol": "MCK",
+        "last_close": 983.35,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 983.35
+      },
+      {
+        "symbol": "MET",
+        "last_close": 99.77,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": 99.57
+      },
+      {
+        "symbol": "SPHB",
+        "last_close": 139.81,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": null
+      },
+      {
+        "symbol": "QQQ",
+        "last_close": 714.71,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": null
+      },
+      {
+        "symbol": "VIXY",
+        "last_close": 17.47,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": null
+      },
+      {
+        "symbol": "SPY",
+        "last_close": 765.95,
+        "last_date": "2026-10-27",
+        "bars": 290,
+        "latest_price": null
+      }
+    ]
+  },
+  "regime": {
+    "regime": "neutral",
+    "points": 0,
+    "size_multiplier": 1.0,
+    "risk_off": false,
+    "mode": "fast",
+    "notes": [
+      "SPY above EMA50",
+      "EMA50 above EMA200 (long-term uptrend)",
+      "SPY below EMA20 (short-term downtrend)",
+      "High beta in line with SPY over 5 days",
+      "QQQ below EMA50",
+      "VIXY above 20-day average"
+    ],
+    "detail": {
+      "spy": {
+        "close": 765.95,
+        "ema20": 768.13,
+        "ema50": 765.14,
+        "ema200": 731.56,
+        "ret5_pct": -0.41,
+        "ret20_pct": 0.21
+      },
+      "high_beta_vs_spy_5d_pct": -0.71,
+      "qqq_above_ema50": false,
+      "vixy": {
+        "close": 17.47,
+        "sma20": 16.81
+      }
+    }
+  },
+  "account": {
+    "account": {
+      "equity": 99819.83,
+      "last_equity": 99815.65,
+      "cash": 26754.75,
+      "buying_power": 311601.21,
+      "status": "AccountStatus.ACTIVE",
+      "trading_blocked": false,
+      "pattern_day_trader": false
+    },
+    "market_open": true,
+    "positions": [
+      {
+        "symbol": "A",
+        "qty": 87.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 171.9521,
+        "current_price": 176.395,
+        "market_value": 15346.365,
+        "unrealized_pl": 386.535,
+        "unrealized_plpc": 0.0258,
+        "unrealized_plpc_pct": 2.58,
+        "weight_pct": 15.37
+      },
+      {
+        "symbol": "DELL",
+        "qty": 32.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 463.995,
+        "current_price": 487.595,
+        "market_value": 15603.04,
+        "unrealized_pl": 755.2,
+        "unrealized_plpc": 0.0509,
+        "unrealized_plpc_pct": 5.09,
+        "weight_pct": 15.63
+      },
+      {
+        "symbol": "EMR",
+        "qty": 91.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 161.66,
+        "current_price": 163.01,
+        "market_value": 14833.91,
+        "unrealized_pl": 122.85,
+        "unrealized_plpc": 0.0083,
+        "unrealized_plpc_pct": 0.83,
+        "weight_pct": 14.86
+      },
+      {
+        "symbol": "MCK",
+        "qty": 12.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 1011.67,
+        "current_price": 982.47,
+        "market_value": 11789.64,
+        "unrealized_pl": -350.4,
+        "unrealized_plpc": -0.0289,
+        "unrealized_plpc_pct": -2.89,
+        "weight_pct": 11.81
+      },
+      {
+        "symbol": "MET",
+        "qty": 62.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 99.97,
+        "current_price": 99.57,
+        "market_value": 6173.34,
+        "unrealized_pl": -24.8,
+        "unrealized_plpc": -0.004,
+        "unrealized_plpc_pct": -0.4,
+        "weight_pct": 6.18
+      },
+      {
+        "symbol": "ZS",
+        "qty": 36.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 240.6808,
+        "current_price": 258.855,
+        "market_value": 9318.78,
+        "unrealized_pl": 654.27,
+        "unrealized_plpc": 0.0755,
+        "unrealized_plpc_pct": 7.55,
+        "weight_pct": 9.34
+      }
+    ]
+  },
+  "scores": {
+    "regime": "neutral",
+    "weights": {
+      "trend": 0.25,
+      "momentum": 0.25,
+      "volume": 0.15,
+      "volatility": 0.15,
+      "statistics": 0.2
+    },
+    "indicators_used": 15,
+    "buy_threshold": 0.35,
+    "rows": [
+      {
+        "symbol": "XOM",
+        "type": "general",
+        "price": 182.77,
+        "composite": 0.804,
+        "trend": 0.905,
+        "momentum": 0.736,
+        "volume": 0.83,
+        "volatility": 0.819,
+        "statistics": 0.733,
+        "rsi": 72.076,
+        "adx": 30.6925,
+        "ret20_pct": 13.2334,
+        "ret60_pct": 18.6279,
+        "natr_pct": 1.9691,
+        "atr": 3.599,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "ZS",
+        "type": "general",
+        "price": 258.645,
+        "composite": 0.797,
+        "trend": 0.899,
+        "momentum": 0.838,
+        "volume": 0.566,
+        "volatility": 0.625,
+        "statistics": 0.919,
+        "rsi": 71.9902,
+        "adx": 27.8905,
+        "ret20_pct": 30.3326,
+        "ret60_pct": 67.5053,
+        "natr_pct": 4.2223,
+        "atr": 10.9208,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "ABBV",
+        "type": "general",
+        "price": 285.675,
+        "composite": 0.612,
+        "trend": 0.896,
+        "momentum": 0.571,
+        "volume": 0.517,
+        "volatility": 0.252,
+        "statistics": 0.651,
+        "rsi": 65.0177,
+        "adx": 32.5303,
+        "ret20_pct": 9.1988,
+        "ret60_pct": 17.277,
+        "natr_pct": 2.0581,
+        "atr": 5.8796,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "A",
+        "type": "general",
+        "price": 176.69,
+        "composite": 0.55,
+        "trend": 0.921,
+        "momentum": 0.384,
+        "volume": 0.088,
+        "volatility": 0.318,
+        "statistics": 0.815,
+        "rsi": 61.8464,
+        "adx": 33.2082,
+        "ret20_pct": 1.1102,
+        "ret60_pct": 26.6958,
+        "natr_pct": 2.5539,
+        "atr": 4.5124,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "MCK",
+        "type": "general",
+        "price": 983.35,
+        "composite": 0.54,
+        "trend": 0.923,
+        "momentum": 0.405,
+        "volume": 0.508,
+        "volatility": 0.233,
+        "statistics": 0.484,
+        "rsi": 59.478,
+        "adx": 36.5016,
+        "ret20_pct": 13.7136,
+        "ret60_pct": 19.3502,
+        "natr_pct": 1.9374,
+        "atr": 19.0511,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "CRWD",
+        "type": "general",
+        "price": 264.745,
+        "composite": 0.318,
+        "trend": 0.826,
+        "momentum": 0.192,
+        "volume": -0.302,
+        "volatility": 0.196,
+        "statistics": 0.398,
+        "rsi": 59.0273,
+        "adx": 20.0016,
+        "ret20_pct": 0.7746,
+        "ret60_pct": 30.6931,
+        "natr_pct": 4.5611,
+        "atr": 12.0752,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "EMR",
+        "type": "high_beta",
+        "price": 163.01,
+        "composite": 0.307,
+        "trend": 0.458,
+        "momentum": 0.207,
+        "volume": 0.128,
+        "volatility": 0.252,
+        "statistics": 0.417,
+        "rsi": 58.6272,
+        "adx": 10.9879,
+        "ret20_pct": 3.6597,
+        "ret60_pct": 5.6312,
+        "natr_pct": 2.3237,
+        "atr": 3.7879,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "MET",
+        "type": "general",
+        "price": 99.57,
+        "composite": 0.307,
+        "trend": 0.607,
+        "momentum": 0.137,
+        "volume": 0.341,
+        "volatility": 0.174,
+        "statistics": 0.218,
+        "rsi": 52.899,
+        "adx": 14.5832,
+        "ret20_pct": 4.7949,
+        "ret60_pct": 4.2311,
+        "natr_pct": 2.0025,
+        "atr": 1.9979,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "PSX",
+        "type": "general",
+        "price": 277.36,
+        "composite": 0.301,
+        "trend": 0.654,
+        "momentum": -0.028,
+        "volume": 0.269,
+        "volatility": 0.185,
+        "statistics": 0.384,
+        "rsi": 50.9629,
+        "adx": 32.859,
+        "ret20_pct": 10.0417,
+        "ret60_pct": 35.2118,
+        "natr_pct": 3.2339,
+        "atr": 8.9696,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "DELL",
+        "type": "high_beta",
+        "price": 487.595,
+        "composite": -0.257,
+        "trend": -0.23,
+        "momentum": -0.535,
+        "volume": -0.552,
+        "volatility": 0.15,
+        "statistics": -0.027,
+        "rsi": 45.8536,
+        "adx": 22.987,
+        "ret20_pct": -9.5691,
+        "ret60_pct": 13.7155,
+        "natr_pct": 6.018,
+        "atr": 29.326,
+        "hint": "SELL"
+      },
+      {
+        "symbol": "KEYS",
+        "type": "high_beta",
+        "price": 329.79,
+        "composite": -0.415,
+        "trend": -0.591,
+        "momentum": -0.6,
+        "volume": -0.346,
+        "volatility": -0.151,
+        "statistics": -0.215,
+        "rsi": 43.0585,
+        "adx": 31.5268,
+        "ret20_pct": -8.5162,
+        "ret60_pct": 2.4415,
+        "natr_pct": 3.892,
+        "atr": 12.8356,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "FCX",
+        "type": "high_beta",
+        "price": 64.96,
+        "composite": -0.501,
+        "trend": -0.555,
+        "momentum": -0.715,
+        "volume": -0.309,
+        "volatility": -0.379,
+        "statistics": -0.401,
+        "rsi": 33.5837,
+        "adx": 18.267,
+        "ret20_pct": -8.0926,
+        "ret60_pct": 2.1965,
+        "natr_pct": 3.7363,
+        "atr": 2.425,
+        "hint": "HOLD"
+      }
+    ]
+  },
+  "news": {
+    "hours": 24,
+    "articles": 24,
+    "per_symbol": {
+      "DELL": {
+        "score": 0.542,
+        "label": "positive",
+        "articles": 1,
+        "negative_articles": 0,
+        "top_headline": "'We're Trading Them Like Baseball Cards': Mark Cuban Warns \u2018Everything\u2019s a Meme Stock\u2019 as AAPL, GOOGL and MU Fuel Market Bubble Fears"
+      },
+      "KEYS": {
+        "score": 0.0,
+        "label": "neutral",
+        "articles": 1,
+        "negative_articles": 0,
+        "top_headline": "Keysight Technologies Joins 6G-ROCKET Consortium"
+      },
+      "FCX": {
+        "score": 0.199,
+        "label": "positive",
+        "articles": 7,
+        "negative_articles": 1,
+        "top_headline": "Visa, Coca-Cola On Deck Tuesday As Payments Growth, Global Demand Face Test"
+      },
+      "EMR": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "ZS": {
+        "score": -0.67,
+        "label": "negative",
+        "articles": 1,
+        "negative_articles": 1,
+        "top_headline": "Blackmail, Deception, Shutdown Resistance: Anthropic Lists AI Risks Ahead of IPO"
+      },
+      "CRWD": {
+        "score": 0.259,
+        "label": "positive",
+        "articles": 3,
+        "negative_articles": 1,
+        "top_headline": "10 Information Technology Stocks Whale Activity In Today\u2019s Session"
+      },
+      "XOM": {
+        "score": 0.118,
+        "label": "neutral",
+        "articles": 4,
+        "negative_articles": 0,
+        "top_headline": "ExxonMobil, Leidos, eBay and More: CNBC\u2019s \u2018Final Trades\u2019"
+      },
+      "PSX": {
+        "score": -0.29,
+        "label": "negative",
+        "articles": 2,
+        "negative_articles": 1,
+        "top_headline": "Jamie Raskin Warns American Oil Companies Against Helping Putin Sell Russian Diesel Under Trump\u2019s Deal: \u2018Proceed at Your Own Risk\u2019"
+      },
+      "A": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "ABBV": {
+        "score": 0.167,
+        "label": "positive",
+        "articles": 3,
+        "negative_articles": 0,
+        "top_headline": "AbbVie Submits BLA To FDA For Etentamig, Second-Gen BCMA X CD3 Bispecific Antibody T-Cell Engager Administered Intravenously For Treatment Of Adults With Relaps"
+      },
+      "MCK": {
+        "score": 0.502,
+        "label": "positive",
+        "articles": 2,
+        "negative_articles": 0,
+        "top_headline": "Study Highlights Impact of Ambient AI on Oncology Practice Efficiency"
+      },
+      "MET": {
+        "score": 0.66,
+        "label": "positive",
+        "articles": 1,
+        "negative_articles": 0,
+        "top_headline": "MetLife Foundation Partners with Apparo to Support Nonprofit Technology and Cybersecurity"
+      }
+    }
+  },
+  "earnings": {
+    "per_symbol": {
+      "DELL": {
+        "next_earnings": "2026-12-01",
+        "trading_days_to": 25,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "KEYS": {
+        "next_earnings": "2026-11-17",
+        "trading_days_to": 15,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "FCX": {
+        "next_earnings": "2026-10-22",
+        "trading_days_to": -3,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "EMR": {
+        "next_earnings": "2026-11-03",
+        "trading_days_to": 5,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "ZS": {
+        "next_earnings": "2026-12-03",
+        "trading_days_to": 27,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "CRWD": {
+        "next_earnings": "2026-11-25",
+        "trading_days_to": 21,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "XOM": {
+        "next_earnings": "2026-10-30",
+        "trading_days_to": 3,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "PSX": {
+        "next_earnings": "2026-11-04",
+        "trading_days_to": 6,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "A": {
+        "next_earnings": "2026-11-25",
+        "trading_days_to": 21,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "ABBV": {
+        "next_earnings": "2026-10-30",
+        "trading_days_to": 3,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "MCK": {
+        "next_earnings": "2026-11-04",
+        "trading_days_to": 6,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "MET": {
+        "next_earnings": "2026-11-04",
+        "trading_days_to": 6,
+        "confirmed": "no",
+        "cut_size": false
+      }
+    }
+  }
+}

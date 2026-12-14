@@ -1,0 +1,141 @@
+{
+  "plan_id": "C-15102026-1540",
+  "run_id": "15102026-1540",
+  "member": "C",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-15T15:41:08-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 98757.56,
+  "cash": 44848.37,
+  "orders": [
+    {
+      "symbol": "ZS",
+      "side": "sell",
+      "qty": 4,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 219.87,
+      "est_value": 879.48,
+      "conviction": 0.6,
+      "composite": 0.574,
+      "sentiment": "neutral",
+      "reason": "Underperforming with -5% P&L and weak momentum, cut half to limit loss.",
+      "client_order_id": "C-15102026-1540-ZS-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "a85121f7-ef52-46d1-bbde-9143fa4e4253"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "why": "already near target ($7,974 of $7,999)"
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "why": "already near target ($8,054 of $7,555)"
+    },
+    {
+      "symbol": "ABBV",
+      "action": "BUY",
+      "why": "already near target ($7,681 of $6,666)"
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "why": "already near target ($7,618 of $6,666)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Composite -0.49 and weak momentum make it unsuitable despite positive sentiment."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Negative composite and weak trend indicate no new exposure."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Near\u2011zero composite and upcoming earnings caution suggest waiting for a clearer signal."
+    },
+    {
+      "symbol": "EMR",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Modest positive composite but weakening trend; keep current position."
+    },
+    {
+      "symbol": "ZS",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Underperforming with -5% P&L and weak momentum, cut half to limit loss."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Negative composite and weak signals; no action."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Strong composite but earnings risk; avoid adding now."
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong composite and bullish trend justify increasing exposure."
+    },
+    {
+      "symbol": "A",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Strong trend but fading momentum; maintain current stake."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "High composite and bullish trend merit a modest addition despite earnings caution."
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Top\u2011ranked composite with strong momentum; increase position aggressively."
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Positive composite and stable trend support a moderate add."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 1,
+    "buy_value": 0,
+    "sell_value": 879.48
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-15T15:41:13-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

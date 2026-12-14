@@ -1,0 +1,143 @@
+{
+  "plan_id": "A-14102026-1530",
+  "run_id": "14102026-1530",
+  "member": "A",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-14T15:31:16-04:00",
+  "status": "submitted",
+  "regime": "neutral",
+  "size_multiplier": 1.0,
+  "equity": 98376.28,
+  "cash": 45763.41,
+  "orders": [
+    {
+      "symbol": "V",
+      "side": "buy",
+      "qty": 17,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 390.58,
+      "est_value": 6639.86,
+      "conviction": 0.8,
+      "composite": 0.759,
+      "sentiment": "negative",
+      "reason": "High composite 0.76 and bullish market make it a prime addition.",
+      "client_order_id": "A-14102026-1530-V-buy",
+      "status": "pending_new",
+      "stop_loss": 378.04,
+      "take_profit": 415.66,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "fa054b11-6fd4-478f-bb61-9bdd4832b717"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "why": "already near target ($8,658 of $7,009)"
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "why": "already near target ($7,690 of $6,271)"
+    },
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "why": "already near target ($10,233 of $8,362)"
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "why": "already near target ($9,322 of $7,870)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Composite 0.67, strong trend and high\u2011beta momentum justify adding to the position."
+    },
+    {
+      "symbol": "HPE",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite 0.19 and weak trend do not merit new exposure despite risk\u2011on bias."
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and weak momentum suggest staying out."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "High\u2011beta with composite 0.52 and solid trend makes it a good add on in a bullish regime."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Strong composite but upcoming earnings create caution, so we keep the existing position."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Decent composite but weakening momentum and current loss warrant no additional exposure."
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top composite 0.89 and strong trend justify a sizable addition."
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Composite 0.72 and strong trend offset the modest loss, supporting a buy."
+    },
+    {
+      "symbol": "TMO",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Moderate composite and earnings caution lead us to maintain the current stake."
+    },
+    {
+      "symbol": "V",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "High composite 0.76 and bullish market make it a prime addition."
+    },
+    {
+      "symbol": "NDSN",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite at the threshold 0.35 with weak trend, not worth entering now."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Very low composite and weak signals advise staying out."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 0,
+    "buy_value": 6639.86,
+    "sell_value": 0
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-14T15:31:38-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

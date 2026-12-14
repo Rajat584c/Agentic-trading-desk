@@ -1,0 +1,309 @@
+{
+  "plan_id": "B-21102026-1005",
+  "run_id": "21102026-1005",
+  "member": "B",
+  "experiment_id": "E2b",
+  "created_at_et": "2026-10-21T10:06:13-04:00",
+  "status": "submitted",
+  "strategy": "long_short",
+  "regime": "neutral",
+  "risk_off": false,
+  "size_multiplier": 1.0,
+  "equity": 98139.29,
+  "cash": 90906.53,
+  "orders": [
+    {
+      "symbol": "MTD",
+      "side": "sell",
+      "qty": 2,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 1647.01,
+      "est_value": 3294.02,
+      "conviction": 0.5,
+      "composite": 0.762,
+      "sentiment": "no news",
+      "reason": "High RSI and upcoming earnings create overbought risk, so we reduce the position.",
+      "client_order_id": "B-21102026-1005-MTD-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "3a151f35-ff0f-466d-affc-66f9f46f8f5d"
+    },
+    {
+      "symbol": "RGA",
+      "side": "sell",
+      "qty": 13,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 268.48,
+      "est_value": 3490.24,
+      "conviction": 0.6,
+      "composite": 0.81,
+      "sentiment": "neutral",
+      "reason": "RSI 75 indicates overbought conditions; trimming locks gains while the trend remains strong.",
+      "client_order_id": "B-21102026-1005-RGA-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "9500c705-07fd-4ed4-8ccc-d302774d65fc"
+    },
+    {
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": 14,
+      "action": "COVER",
+      "order_kind": "cover",
+      "stock_type": "high_beta",
+      "est_price": 543.29,
+      "est_value": 7606.06,
+      "conviction": 1.0,
+      "composite": -0.283,
+      "sentiment": "positive",
+      "reason": "STRATEGY cover: market no longer risk-off",
+      "client_order_id": "B-21102026-1005-AMD-cover",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "c6dcdae0-c660-4809-b0a2-2012dc697fcc"
+    },
+    {
+      "symbol": "ANET",
+      "side": "buy",
+      "qty": 42,
+      "action": "COVER",
+      "order_kind": "cover",
+      "stock_type": "high_beta",
+      "est_price": 183.88,
+      "est_value": 7722.96,
+      "conviction": 1.0,
+      "composite": -0.404,
+      "sentiment": "positive",
+      "reason": "STRATEGY cover: market no longer risk-off",
+      "client_order_id": "B-21102026-1005-ANET-cover",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "48486896-7179-4ad2-ad95-63d4e18c03a5"
+    },
+    {
+      "symbol": "SNOW",
+      "side": "buy",
+      "qty": 24,
+      "action": "COVER",
+      "order_kind": "cover",
+      "stock_type": "general",
+      "est_price": 323.93,
+      "est_value": 7774.32,
+      "conviction": 1.0,
+      "composite": -0.164,
+      "sentiment": "no news",
+      "reason": "STRATEGY cover: market no longer risk-off",
+      "client_order_id": "B-21102026-1005-SNOW-cover",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "28a635f9-7506-4973-becd-95bb7135d49c"
+    },
+    {
+      "symbol": "SN",
+      "side": "buy",
+      "qty": 3,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 198.74,
+      "est_value": 596.21,
+      "conviction": 0.8,
+      "composite": 0.699,
+      "sentiment": "positive",
+      "reason": "Strong composite 0.70 and robust trend make it a top winner to increase.",
+      "client_order_id": "B-21102026-1005-SN-buy",
+      "status": "pending_new",
+      "stop_loss": 188.8,
+      "take_profit": 221.93,
+      "rule_notes": [
+        "regime x1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "9ebdfd79-3e5d-4b11-8116-0756859661af"
+    },
+    {
+      "symbol": "CRL",
+      "side": "buy",
+      "qty": 21,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 326.18,
+      "est_value": 6849.78,
+      "conviction": 0.7,
+      "composite": 0.618,
+      "sentiment": "no news",
+      "reason": "Strong composite 0.62 and strong trend justify increasing the winning long.",
+      "client_order_id": "B-21102026-1005-CRL-buy",
+      "status": "pending_new",
+      "stop_loss": 309.87,
+      "take_profit": 370.85,
+      "rule_notes": [
+        "regime x1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "423409d9-1b50-491a-8f9e-d60e884b288b"
+    },
+    {
+      "symbol": "NTRA",
+      "side": "buy",
+      "qty": 14,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 415.81,
+      "est_value": 5821.34,
+      "conviction": 0.6,
+      "composite": 0.517,
+      "sentiment": "positive",
+      "reason": "Neutral composite 0.52 with positive trend offers upside, so we add exposure.",
+      "client_order_id": "B-21102026-1005-NTRA-buy",
+      "status": "pending_new",
+      "stop_loss": 395.02,
+      "take_profit": 476.5,
+      "rule_notes": [
+        "regime x1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "90c065db-6870-42da-9a10-a85348b76702"
+    },
+    {
+      "symbol": "ZBRA",
+      "side": "buy",
+      "qty": 15,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 386.25,
+      "est_value": 5793.82,
+      "conviction": 0.6,
+      "composite": 0.49,
+      "sentiment": "no news",
+      "reason": "Neutral composite above 0.35 with positive trend makes it a safe add to the portfolio.",
+      "client_order_id": "B-21102026-1005-ZBRA-buy",
+      "status": "pending_new",
+      "stop_loss": 368.59,
+      "take_profit": 421.59,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "3088b683-acb8-49c8-abe2-dbe980828138"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "why": "already near target ($6,728 of $6,256)"
+    }
+  ],
+  "risk_notes": [
+    "AMD: cover short, STRATEGY cover: market no longer risk-off",
+    "ANET: cover short, STRATEGY cover: market no longer risk-off",
+    "SNOW: cover short, STRATEGY cover: market no longer risk-off"
+  ],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "COVER",
+      "conviction": 1.0,
+      "reason": "STRATEGY cover: market no longer risk-off"
+    },
+    {
+      "symbol": "ANET",
+      "action": "COVER",
+      "conviction": 1.0,
+      "reason": "STRATEGY cover: market no longer risk-off"
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Neutral composite above 0.35 with positive trend makes it a safe add to the portfolio."
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong composite 0.62 and strong trend justify increasing the winning long."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "COVER",
+      "conviction": 1.0,
+      "reason": "STRATEGY cover: market no longer risk-off"
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Weak composite 0.06 and lack of momentum suggest staying out."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Earnings caution flag and neutral composite keep the current small long unchanged."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Neutral composite 0.52 with positive trend offers upside, so we add exposure."
+    },
+    {
+      "symbol": "MTD",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "High RSI and upcoming earnings create overbought risk, so we reduce the position."
+    },
+    {
+      "symbol": "RGA",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "RSI 75 indicates overbought conditions; trimming locks gains while the trend remains strong."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Solid composite 0.63 and positive momentum merit adding to the long."
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Strong composite 0.70 and robust trend make it a top winner to increase."
+    }
+  ],
+  "summary": {
+    "buys": 4,
+    "sells": 2,
+    "shorts": 0,
+    "covers": 3,
+    "buy_value": 19061.15,
+    "sell_value": 6784.26
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-21T10:06:48-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

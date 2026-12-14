@@ -1,0 +1,158 @@
+{
+  "plan_id": "B-22102026-1535",
+  "run_id": "22102026-1535",
+  "member": "B",
+  "experiment_id": "E2b",
+  "created_at_et": "2026-10-22T15:36:12-04:00",
+  "status": "submitted",
+  "strategy": "long_short",
+  "regime": "bear",
+  "risk_off": true,
+  "size_multiplier": 0.6,
+  "equity": 98250.88,
+  "cash": 85210.27,
+  "orders": [
+    {
+      "symbol": "ZBRA",
+      "side": "sell",
+      "qty": 5,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "high_beta",
+      "est_price": 381.86,
+      "est_value": 1909.3,
+      "conviction": 0.5,
+      "composite": 0.397,
+      "sentiment": "no news",
+      "reason": "Neutral composite and modest upside; reduce size to limit exposure while market stays defensive.",
+      "client_order_id": "B-22102026-1535-ZBRA-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "4db8f588-5f79-412c-95cb-0163613ae1cc"
+    },
+    {
+      "symbol": "CRL",
+      "side": "sell",
+      "qty": 12,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "high_beta",
+      "est_price": 339.51,
+      "est_value": 4074.12,
+      "conviction": 0.6,
+      "composite": 0.781,
+      "sentiment": "positive",
+      "reason": "Strong but overbought (RSI 71) and high 20\u2011day return; take partial profit to lock gains.",
+      "client_order_id": "B-22102026-1535-CRL-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "50e2fbcf-0fde-44a4-b9b1-2192507a8982"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "Weak composite and negative trend; keep the short position as the risk\u2011off tool will maintain it."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "Weak composite and falling price; retain the short exposure in the risk\u2011off environment."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Neutral composite and modest upside; reduce size to limit exposure while market stays defensive."
+    },
+    {
+      "symbol": "CRL",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Strong but overbought (RSI 71) and high 20\u2011day return; take partial profit to lock gains."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "Weak composite and negative trend; keep the short position for the risk\u2011off short\u2011tool."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Very low composite and weak trend; no reason to initiate a position now."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Neutral composite with upcoming earnings risk; stay flat until the event resolves."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Neutral composite and modest momentum; avoid adding in a risk\u2011off market."
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Strong composite and trend but earnings soon; keep the small existing long exposure."
+    },
+    {
+      "symbol": "RGA",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "High composite and positive momentum; retain the position despite being stretched."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Neutral composite and weak momentum; no upgrade to buy in the current regime."
+    },
+    {
+      "symbol": "SN",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Strong composite and positive trend; keep the long position as a defensive upside play."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 2,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 5983.42
+  },
+  "traded_today": {
+    "bought": [
+      "MTD",
+      "RGA"
+    ],
+    "sold": [
+      "AMD",
+      "ANET",
+      "NTRA",
+      "SNOW",
+      "VLO",
+      "ZBRA"
+    ]
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-22T15:36:20-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

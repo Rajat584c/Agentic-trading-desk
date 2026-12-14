@@ -1,0 +1,107 @@
+{
+  "plan_id": "C-19102026-1240",
+  "run_id": "19102026-1240",
+  "member": "C",
+  "experiment_id": "E2c",
+  "created_at_et": "2026-10-19T12:41:14-04:00",
+  "status": "submitted",
+  "strategy": "standard",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 98729.1,
+  "cash": 62643.28,
+  "orders": [],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "DELL shows a strongly negative trend and composite, so we avoid adding exposure."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "KEYS has a weak composite and negative momentum, not suitable in a risk\u2011off market."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "FCX is in a downtrend, negative composite and earnings risk, so we stay out."
+    },
+    {
+      "symbol": "EMR",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "EMR\u2019s composite is only modestly positive and momentum is weak, so we keep it off the book."
+    },
+    {
+      "symbol": "ZS",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "ZS is neutral with a 0.42 composite; in a risk\u2011off setting we prefer not to open a new position."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "CRWD has a negative composite and weak momentum, making it unattractive now."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.9,
+      "reason": "XOM boasts a high composite and strong trend, so we maintain the existing position."
+    },
+    {
+      "symbol": "PSX",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "PSX shows solid trend and strong 20\u2011day return, warranting continued exposure."
+    },
+    {
+      "symbol": "A",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "A has a decent composite and trend, fitting the core defensive holdings."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Despite a good composite, upcoming earnings and negative news suggest staying out for now."
+    },
+    {
+      "symbol": "MCK",
+      "action": "HOLD",
+      "conviction": 0.9,
+      "reason": "MCK leads with the strongest composite and momentum, so we keep the position."
+    },
+    {
+      "symbol": "MET",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "MET\u2019s stable trend and positive composite merit holding the current stake."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": [
+      "A",
+      "ABBV"
+    ]
+  },
+  "built_by": "risk_manager_agent"
+}

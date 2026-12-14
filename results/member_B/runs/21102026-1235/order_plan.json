@@ -1,0 +1,151 @@
+{
+  "plan_id": "B-21102026-1235",
+  "run_id": "21102026-1235",
+  "member": "B",
+  "experiment_id": "E2b",
+  "created_at_et": "2026-10-21T12:36:14-04:00",
+  "status": "submitted",
+  "strategy": "long_short",
+  "regime": "neutral",
+  "risk_off": false,
+  "size_multiplier": 1.0,
+  "equity": 98677.24,
+  "cash": 55537.88,
+  "orders": [],
+  "skipped": [
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    },
+    {
+      "symbol": "MTD",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "why": "already near target ($6,584 of $6,291)"
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "why": "already near target ($8,534 of $7,894)"
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "why": "already near target ($7,803 of $7,894)"
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "why": "already near target ($5,837 of $5,921)"
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "why": "already near target ($6,708 of $5,551)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Composite is negative and trend is down, so buying is not justified."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and falling momentum make it unsuitable for a long position."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Strong composite and positive trend in a risk\u2011on market support adding to the high\u2011beta position."
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "High composite, near\u2011perfect trend and strong 20\u2011day return merit increasing the winning position."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and weak trend advise against buying."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Composite is low and momentum is weak, so no new exposure is taken."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Positive composite but upcoming earnings create caution, so keep the existing small stake."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Solid composite and trend in a bullish regime justify adding to the position."
+    },
+    {
+      "symbol": "MTD",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top\u2011ranked stock with the strongest trend and momentum; aggressive addition aligns with risk\u2011on bias."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Highest composite and strong trend make it a prime candidate to let winners run."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Positive composite and decent momentum warrant a moderate increase."
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong composite, trend and high 20\u2011day return support expanding the winning position."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [
+      "AMD",
+      "ANET",
+      "CRL",
+      "NTRA",
+      "SN",
+      "SNOW",
+      "ZBRA"
+    ],
+    "sold": [
+      "MTD",
+      "RGA"
+    ]
+  },
+  "built_by": "risk_manager_agent"
+}

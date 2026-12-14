@@ -1,0 +1,267 @@
+{
+  "plan_id": "A-19102026-1122",
+  "run_id": "19102026-1122",
+  "member": "A",
+  "experiment_id": "E2a",
+  "created_at_et": "2026-10-19T12:07:41-04:00",
+  "status": "submitted",
+  "strategy": "rotation",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 98062.49,
+  "cash": 49079.41,
+  "orders": [
+    {
+      "symbol": "MSFT",
+      "side": "sell",
+      "qty": 4,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 533.98,
+      "est_value": 2135.92,
+      "conviction": 0.6,
+      "composite": 0.515,
+      "sentiment": "neutral",
+      "reason": "Earnings upcoming and risk\u2011off bias suggest reducing exposure.",
+      "client_order_id": "A-19102026-1122-MSFT-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "6a9c810a-4223-451c-82cb-ccbb532b8808"
+    },
+    {
+      "symbol": "TMO",
+      "side": "sell",
+      "qty": 6,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 679.18,
+      "est_value": 4075.08,
+      "conviction": 1.0,
+      "composite": 0.551,
+      "sentiment": "no news",
+      "reason": "STRATEGY rotation exit: rank 8, score +0.22, composite +0.55, outside top 7 or composite < 0.05 (PM said TRIM: Earnings caution in a risk\u2011off market calls for cutting half the stake.)",
+      "client_order_id": "A-19102026-1122-TMO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "a785b0e9-5d92-4b83-af96-3f698775ce72"
+    },
+    {
+      "symbol": "VEEV",
+      "side": "buy",
+      "qty": 29,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 315.72,
+      "est_value": 9155.88,
+      "conviction": 1.0,
+      "composite": 0.886,
+      "sentiment": "no news",
+      "reason": "STRATEGY rotation: rank 1, score +0.93, composite +0.89, in top 5 (PM said HOLD: Top composite and momentum make it a core defensive hold.)",
+      "client_order_id": "A-19102026-1122-VEEV-buy",
+      "status": "pending_new",
+      "stop_loss": 299.93,
+      "take_profit": 352.27,
+      "rule_notes": [
+        "rotation target 18% x regime 1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "fce7c17f-7929-4c47-a371-c025e44adead"
+    },
+    {
+      "symbol": "V",
+      "side": "buy",
+      "qty": 26,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 401.77,
+      "est_value": 10446.02,
+      "conviction": 1.0,
+      "composite": 0.831,
+      "sentiment": "no news",
+      "reason": "STRATEGY rotation: rank 3, score +0.75, composite +0.83, in top 5 (PM said HOLD: High composite and stable trend keep it as a core holding.)",
+      "client_order_id": "A-19102026-1122-V-buy",
+      "status": "pending_new",
+      "stop_loss": 388.85,
+      "take_profit": 427.61,
+      "rule_notes": [
+        "rotation target 18% x regime 1.0"
+      ],
+      "broker_order_id": "c01aef86-1a41-4440-87e3-5b10f8def15b"
+    },
+    {
+      "symbol": "MPC",
+      "side": "buy",
+      "qty": 18,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 478.51,
+      "est_value": 8613.18,
+      "conviction": 1.0,
+      "composite": 0.812,
+      "sentiment": "positive",
+      "reason": "STRATEGY rotation: rank 2, score +0.81, composite +0.81, in top 5 (PM said HOLD: Strong composite and trend support maintaining the position.)",
+      "client_order_id": "A-19102026-1122-MPC-buy",
+      "status": "pending_new",
+      "stop_loss": 454.58,
+      "take_profit": 537.73,
+      "rule_notes": [
+        "rotation target 18% x regime 1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "e069dd5f-8f6c-42c1-9777-a38dccc3c713"
+    },
+    {
+      "symbol": "TEAM",
+      "side": "buy",
+      "qty": 47,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 211.43,
+      "est_value": 9937.21,
+      "conviction": 1.0,
+      "composite": 0.694,
+      "sentiment": "negative",
+      "reason": "STRATEGY rotation: rank 4, score +0.60, composite +0.69, in top 5 (PM said HOLD: Good composite but negative sentiment flag warrants no additional buying.)",
+      "client_order_id": "A-19102026-1122-TEAM-buy",
+      "status": "pending_new",
+      "stop_loss": 200.86,
+      "take_profit": 243.14,
+      "rule_notes": [
+        "rotation target 18% x regime 1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "52b5dfc9-3b49-47ce-be6f-be02fdc9a221"
+    },
+    {
+      "symbol": "RVTY",
+      "side": "buy",
+      "qty": 53,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 153.59,
+      "est_value": 8140.01,
+      "conviction": 1.0,
+      "composite": 0.484,
+      "sentiment": "no news",
+      "reason": "STRATEGY rotation: rank 5, score +0.40, composite +0.48, in top 5 (PM said HOLD: Neutral composite and positive trend justify keeping the existing position.)",
+      "client_order_id": "A-19102026-1122-RVTY-buy",
+      "status": "pending_new",
+      "stop_loss": 145.91,
+      "take_profit": 174.26,
+      "rule_notes": [
+        "rotation target 18% x regime 1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "4ecae4ce-f153-4158-9ac5-86d052193c5e"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [
+    "rotation targets (top 5): VEEV, MPC, V, TEAM, RVTY"
+  ],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite is modest and beta is high, but risk\u2011off regime discourages new exposure."
+    },
+    {
+      "symbol": "HPE",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and negative trend make it unsuitable in current risk\u2011off environment."
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Low composite and negative sentiment flag advise against adding."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 5, score +0.40, composite +0.48, in top 5 (PM said HOLD: Neutral composite and positive trend justify keeping the existing position.)"
+    },
+    {
+      "symbol": "MSFT",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Earnings upcoming and risk\u2011off bias suggest reducing exposure."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 4, score +0.60, composite +0.69, in top 5 (PM said HOLD: Good composite but negative sentiment flag warrants no additional buying.)"
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 2, score +0.81, composite +0.81, in top 5 (PM said HOLD: Strong composite and trend support maintaining the position.)"
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 1, score +0.93, composite +0.89, in top 5 (PM said HOLD: Top composite and momentum make it a core defensive hold.)"
+    },
+    {
+      "symbol": "TMO",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation exit: rank 8, score +0.22, composite +0.55, outside top 7 or composite < 0.05 (PM said TRIM: Earnings caution in a risk\u2011off market calls for cutting half the stake.)"
+    },
+    {
+      "symbol": "V",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 3, score +0.75, composite +0.83, in top 5 (PM said HOLD: High composite and stable trend keep it as a core holding.)"
+    },
+    {
+      "symbol": "NDSN",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and no upside in current regime."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "HOLD",
+      "conviction": 0.1,
+      "reason": "VETO due to imminent earnings prevents any purchase."
+    }
+  ],
+  "summary": {
+    "buys": 5,
+    "sells": 2,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 46292.3,
+    "sell_value": 6211.0
+  },
+  "traded_today": {
+    "bought": [
+      "NDSN",
+      "SCCO"
+    ],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-19T12:07:52-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

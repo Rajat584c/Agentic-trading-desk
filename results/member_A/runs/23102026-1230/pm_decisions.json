@@ -1,0 +1,79 @@
+{
+  "decided_by": "portfolio_manager_agent",
+  "market_view": "In a risk\u2011off regime with the market in a downtrend, we trim or exit weak and hard\u2011fall stocks, while holding the few high\u2011beta winners (TEAM, RVTY, VEEV) that still show positive momentum.",
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "SELL",
+      "conviction": 0.8,
+      "reason": "Composite is weak (0.24) with a downtrend, so we cut the loser in a risk\u2011off market."
+    },
+    {
+      "symbol": "HPE",
+      "action": "SELL",
+      "conviction": 0.8,
+      "reason": "Negative composite and trend; cut the high\u2011beta loser as the regime turns risk\u2011off."
+    },
+    {
+      "symbol": "LITE",
+      "action": "SELL",
+      "conviction": 0.7,
+      "reason": "Very weak composite (-0.61) and negative sentiment, not a candidate in the bounce basket."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Solid composite (0.56) and positive 20\u2011day return; keep the winner while limiting new risk."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "SELL",
+      "conviction": 0.9,
+      "reason": "VETO due to imminent earnings and a weak composite; stay out in the current risk\u2011off environment."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Strong composite (0.81) and clear uptrend; retain the position as a core high\u2011beta play."
+    },
+    {
+      "symbol": "MPC",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Although composite is above 0.5, the stock is outside the fixed bounce basket and is therefore sold."
+    },
+    {
+      "symbol": "VEEV",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "High composite (0.83) with strong trend and volume; keep the position as a top performer."
+    },
+    {
+      "symbol": "TMO",
+      "action": "SELL",
+      "conviction": 0.8,
+      "reason": "Weak composite (0.35) and part of the hard\u2011fall list; exit to reduce downside risk."
+    },
+    {
+      "symbol": "V",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Not in the bounce basket and flagged with negative sentiment despite a high composite."
+    },
+    {
+      "symbol": "NDSN",
+      "action": "SELL",
+      "conviction": 0.8,
+      "reason": "Composite is negative and the stock is on the hard\u2011fall list; cut the position."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Weak composite (-0.43) and not part of the core basket; exit any exposure."
+    }
+  ],
+  "issues": []
+}

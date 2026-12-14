@@ -1,0 +1,79 @@
+{
+  "decided_by": "portfolio_manager_agent",
+  "market_view": "In a risk\u2011off environment with rising volatility, we concentrate on the few strongest long ideas and cut or avoid weak, high\u2011beta stocks.",
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and caution flag make it unsuitable for new exposure in a risk\u2011off market."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and no catalyst; better to stay out during the current risk\u2011off bias."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Low composite and weak trend; trim exposure to preserve capital in a defensive stance."
+    },
+    {
+      "symbol": "CRL",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Moderate composite remains positive; keep the position but avoid adding more."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and weak momentum; no reason to initiate or increase exposure."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Near\u2011zero composite and weak trend; exit to reduce risk in the portfolio."
+    },
+    {
+      "symbol": "VLO",
+      "action": "SELL",
+      "conviction": 0.9,
+      "reason": "VETO flag due to upcoming earnings and negative sentiment; cut the position immediately."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Weak composite and low momentum; eliminate the holding in a risk\u2011off regime."
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Strong composite and trend make it a core holding despite earnings caution."
+    },
+    {
+      "symbol": "RGA",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "Highest composite and robust trend; retain as a key long position."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Positive composite and decent momentum; keep the existing position."
+    },
+    {
+      "symbol": "SN",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Decent composite and moderate trend; maintain the current stake."
+    }
+  ],
+  "issues": []
+}

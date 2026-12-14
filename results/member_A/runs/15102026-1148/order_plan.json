@@ -1,0 +1,165 @@
+{
+  "plan_id": "A-15102026-1148",
+  "run_id": "15102026-1148",
+  "member": "A",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-15T11:49:17-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 98864.92,
+  "cash": 54147.26,
+  "orders": [
+    {
+      "symbol": "PLTR",
+      "side": "buy",
+      "qty": 50,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 198.94,
+      "est_value": 9946.75,
+      "conviction": 0.7,
+      "composite": 0.607,
+      "sentiment": "positive",
+      "reason": "Composite 0.61 and positive trend make it a solid high\u2011beta addition in a risk\u2011on market.",
+      "client_order_id": "A-15102026-1148-PLTR-buy",
+      "status": "pending_new",
+      "stop_loss": 185.4,
+      "take_profit": 226.01,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "76942788-ba7e-4b4a-821a-f0b4c389e18a"
+    },
+    {
+      "symbol": "TEAM",
+      "side": "buy",
+      "qty": 15,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 210.06,
+      "est_value": 3150.83,
+      "conviction": 0.6,
+      "composite": 0.709,
+      "sentiment": "no news",
+      "reason": "Composite 0.71 and solid trend justify adding to the winner.",
+      "client_order_id": "A-15102026-1148-TEAM-buy",
+      "status": "pending_new",
+      "stop_loss": 194.04,
+      "take_profit": 242.08,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "b9878ef3-c23e-4ef2-a9bd-3c71558d5d10"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "SCCO",
+      "action": "TRIM",
+      "why": "no position to sell"
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "why": "already near target ($8,555 of $8,008)"
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "why": "already near target ($8,131 of $8,008)"
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "why": "already near target ($9,448 of $9,491)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Composite 0.61 and positive trend make it a solid high\u2011beta addition in a risk\u2011on market."
+    },
+    {
+      "symbol": "HPE",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Negative composite (-0.22) and weak momentum suggest staying out."
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite (-0.44) and negative trend advise no exposure."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Positive composite 0.52 and existing long position merit scaling in while high\u2011beta assets are still lagging."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Strong composite but upcoming earnings create caution, so maintain current stake."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite 0.71 and solid trend justify adding to the winner."
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Top composite 0.84 with strong trend warrants expanding the position."
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Composite 0.83 and strong momentum support increasing exposure."
+    },
+    {
+      "symbol": "TMO",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive composite but earnings within 3 days suggest holding current size."
+    },
+    {
+      "symbol": "V",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "High composite but earnings caution leads to keeping the position unchanged."
+    },
+    {
+      "symbol": "NDSN",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite 0.28 below the buy threshold, so no new allocation."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Near\u2011zero composite and upcoming earnings make the short position risky; reduce exposure."
+    }
+  ],
+  "summary": {
+    "buys": 2,
+    "sells": 0,
+    "buy_value": 13097.58,
+    "sell_value": 0
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-15T11:49:37-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

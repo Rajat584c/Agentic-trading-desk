@@ -1,0 +1,173 @@
+{
+  "plan_id": "B-16102026-1240",
+  "run_id": "16102026-1240",
+  "member": "B",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-16T14:50:26-04:00",
+  "status": "submitted",
+  "regime": "neutral",
+  "size_multiplier": 1.0,
+  "equity": 97768.45,
+  "cash": 37016.23,
+  "orders": [
+    {
+      "symbol": "NTAP",
+      "side": "sell",
+      "qty": 15,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 205.03,
+      "est_value": 3075.45,
+      "conviction": 0.5,
+      "composite": -0.005,
+      "sentiment": "no news",
+      "reason": "Near\u2011zero composite and negative trend; reduce position to limit downside.",
+      "client_order_id": "B-16102026-1240-NTAP-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "320dd09f-5f19-4d50-b9fe-0b822fd37590"
+    },
+    {
+      "symbol": "VLO",
+      "side": "buy",
+      "qty": 10,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 446.23,
+      "est_value": 4462.3,
+      "conviction": 0.4,
+      "composite": 0.728,
+      "sentiment": "negative",
+      "reason": "High composite but earnings caution; add small position.",
+      "client_order_id": "B-16102026-1240-VLO-buy",
+      "status": "pending_new",
+      "stop_loss": 415.15,
+      "take_profit": 508.38,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "45b06d75-6530-4e20-b2f7-b6c6cbb3532f"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "why": "already near target ($8,456 of $6,599)"
+    },
+    {
+      "symbol": "MTD",
+      "action": "BUY",
+      "why": "already near target ($6,514 of $6,599)"
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "why": "already near target ($7,808 of $6,233)"
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "why": "already near target ($6,647 of $5,866)"
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "why": "already near target ($9,594 of $7,821)"
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "why": "already near target ($9,331 of $7,333)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Composite negative and earnings risk, not suitable for buying now."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and upcoming earnings, no buying signal."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Composite above 0.35 with positive trend; high\u2011beta fits risk\u2011on, add modestly despite earnings."
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Strong trend and composite >0.5; add to capitalize on momentum."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and weak momentum; avoid new exposure."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Near\u2011zero composite and negative trend; reduce position to limit downside."
+    },
+    {
+      "symbol": "VLO",
+      "action": "BUY",
+      "conviction": 0.4,
+      "reason": "High composite but earnings caution; add small position."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Low composite despite positive trend; keep current size."
+    },
+    {
+      "symbol": "MTD",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Top composite, strong trend and momentum; increase aggressively."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Highest composite and strong trend; add significantly."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Positive composite and trend; modest addition."
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Solid composite and momentum; increase exposure."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 1,
+    "buy_value": 4462.3,
+    "sell_value": 3075.45
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-16T14:52:17-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

@@ -1,0 +1,140 @@
+{
+  "plan_id": "B-15102026-1235",
+  "run_id": "15102026-1235",
+  "member": "B",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-15T12:36:10-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 98574.92,
+  "cash": 39011.45,
+  "orders": [
+    {
+      "symbol": "VLO",
+      "side": "sell",
+      "qty": 2,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 447.08,
+      "est_value": 894.17,
+      "conviction": 0.6,
+      "composite": 0.754,
+      "sentiment": "no news",
+      "reason": "High\u2011beta with strong composite but stretched RSI and upcoming earnings, so reduce exposure.",
+      "client_order_id": "B-15102026-1235-VLO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "21b25aa8-320c-49e9-94b5-5b67c3ceda41"
+    },
+    {
+      "symbol": "MTD",
+      "side": "sell",
+      "qty": 1,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 1639.19,
+      "est_value": 1639.19,
+      "conviction": 0.7,
+      "composite": 0.786,
+      "sentiment": "no news",
+      "reason": "Top\u2011ranked high\u2011beta stock, but RSI is overbought; trim to lock gains while letting some run.",
+      "client_order_id": "B-15102026-1235-MTD-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "fbb812cc-735a-4914-9689-d478559cc21b"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite is negative and trend is down, providing no bullish signal."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite and negative trend make it unsuitable for buying."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Modest positive composite and stable trend justify keeping the existing position."
+    },
+    {
+      "symbol": "CRL",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Strong composite and positive trend with no major risk, so maintain the position."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and weak momentum suggest no new exposure."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Composite is modestly positive and trend intact, keeping the current stake."
+    },
+    {
+      "symbol": "VLO",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "High\u2011beta with strong composite but stretched RSI and upcoming earnings, so reduce exposure."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive composite and trend support holding the position."
+    },
+    {
+      "symbol": "MTD",
+      "action": "TRIM",
+      "conviction": 0.7,
+      "reason": "Top\u2011ranked high\u2011beta stock, but RSI is overbought; trim to lock gains while letting some run."
+    },
+    {
+      "symbol": "RGA",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Highest composite and strong trend; keep full exposure."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive composite but weaker momentum; maintain current position."
+    },
+    {
+      "symbol": "SN",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Solid composite and trend despite slight RSI stretch, so retain the holding."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 2,
+    "buy_value": 0,
+    "sell_value": 2533.36
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-15T12:36:16-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

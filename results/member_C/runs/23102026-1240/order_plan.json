@@ -1,0 +1,257 @@
+{
+  "plan_id": "C-23102026-1240",
+  "run_id": "23102026-1240",
+  "member": "C",
+  "experiment_id": "E3",
+  "created_at_et": "2026-10-23T12:41:13-04:00",
+  "status": "submitted",
+  "strategy": "bounce",
+  "regime": "bear",
+  "risk_off": true,
+  "size_multiplier": 0.6,
+  "equity": 99044.07,
+  "cash": 62590.98,
+  "orders": [
+    {
+      "symbol": "MCK",
+      "side": "buy",
+      "qty": 9,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 1009.01,
+      "est_value": 9081.09,
+      "conviction": 1.0,
+      "composite": 0.802,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Top composite and strong trend make it a flagship holding.)",
+      "client_order_id": "C-23102026-1240-MCK-buy",
+      "status": "pending_new",
+      "stop_loss": 969.95,
+      "take_profit": 1087.13,
+      "rule_notes": [
+        "bounce target 12.5% (no regime multiplier)"
+      ],
+      "broker_order_id": "683a9be9-0e7c-4684-9809-fd19bf783510"
+    },
+    {
+      "symbol": "ZS",
+      "side": "buy",
+      "qty": 23,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 249.88,
+      "est_value": 5747.12,
+      "conviction": 1.0,
+      "composite": 0.678,
+      "sentiment": "neutral",
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Strong composite and trend make it a core holding despite slight overbought RSI.)",
+      "client_order_id": "C-23102026-1240-ZS-buy",
+      "status": "pending_new",
+      "stop_loss": 239.88,
+      "take_profit": 287.36,
+      "rule_notes": [
+        "bounce target 12.5% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "e1c13299-da3e-4686-acaa-311cc783f42c"
+    },
+    {
+      "symbol": "MET",
+      "side": "buy",
+      "qty": 61,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 100.5,
+      "est_value": 6130.8,
+      "conviction": 1.0,
+      "composite": 0.458,
+      "sentiment": "positive",
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said TRIM: Below\u2011average composite and weaker momentum suggest reducing exposure.)",
+      "client_order_id": "C-23102026-1240-MET-buy",
+      "status": "pending_new",
+      "stop_loss": 96.65,
+      "take_profit": 108.21,
+      "rule_notes": [
+        "bounce target 12.5% (no regime multiplier)"
+      ],
+      "broker_order_id": "372d45ba-be8d-48f7-98e7-d7809352419f"
+    },
+    {
+      "symbol": "A",
+      "side": "buy",
+      "qty": 53,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 170.64,
+      "est_value": 9043.92,
+      "conviction": 1.0,
+      "composite": 0.408,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said TRIM: Weak composite warrants cutting half of the position while staying invested.)",
+      "client_order_id": "C-23102026-1240-A-buy",
+      "status": "pending_new",
+      "stop_loss": 163.81,
+      "take_profit": 189.23,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "a4697cd6-b5ab-4e11-9ba1-3ec583e8b272"
+    },
+    {
+      "symbol": "EMR",
+      "side": "buy",
+      "qty": 91,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 161.63,
+      "est_value": 14708.78,
+      "conviction": 1.0,
+      "composite": 0.252,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said BUY: Modest composite and positive trend fit the basket, allowing a small position.)",
+      "client_order_id": "C-23102026-1240-EMR-buy",
+      "status": "pending_new",
+      "stop_loss": 155.17,
+      "take_profit": 177.83,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "e1da1f59-692e-4e1e-bff5-0c3e10c48fc4"
+    },
+    {
+      "symbol": "DELL",
+      "side": "buy",
+      "qty": 32,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 463.17,
+      "est_value": 14821.44,
+      "conviction": 1.0,
+      "composite": -0.399,
+      "sentiment": "neutral",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Composite is negative with weak trend, so no new position in risk\u2011off mode.)",
+      "client_order_id": "C-23102026-1240-DELL-buy",
+      "status": "pending_new",
+      "stop_loss": 444.64,
+      "take_profit": 532.65,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "28076631-1e0a-4cbe-85ef-a8648d4def92"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "why": "already near target ($14,902 of $14,857)"
+    }
+  ],
+  "risk_notes": [
+    "bounce basket: DELL, A, PSX, EMR; leaders: ZS, MCK, MET"
+  ],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Composite is negative with weak trend, so no new position in risk\u2011off mode.)"
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and not part of the bounce basket, so we stay out."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Low composite, earnings risk and not in the fixed list, so no exposure."
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said BUY: Modest composite and positive trend fit the basket, allowing a small position.)"
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Strong composite and trend make it a core holding despite slight overbought RSI.)"
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.1,
+      "reason": "VETO flag from negative news prevents any new position."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "High composite but negative news and upcoming earnings make it unsuitable now."
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Positive trend and solid composite keep it in the core basket.)"
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said TRIM: Weak composite warrants cutting half of the position while staying invested.)"
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Decent composite but earnings caution and not in the basket, so we stay out."
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Top composite and strong trend make it a flagship holding.)"
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said TRIM: Below\u2011average composite and weaker momentum suggest reducing exposure.)"
+    }
+  ],
+  "summary": {
+    "buys": 6,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 59533.15,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [
+      "PSX"
+    ],
+    "sold": [
+      "ABBV",
+      "XOM"
+    ]
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-23T12:41:25-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

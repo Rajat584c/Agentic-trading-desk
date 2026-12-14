@@ -1,0 +1,176 @@
+{
+  "plan_id": "B-14102026-1535",
+  "run_id": "14102026-1535",
+  "member": "B",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-14T15:36:05-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 98729.11,
+  "cash": 31999.22,
+  "orders": [
+    {
+      "symbol": "ZBRA",
+      "side": "sell",
+      "qty": 13,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "high_beta",
+      "est_price": 379.35,
+      "est_value": 4931.55,
+      "conviction": 0.6,
+      "composite": 0.574,
+      "sentiment": "no news",
+      "reason": "Stretched price and modest loss suggest trimming half to lock gains while staying in the high\u2011beta play.",
+      "client_order_id": "B-14102026-1535-ZBRA-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "39242a43-ba3d-42d8-a1ab-b502c6a4e2c1"
+    },
+    {
+      "symbol": "CRL",
+      "side": "sell",
+      "qty": 14,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "high_beta",
+      "est_price": 304.22,
+      "est_value": 4259.08,
+      "conviction": 0.6,
+      "composite": 0.56,
+      "sentiment": "neutral",
+      "reason": "Strong trend but stretched valuation warrants trimming half to manage risk.",
+      "client_order_id": "B-14102026-1535-CRL-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "58852310-2beb-4c7f-b90e-f8488b1cf06e"
+    },
+    {
+      "symbol": "VLO",
+      "side": "sell",
+      "qty": 7,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 458.38,
+      "est_value": 3208.62,
+      "conviction": 0.6,
+      "composite": 0.828,
+      "sentiment": "positive",
+      "reason": "Despite top composite, earnings risk and stretched valuation lead to trimming half.",
+      "client_order_id": "B-14102026-1535-VLO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "afc77dd9-2620-4899-95b9-bbbbceb28378"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "why": "already near target ($7,588 of $7,553)"
+    },
+    {
+      "symbol": "NTAP",
+      "action": "BUY",
+      "why": "already near target ($8,016 of $7,553)"
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "why": "already near target ($6,705 of $7,108)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Composite is negative and trend weak, so no position is taken."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Composite is negative and trend weak, so we stay out."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Stretched price and modest loss suggest trimming half to lock gains while staying in the high\u2011beta play."
+    },
+    {
+      "symbol": "CRL",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Strong trend but stretched valuation warrants trimming half to manage risk."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite below 0.3 and weak momentum, so we stay out."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "High composite, strong momentum and bullish regime justify adding to the position."
+    },
+    {
+      "symbol": "VLO",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Despite top composite, earnings risk and stretched valuation lead to trimming half."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite modest and trend neutral, we maintain current exposure."
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive composite but upcoming earnings create caution; we hold current size."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong composite and bullish trend merit increasing exposure."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Solid composite and momentum support adding to the position."
+    },
+    {
+      "symbol": "SN",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Neutral composite and slight downside suggest holding without change."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 3,
+    "buy_value": 0,
+    "sell_value": 12399.25
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-14T15:36:29-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------
+# One block per group member. Each member trades a separate Alpaca
+# paper account with their own keys (set in .env).
+# 'overrides' lets one member run a different experiment config
+# in the same window, e.g. different weights or LLM.
+# ---------------------------------------------------------------
+
+A:
+  name: Member A
+  alpaca_key_env: ALPACA_KEY_A
+  alpaca_secret_env: ALPACA_SECRET_A
+  high_beta: [PLTR, HPE, LITE, RVTY]
+  general: [MSFT, TEAM, MPC, VEEV, TMO, V, NDSN, SCCO]
+  overrides: {}
+
+B:
+  name: Member B
+  alpaca_key_env: ALPACA_KEY_B
+  alpaca_secret_env: ALPACA_SECRET_B
+  high_beta: [AMD, ANET, ZBRA, CRL]
+  general: [SNOW, NTAP, VLO, NTRA, MTD, RGA, EXPD, SN]
+  overrides: {}
+
+C:
+  name: Member C
+  alpaca_key_env: ALPACA_KEY_C
+  alpaca_secret_env: ALPACA_SECRET_C
+  high_beta: [DELL, KEYS, FCX, EMR]
+  general: [ZS, CRWD, XOM, PSX, A, ABBV, MCK, MET]
+  overrides: {}

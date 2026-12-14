@@ -1,0 +1,165 @@
+# Task prompts. Placeholders in {braces} are filled at run time by run_crew.py.
+# Avoid writing other words inside curly braces in this file.
+
+regime_task:
+  description: >
+    Time: {run_time_et} (New York). Member: {member_name}.
+
+    Market regime data (computed by the MCP server from SPY, QQQ, SPHB and VIXY daily bars):
+
+    {regime_json}
+
+    Write a short regime report:
+    1. Stance: RISK_ON, NEUTRAL or RISK_OFF, and why in 2-3 bullets that quote the data.
+    2. What this means for a high-beta momentum portfolio today (be more or less aggressive?).
+    3. One risk to watch.
+  expected_output: >
+    A markdown report under 150 words starting with the line "Stance: RISK_ON", "Stance: NEUTRAL"
+    or "Stance: RISK_OFF".
+
+technical_task:
+  description: >
+    Time: {run_time_et}. Member: {member_name}. Regime: {regime_label} (BUY hint threshold
+    for the composite score is {buy_threshold}).
+
+    Composite score table (all values pre-computed; composite and dimension scores range -1 to +1;
+    hint is a simple rule, not a decision):
+
+    {scores_table}
+
+    Write a technical report:
+    1. Rank all {n_symbols} stocks from strongest to weakest in a markdown table with columns
+       Rank, Symbol, Composite, View (Strong / Positive / Neutral / Weak), Key reason (max 12 words).
+    2. List stocks with RSI above 75 or a 20-day return above 25 percent as "stretched - prefer
+       to wait for a pullback".
+    3. List stocks with a negative composite as "weak".
+    Use only numbers from the table.
+  expected_output: >
+    A markdown table ranking every stock, followed by the "stretched" and "weak" lists.
+
+sentiment_task:
+  description: >
+    Time: {run_time_et}. Member: {member_name}.
+
+    News sentiment per stock (VADER score -1 to +1, last {news_hours} hours):
+
+    {news_table}
+
+    Earnings calendar (trading days until the next report; cut_size means a report is very close):
+
+    {earnings_table}
+
+    Write a news and event report:
+    1. A markdown table with columns Symbol, Sentiment (positive / neutral / negative / no news),
+       Event risk (earnings within 3 trading days?), Flag (OK, CAUTION or VETO), Reason.
+    2. Use VETO only for clearly negative news (score -0.4 or lower, or a headline about fraud,
+       investigation, guidance cut or downgrade) or earnings within 1 trading day.
+    3. Summarise in one sentence.
+  expected_output: >
+    A markdown table covering every stock with a Flag column, then a one-sentence summary.
+
+introspection_task:
+  description: >
+    Time: {run_time_et}. Member: {member_name}. You are the team's memory.
+
+    Our own record for these stocks (closed trades, recent stop-outs, sales that were followed by a
+    rise of 2% or more, and the flag our rules already set):
+
+    {introspection_table}
+
+    Results of every member's experiments so far (the whole group learns from each other):
+
+    {group_table}
+
+    Lessons you wrote in earlier runs:
+
+    {lessons_memory}
+
+    Current positions:
+    {positions_table}
+
+    Write what the record teaches us for the next decision:
+    1. Up to 4 short lessons, each tied to a number from the record. Keep, refine or drop your earlier
+       lessons; do not repeat them word for word.
+    2. avoid_symbols: stocks that should get no new money. caution_symbols: stocks whose new buys should be
+       half size. hold_symbols: stocks we hold at a profit that we have a habit of selling too early.
+       Rule flags are applied anyway; add a stock only with evidence from the record.
+    3. One sentence for the Risk Manager.
+
+    Use only these symbols: {symbols}.
+    Return ONLY a JSON object, no other text, in this shape:
+    {introspection_json_example}
+  expected_output: >
+    A single valid JSON object with keys lessons, avoid_symbols, caution_symbols, hold_symbols and
+    message_to_risk_manager.
+
+portfolio_task:
+  description: >
+    Time: {run_time_et}. You manage {member_name}'s paper account (Alpaca). Goal: maximum return
+    over the 20-day project window. At least the high-beta names ({high_beta}) should be used
+    aggressively when the regime allows it.
+
+    Account: {account_summary}
+
+    Current positions:
+    {positions_table}
+
+    Composite score table:
+    {scores_table}
+
+    You have the Regime, Technical and News reports from your analysts in your context.
+
+    Strategy for this member: {strategy_note}
+
+    Decision rules:
+    - Decide for EVERY one of these symbols: {symbols}. Use only these symbols.
+    - BUY = open or add to a position. Prefer composite at or above {buy_threshold}, positive
+      trend, and no VETO flag. If a stock is stretched, you may still BUY with lower conviction.
+    - HOLD = keep as is (also for stocks you do not own and do not want).
+    - TRIM = sell half of a position that is stretched or weakening but still positive.
+    - SELL = exit fully: composite below {sell_threshold}, broken trend, or a VETO on a stock you own.
+    - TRIM and SELL only for stocks currently held.
+    - conviction is between 0 and 1. It scales position size (0.3 small, 0.6 normal, 0.9 large).
+    - In a RISK_OFF regime be selective: only the strongest 3-4 names, and prefer stocks that are
+      rising while the market falls (positive 20-day return, positive trend).
+    - Do not sell a stock you bought today, and do not buy back a stock sold today (the risk tool blocks it).
+    - Position sizes, stops and cash limits are applied later by the risk tool; do not compute them.
+
+    Return ONLY a JSON object, no other text, in exactly this shape (one entry per symbol):
+    {pm_json_example}
+  expected_output: >
+    A single valid JSON object with keys "market_view" (one sentence) and "decisions"
+    (a list with one object per symbol, each having symbol, action, conviction, reason).
+
+risk_task:
+  description: >
+    Review the Portfolio Manager's decisions (in your context) for {member_name} against the
+    analyst reports. Current regime: {regime_label}.
+
+    Step 1: Decide if any BUY must be vetoed: a VETO flag from the news analyst, earnings within
+    1 trading day for a NEW position, a stock the Introspection Analyst lists under avoid_symbols,
+    or a clear contradiction with the technical report (composite below 0). Do not veto for any other reason.
+    Step 2: Read the Introspection Analyst's report (in your context). Take its caution_symbols
+    (new buys at half size) and hold_symbols (winners we must not sell early). You may add a symbol
+    if the analyst reports support it.
+    Step 3: Call the tool build_order_plan exactly once with three lists: veto_symbols,
+    caution_symbols and hold_symbols (an empty list when there is nothing).
+    Step 4: Report the plan: number of buys, sells, shorts and covers, total buy value, any risk notes
+    (including the strategy overlay notes), what the introspection inputs changed, and every skipped
+    order with its reason. Copy the plan_id from the tool result.
+  expected_output: >
+    A markdown summary starting with "plan_id: <the id from the tool>", then vetoes (with reasons),
+    orders and skipped items.
+
+execution_task:
+  description: >
+    You execute for {member_name}. The Risk Manager has built an order plan (plan id is in your context).
+    Step 1: Call the tool submit_orders with the plan_id.
+    Step 2: Call the tool ensure_stop_losses.
+    Step 3: Report what each tool returned: status, orders sent or failed, stops placed and stops
+    trailed (moved up). If the
+    status is pending_approval, say that the orders are waiting for approval in the web UI.
+    Do not invent any order details.
+  expected_output: >
+    A short markdown execution report with the submit status, a table of orders and their status,
+    and the stop-loss check result.

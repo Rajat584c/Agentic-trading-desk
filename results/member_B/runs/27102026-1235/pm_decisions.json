@@ -1,0 +1,79 @@
+{
+  "decided_by": "portfolio_manager_agent",
+  "market_view": "The market remains in a strong risk\u2011on regime with high\u2011beta names favored, so we stay aggressive on top\u2011ranked momentum stocks while trimming or exiting the weaker positions.",
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Despite a weak composite, the position is up 8.5% and can benefit from the bullish backdrop."
+    },
+    {
+      "symbol": "ANET",
+      "action": "SELL",
+      "conviction": 0.9,
+      "reason": "Negative composite and trend signal a deteriorating setup, so we cut the loss fully."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite above 0.35 with a positive trend makes this high\u2011beta stock a good aggressive addition."
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top\u2011ranked with a 0.90 composite and strong momentum, we add to the winning position."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Profit taking is prudent as the composite is weak (0.27) despite the current gain."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Decent composite (0.38) and strong trend justify a moderate new exposure."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Negative composite and earnings\u2011caution flag advise staying out for now."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Solid composite and trend keep this position viable despite a slight 20\u2011day dip."
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "VETO due to imminent earnings prevents new entry despite a strong composite."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite of 0.48 and positive trend merit adding to this steady holder."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Neutral sentiment but a 0.48 composite and upward trend support a modest buy."
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong trend and 0.58 composite make this a high\u2011beta winner to increase exposure."
+    }
+  ],
+  "issues": []
+}

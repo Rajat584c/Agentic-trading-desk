@@ -1,0 +1,173 @@
+{
+  "plan_id": "B-15102026-1535",
+  "run_id": "15102026-1535",
+  "member": "B",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-15T15:36:19-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 99209.37,
+  "cash": 41543.7,
+  "orders": [
+    {
+      "symbol": "VLO",
+      "side": "sell",
+      "qty": 1,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 439.44,
+      "est_value": 439.44,
+      "conviction": 0.5,
+      "composite": 0.629,
+      "sentiment": "no news",
+      "reason": "Earnings risk within 3 days and modest upside prompt cutting the position in half.",
+      "client_order_id": "B-15102026-1535-VLO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "1016ffbd-1724-4cfb-b297-20ffa0673ab3"
+    },
+    {
+      "symbol": "MTD",
+      "side": "buy",
+      "qty": 3,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 1655.79,
+      "est_value": 4967.37,
+      "conviction": 0.6,
+      "composite": 0.771,
+      "sentiment": "no news",
+      "reason": "Top\u2011ranked composite (0.77) and strong trend outweigh the near\u2011term earnings caution.",
+      "client_order_id": "B-15102026-1535-MTD-buy",
+      "status": "pending_new",
+      "stop_loss": 1579.95,
+      "take_profit": 1807.47,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "b8a1eee5-a918-4387-965e-f36ebe95a34b"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "why": "already near target ($8,482 of $8,036)"
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "why": "already near target ($8,026 of $8,036)"
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "why": "already near target ($9,888 of $10,119)"
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "why": "already near target ($6,734 of $7,143)"
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "why": "already near target ($9,418 of $9,524)"
+    },
+    {
+      "symbol": "NTAP",
+      "action": "BUY",
+      "why": "already near target ($6,468 of $6,697)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite is negative and trend weak, so no new exposure is warranted."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and downtrend make it unsuitable for buying in a risk\u2011on environment."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Solid composite (0.50) and positive trend justify adding to the position in this bull market."
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong composite (0.65) and momentum suggest scaling up the high\u2011beta holding."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite and trend indicate no upside potential at this time."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Neutral composite (0.38) with a positive trend makes a modest add appropriate."
+    },
+    {
+      "symbol": "VLO",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Earnings risk within 3 days and modest upside prompt cutting the position in half."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Neutral composite and weak momentum suggest keeping the current size unchanged."
+    },
+    {
+      "symbol": "MTD",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Top\u2011ranked composite (0.77) and strong trend outweigh the near\u2011term earnings caution."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Highest composite (0.80) and robust momentum merit a large addition."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Positive composite (0.68) and trend support increasing exposure."
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Strong composite (0.77) and volume confirm a sizable add."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 1,
+    "buy_value": 4967.37,
+    "sell_value": 439.44
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-15T15:36:42-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

@@ -1,0 +1,658 @@
+{
+  "bars": {
+    "member": "B",
+    "request": "single batched StockBarsRequest",
+    "symbols": 16,
+    "lookback_days": 420,
+    "summary": [
+      {
+        "symbol": "AMD",
+        "last_close": 549.27,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 549.955
+      },
+      {
+        "symbol": "ANET",
+        "last_close": 182.84,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 182.79
+      },
+      {
+        "symbol": "ZBRA",
+        "last_close": 376.4,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 376.4
+      },
+      {
+        "symbol": "CRL",
+        "last_close": 302.475,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 302.475
+      },
+      {
+        "symbol": "SNOW",
+        "last_close": 317.82,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 318.16
+      },
+      {
+        "symbol": "NTAP",
+        "last_close": 208.765,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 209.5
+      },
+      {
+        "symbol": "VLO",
+        "last_close": 445.81,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 445.81
+      },
+      {
+        "symbol": "NTRA",
+        "last_close": 393.455,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 393.475
+      },
+      {
+        "symbol": "MTD",
+        "last_close": 1636.04,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 1636.93
+      },
+      {
+        "symbol": "RGA",
+        "last_close": 266.47,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 266.47
+      },
+      {
+        "symbol": "EXPD",
+        "last_close": 198.97,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 198.97
+      },
+      {
+        "symbol": "SN",
+        "last_close": 192.72,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": 192.72
+      },
+      {
+        "symbol": "SPHB",
+        "last_close": 142.305,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": null
+      },
+      {
+        "symbol": "SPY",
+        "last_close": 771.735,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": null
+      },
+      {
+        "symbol": "VIXY",
+        "last_close": 16.11,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": null
+      },
+      {
+        "symbol": "QQQ",
+        "last_close": 722.46,
+        "last_date": "2026-10-16",
+        "bars": 289,
+        "latest_price": null
+      }
+    ]
+  },
+  "regime": {
+    "regime": "bull",
+    "points": 3,
+    "size_multiplier": 1.2,
+    "notes": [
+      "SPY above EMA50",
+      "EMA50 above EMA200 (long-term uptrend)",
+      "High beta lagging SPY",
+      "QQQ below EMA50",
+      "VIXY below 20-day average (calm)"
+    ],
+    "detail": {
+      "spy": {
+        "close": 771.74,
+        "ema50": 765.15,
+        "ema200": 729.08,
+        "ret20_pct": 1.33
+      },
+      "high_beta_vs_spy_20d_pct": -4.82,
+      "qqq_above_ema50": false,
+      "vixy": {
+        "close": 16.11,
+        "sma20": 16.53
+      }
+    }
+  },
+  "account": {
+    "account": {
+      "equity": 98536.36,
+      "last_equity": 98910.65,
+      "cash": 37016.23,
+      "buying_power": 320321.28,
+      "status": "AccountStatus.ACTIVE",
+      "trading_blocked": false,
+      "pattern_day_trader": false
+    },
+    "market_open": true,
+    "positions": [
+      {
+        "symbol": "CRL",
+        "qty": 32.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 303.2631,
+        "current_price": 303.445,
+        "market_value": 9710.24,
+        "unrealized_pl": 5.82,
+        "unrealized_plpc": 0.0006,
+        "unrealized_plpc_pct": 0.06,
+        "weight_pct": 9.85
+      },
+      {
+        "symbol": "EXPD",
+        "qty": 34.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 195.3,
+        "current_price": 199.325,
+        "market_value": 6777.05,
+        "unrealized_pl": 136.85,
+        "unrealized_plpc": 0.0206,
+        "unrealized_plpc_pct": 2.06,
+        "weight_pct": 6.88
+      },
+      {
+        "symbol": "MTD",
+        "qty": 4.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 1639.47,
+        "current_price": 1636.93,
+        "market_value": 6547.72,
+        "unrealized_pl": -10.16,
+        "unrealized_plpc": -0.0015,
+        "unrealized_plpc_pct": -0.15,
+        "weight_pct": 6.64
+      },
+      {
+        "symbol": "NTAP",
+        "qty": 30.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 216.66,
+        "current_price": 209.94,
+        "market_value": 6298.2,
+        "unrealized_pl": -201.6,
+        "unrealized_plpc": -0.031,
+        "unrealized_plpc_pct": -3.1,
+        "weight_pct": 6.39
+      },
+      {
+        "symbol": "NTRA",
+        "qty": 15.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 397.74,
+        "current_price": 394.25,
+        "market_value": 5913.75,
+        "unrealized_pl": -52.35,
+        "unrealized_plpc": -0.0088,
+        "unrealized_plpc_pct": -0.88,
+        "weight_pct": 6.0
+      },
+      {
+        "symbol": "RGA",
+        "qty": 32.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 261.8297,
+        "current_price": 266.115,
+        "market_value": 8515.68,
+        "unrealized_pl": 137.13,
+        "unrealized_plpc": 0.0164,
+        "unrealized_plpc_pct": 1.64,
+        "weight_pct": 8.64
+      },
+      {
+        "symbol": "SN",
+        "qty": 41.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 188.6259,
+        "current_price": 192.7,
+        "market_value": 7900.7,
+        "unrealized_pl": 167.04,
+        "unrealized_plpc": 0.0216,
+        "unrealized_plpc_pct": 2.16,
+        "weight_pct": 8.02
+      },
+      {
+        "symbol": "VLO",
+        "qty": 1.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 454.78,
+        "current_price": 446.79,
+        "market_value": 446.79,
+        "unrealized_pl": -7.99,
+        "unrealized_plpc": -0.0176,
+        "unrealized_plpc_pct": -1.76,
+        "weight_pct": 0.45
+      },
+      {
+        "symbol": "ZBRA",
+        "qty": 25.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 380.6864,
+        "current_price": 376.4,
+        "market_value": 9410.0,
+        "unrealized_pl": -107.16,
+        "unrealized_plpc": -0.0113,
+        "unrealized_plpc_pct": -1.13,
+        "weight_pct": 9.55
+      }
+    ]
+  },
+  "scores": {
+    "regime": "bull",
+    "weights": {
+      "trend": 0.25,
+      "momentum": 0.25,
+      "volume": 0.15,
+      "volatility": 0.15,
+      "statistics": 0.2
+    },
+    "indicators_used": 15,
+    "buy_threshold": 0.3,
+    "rows": [
+      {
+        "symbol": "RGA",
+        "type": "general",
+        "price": 266.47,
+        "composite": 0.818,
+        "trend": 0.839,
+        "momentum": 0.774,
+        "volume": 0.697,
+        "volatility": 0.978,
+        "statistics": 0.817,
+        "rsi": 72.7668,
+        "adx": 24.4733,
+        "ret20_pct": 8.4976,
+        "ret60_pct": 14.1346,
+        "natr_pct": 1.6134,
+        "atr": 4.2991,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "MTD",
+        "type": "general",
+        "price": 1636.93,
+        "composite": 0.78,
+        "trend": 0.995,
+        "momentum": 0.803,
+        "volume": 0.548,
+        "volatility": 0.454,
+        "statistics": 0.902,
+        "rsi": 74.6072,
+        "adx": 41.2264,
+        "ret20_pct": 17.4354,
+        "ret60_pct": 22.848,
+        "natr_pct": 2.225,
+        "atr": 36.4022,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "VLO",
+        "type": "general",
+        "price": 445.81,
+        "composite": 0.728,
+        "trend": 0.937,
+        "momentum": 0.713,
+        "volume": 0.422,
+        "volatility": 0.658,
+        "statistics": 0.769,
+        "rsi": 66.7641,
+        "adx": 32.6544,
+        "ret20_pct": 7.9391,
+        "ret60_pct": 46.5805,
+        "natr_pct": 3.4854,
+        "atr": 15.5383,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "SN",
+        "type": "general",
+        "price": 192.72,
+        "composite": 0.693,
+        "trend": 0.855,
+        "momentum": 0.642,
+        "volume": 0.616,
+        "volatility": 0.478,
+        "statistics": 0.772,
+        "rsi": 66.5488,
+        "adx": 24.4717,
+        "ret20_pct": 16.2961,
+        "ret60_pct": 32.172,
+        "natr_pct": 2.8549,
+        "atr": 5.5019,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "EXPD",
+        "type": "general",
+        "price": 198.97,
+        "composite": 0.664,
+        "trend": 0.774,
+        "momentum": 0.547,
+        "volume": 0.322,
+        "volatility": 0.877,
+        "statistics": 0.772,
+        "rsi": 65.3906,
+        "adx": 19.6482,
+        "ret20_pct": 4.2219,
+        "ret60_pct": 12.9164,
+        "natr_pct": 1.7306,
+        "atr": 3.4433,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "CRL",
+        "type": "high_beta",
+        "price": 302.475,
+        "composite": 0.528,
+        "trend": 0.925,
+        "momentum": 0.361,
+        "volume": 0.303,
+        "volatility": 0.303,
+        "statistics": 0.576,
+        "rsi": 57.3345,
+        "adx": 35.2316,
+        "ret20_pct": 8.945,
+        "ret60_pct": 31.9123,
+        "natr_pct": 3.3927,
+        "atr": 10.262,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "ZBRA",
+        "type": "high_beta",
+        "price": 376.4,
+        "composite": 0.484,
+        "trend": 0.847,
+        "momentum": 0.185,
+        "volume": 0.473,
+        "volatility": 0.487,
+        "statistics": 0.411,
+        "rsi": 55.339,
+        "adx": 29.0248,
+        "ret20_pct": 8.5602,
+        "ret60_pct": 46.4364,
+        "natr_pct": 2.3007,
+        "atr": 8.6598,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "NTRA",
+        "type": "general",
+        "price": 393.475,
+        "composite": 0.336,
+        "trend": 0.985,
+        "momentum": 0.011,
+        "volume": -0.075,
+        "volatility": 0.335,
+        "statistics": 0.241,
+        "rsi": 54.9181,
+        "adx": 43.3276,
+        "ret20_pct": 6.6014,
+        "ret60_pct": 48.6868,
+        "natr_pct": 3.9085,
+        "atr": 15.378,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "NTAP",
+        "type": "general",
+        "price": 209.5,
+        "composite": 0.053,
+        "trend": 0.034,
+        "momentum": -0.137,
+        "volume": 0.321,
+        "volatility": -0.103,
+        "statistics": 0.229,
+        "rsi": 46.8446,
+        "adx": 32.027,
+        "ret20_pct": 5.8217,
+        "ret60_pct": 27.1175,
+        "natr_pct": 4.0776,
+        "atr": 8.5125,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "SNOW",
+        "type": "general",
+        "price": 318.16,
+        "composite": -0.161,
+        "trend": 0.157,
+        "momentum": -0.303,
+        "volume": -0.052,
+        "volatility": -0.45,
+        "statistics": -0.247,
+        "rsi": 41.0648,
+        "adx": 22.7335,
+        "ret20_pct": -4.1701,
+        "ret60_pct": 19.8959,
+        "natr_pct": 4.9534,
+        "atr": 15.743,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "AMD",
+        "type": "high_beta",
+        "price": 549.955,
+        "composite": -0.252,
+        "trend": -0.148,
+        "momentum": -0.428,
+        "volume": -0.09,
+        "volatility": 0.01,
+        "statistics": -0.48,
+        "rsi": 41.6188,
+        "adx": 22.0935,
+        "ret20_pct": -1.8609,
+        "ret60_pct": 1.8109,
+        "natr_pct": 4.7359,
+        "atr": 26.0128,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "ANET",
+        "type": "high_beta",
+        "price": 182.79,
+        "composite": -0.412,
+        "trend": -0.371,
+        "momentum": -0.613,
+        "volume": -0.119,
+        "volatility": -0.387,
+        "statistics": -0.452,
+        "rsi": 34.5572,
+        "adx": 22.5874,
+        "ret20_pct": -8.3187,
+        "ret60_pct": 3.4807,
+        "natr_pct": 4.2943,
+        "atr": 7.8517,
+        "hint": "HOLD"
+      }
+    ]
+  },
+  "news": {
+    "hours": 24,
+    "articles": 6,
+    "per_symbol": {
+      "AMD": {
+        "score": -0.191,
+        "label": "negative",
+        "articles": 3,
+        "negative_articles": 2,
+        "top_headline": "Rate Pressure vs. AI Demand: Rising Treasury Yields Trigger Nvidia, AMD Slump"
+      },
+      "ANET": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "ZBRA": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "CRL": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "SNOW": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "NTAP": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "VLO": {
+        "score": -0.178,
+        "label": "negative",
+        "articles": 1,
+        "negative_articles": 0,
+        "top_headline": "Jim Cramer: Reddit Is 'Inexpensive' While SiTime Is \u2018Expensive\u2019"
+      },
+      "NTRA": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "MTD": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "RGA": {
+        "score": 0.009,
+        "label": "neutral",
+        "articles": 1,
+        "negative_articles": 0,
+        "top_headline": "JP Morgan Maintains Overweight on Reinsurance Group, Raises Price Target to $297"
+      },
+      "EXPD": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "SN": {
+        "score": 0.0,
+        "label": "neutral",
+        "articles": 1,
+        "negative_articles": 0,
+        "top_headline": "Watching SharkNinja; Hearing Investor Business Daily SwingTrader Buys Stock"
+      }
+    }
+  },
+  "earnings": {
+    "per_symbol": {
+      "AMD": {
+        "next_earnings": "2026-11-03",
+        "trading_days_to": 12,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "ANET": {
+        "next_earnings": "2026-11-03",
+        "trading_days_to": 12,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "ZBRA": {
+        "next_earnings": "2026-11-03",
+        "trading_days_to": 12,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "CRL": {
+        "next_earnings": "2026-11-04",
+        "trading_days_to": 13,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "SNOW": {
+        "next_earnings": "2026-12-02",
+        "trading_days_to": 33,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "NTAP": {
+        "next_earnings": "2026-12-02",
+        "trading_days_to": 33,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "VLO": {
+        "next_earnings": "2026-10-29",
+        "trading_days_to": 9,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "NTRA": {
+        "next_earnings": "2026-11-05",
+        "trading_days_to": 14,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "MTD": {
+        "next_earnings": "2026-10-29",
+        "trading_days_to": 9,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "RGA": {
+        "next_earnings": "2026-11-05",
+        "trading_days_to": 14,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "EXPD": {
+        "next_earnings": "2026-11-03",
+        "trading_days_to": 12,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "SN": {
+        "next_earnings": "2026-11-04",
+        "trading_days_to": 13,
+        "confirmed": "no",
+        "cut_size": false
+      }
+    }
+  }
+}

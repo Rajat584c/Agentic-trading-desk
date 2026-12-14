@@ -1,0 +1,129 @@
+{
+  "plan_id": "C-16102026-1240",
+  "run_id": "16102026-1240",
+  "member": "C",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-16T14:51:24-04:00",
+  "status": "built",
+  "regime": "neutral",
+  "size_multiplier": 1.0,
+  "equity": 98955.87,
+  "cash": 46784.49,
+  "orders": [
+    {
+      "symbol": "ZS",
+      "side": "buy",
+      "qty": 27,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 204.56,
+      "est_value": 5523.12,
+      "conviction": 0.5,
+      "composite": 0.358,
+      "sentiment": "neutral",
+      "reason": "Composite 0.36 just above buy threshold with neutral RSI, suitable for a modest addition.",
+      "client_order_id": "C-16102026-1240-ZS-buy",
+      "status": "planned",
+      "stop_loss": 183.8,
+      "take_profit": 246.08,
+      "rule_notes": [
+        "regime x1.0"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "why": "already near target ($8,004 of $6,680)"
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "why": "already near target ($8,182 of $6,308)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite -0.55 and weak trend give no buy signal."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and weak momentum, no position to add."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite -0.10 and earnings caution keep us out."
+    },
+    {
+      "symbol": "EMR",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Composite 0.30 is weak but still positive; we hold the existing position."
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Composite 0.36 just above buy threshold with neutral RSI, suitable for a modest addition."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and weak momentum, no position to take."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Strong composite 0.82 supports holding, but earnings caution delays new buying."
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "High composite 0.83 and strong trend merit adding to the position."
+    },
+    {
+      "symbol": "A",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Composite 0.56 is modestly positive; we maintain current stake."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Strong composite 0.81 but earnings caution suggests holding rather than expanding."
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Top\u2011ranked composite 0.89 and strong trend justify increasing exposure."
+    },
+    {
+      "symbol": "MET",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Composite 0.70 shows neutral strength; we keep the current holding."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 0,
+    "buy_value": 5523.12,
+    "sell_value": 0
+  },
+  "built_by": "risk_manager_agent"
+}

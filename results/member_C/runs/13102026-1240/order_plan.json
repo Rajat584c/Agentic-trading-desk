@@ -1,0 +1,258 @@
+{
+  "plan_id": "C-13102026-1240",
+  "run_id": "13102026-1240",
+  "member": "C",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-13T12:41:10-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 100000.0,
+  "cash": 100000.0,
+  "orders": [
+    {
+      "symbol": "PSX",
+      "side": "buy",
+      "qty": 29,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 288.56,
+      "est_value": 8368.24,
+      "conviction": 0.9,
+      "composite": 0.835,
+      "sentiment": "neutral",
+      "reason": "Highest composite and strong trend make it a core aggressive buy despite a stretched RSI.",
+      "client_order_id": "C-13102026-1240-PSX-buy",
+      "status": "pending_new",
+      "stop_loss": 272.04,
+      "take_profit": 321.61,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "155bcab0-2524-4530-a1ab-7e8114af319b"
+    },
+    {
+      "symbol": "MCK",
+      "side": "buy",
+      "qty": 8,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 963.65,
+      "est_value": 7709.2,
+      "conviction": 0.9,
+      "composite": 0.76,
+      "sentiment": "no news",
+      "reason": "Very high composite and robust trend make it a flagship position in the bullish market.",
+      "client_order_id": "C-13102026-1240-MCK-buy",
+      "status": "pending_new",
+      "stop_loss": 921.48,
+      "take_profit": 1047.99,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "98c81cc1-455b-4d2f-abff-84bddb2df654"
+    },
+    {
+      "symbol": "ZS",
+      "side": "buy",
+      "qty": 36,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 231.2,
+      "est_value": 8323.2,
+      "conviction": 0.9,
+      "composite": 0.753,
+      "sentiment": "no news",
+      "reason": "Top\u2011ranked technical strength and strong momentum align perfectly with the risk\u2011on environment.",
+      "client_order_id": "C-13102026-1240-ZS-buy",
+      "status": "pending_new",
+      "stop_loss": 212.01,
+      "take_profit": 269.59,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "aecad9f2-766a-407e-b9ae-ea9ec9e20a31"
+    },
+    {
+      "symbol": "ABBV",
+      "side": "buy",
+      "qty": 27,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 275.74,
+      "est_value": 7444.98,
+      "conviction": 0.7,
+      "composite": 0.691,
+      "sentiment": "positive",
+      "reason": "Strong composite and positive sentiment support buying, while earnings risk tempers conviction.",
+      "client_order_id": "C-13102026-1240-ABBV-buy",
+      "status": "pending_new",
+      "stop_loss": 264.38,
+      "take_profit": 298.47,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "99886b3d-3a4f-496e-8e08-ba80a4d24bcb"
+    },
+    {
+      "symbol": "MET",
+      "side": "buy",
+      "qty": 76,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 100.46,
+      "est_value": 7634.96,
+      "conviction": 0.7,
+      "composite": 0.651,
+      "sentiment": "no news",
+      "reason": "Solid composite and neutral trend fit well with the aggressive risk\u2011on stance.",
+      "client_order_id": "C-13102026-1240-MET-buy",
+      "status": "pending_new",
+      "stop_loss": 96.79,
+      "take_profit": 107.81,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "dd69b977-d882-48db-a7ee-b89630155164"
+    },
+    {
+      "symbol": "XOM",
+      "side": "buy",
+      "qty": 41,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 173.91,
+      "est_value": 7130.11,
+      "conviction": 0.6,
+      "composite": 0.728,
+      "sentiment": "positive",
+      "reason": "Strong trend and bullish regime favor buying, though upcoming earnings introduce caution.",
+      "client_order_id": "C-13102026-1240-XOM-buy",
+      "status": "pending_new",
+      "stop_loss": 167.27,
+      "take_profit": 187.17,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "a2ae0ac9-c62a-4136-8463-d3e11f7d5ae5"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    },
+    {
+      "symbol": "DELL",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    },
+    {
+      "symbol": "KEYS",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    },
+    {
+      "symbol": "CRWD",
+      "action": "BUY",
+      "why": "vetoed by Risk Manager"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "High\u2011beta with a positive composite in a bullish regime, but low RSI suggests a pull\u2011back risk, so we take a moderate position."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Decent composite and beta make it attractive, yet weak trend and low RSI call for a modest exposure."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Composite is below the 0.3 threshold and earnings are imminent, so we wait for clearer direction."
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "High\u2011beta with solid returns and a bullish backdrop outweighs its weak trend, justifying an aggressive buy."
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top\u2011ranked technical strength and strong momentum align perfectly with the risk\u2011on environment."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "BUY",
+      "conviction": 0.4,
+      "reason": "Positive composite supports a small position, but weak momentum and volatility keep conviction modest."
+    },
+    {
+      "symbol": "XOM",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Strong trend and bullish regime favor buying, though upcoming earnings introduce caution."
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Highest composite and strong trend make it a core aggressive buy despite a stretched RSI."
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Composite is acceptable and beta is moderate, but weak momentum suggests a balanced stake."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong composite and positive sentiment support buying, while earnings risk tempers conviction."
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Very high composite and robust trend make it a flagship position in the bullish market."
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Solid composite and neutral trend fit well with the aggressive risk\u2011on stance."
+    }
+  ],
+  "summary": {
+    "buys": 6,
+    "sells": 0,
+    "buy_value": 46610.69,
+    "sell_value": 0
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-13T12:41:30-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

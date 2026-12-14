@@ -1,0 +1,137 @@
+# ---------------------------------------------------------------
+# Global settings. Every value here can be overridden per member
+# in members.yaml (key: overrides) or per run from the web UI.
+# Change ONE thing at a time and log it with jobs/experiments.py.
+# ---------------------------------------------------------------
+
+experiment_id: E1            # default tag written on every trade/decision row
+
+project:
+  initial_capital: 100000    # per member (Alpaca paper default)
+  start_date: "2026-10-13"          # first trading day, e.g. "2026-10-13". null = date of first trade
+  end_date: "2026-10-29"            # last trading day of the window (used by the report)
+
+broker:
+  mode: alpaca               # alpaca | mock  (mock = offline simulator, no keys needed)
+  paper: true                # hard safety: the code refuses to run with paper=false
+
+data:
+  feed: iex                  # iex = free Alpaca plan. sip needs a paid plan
+  lookback_days: 420         # calendar days of daily bars (enough for EMA200)
+  benchmarks: [SPY, SPHB]
+  regime_symbols:
+    market: SPY
+    growth: QQQ
+    high_beta: SPHB
+    fear: VIXY               # VIX index is not on Alpaca, VIXY ETF is the proxy
+
+scoring:
+  # Dimension weights (re-normalised automatically if a dimension is disabled)
+  weights:
+    trend: 0.25
+    momentum: 0.25
+    volume: 0.15
+    volatility: 0.15
+    statistics: 0.20
+  # Indicators that feed each dimension. Remove one to switch it off.
+  enabled_indicators:
+    - ema_alignment          # trend: close > EMA20 > EMA50 > EMA200
+    - adx_direction          # trend: ADX strength x DI direction
+    - dist_ema50             # trend: % distance from EMA50
+    - rsi                    # momentum: RSI(14), penalised above 75
+    - macd_hist              # momentum: MACD histogram / ATR
+    - roc10                  # momentum: 10-day rate of change
+    - tsi                    # momentum: True Strength Index
+    - cmf                    # volume: Chaikin Money Flow(20)
+    - obv_slope              # volume: 10-day OBV slope
+    - mfi                    # volume: Money Flow Index(14)
+    - bb_pctb                # volatility: Bollinger %B position
+    - natr                   # volatility: ATR as % of price (too volatile = penalty)
+    - bb_expansion           # volatility: band expansion in trend direction
+    - zscore20               # statistics: 20-day z-score (stretched = penalty)
+    - risk_adj_mom60         # statistics: 60-day return / 60-day volatility
+  thresholds:
+    buy:                     # composite score needed for a BUY hint, by regime
+      bull: 0.30
+      neutral: 0.35
+      bear: 0.50
+    sell: -0.20              # composite below this = SELL hint for held stocks
+
+regime:
+  multipliers:               # scales position size
+    bull: 1.2
+    neutral: 1.0
+    bear: 0.6
+
+risk:
+  base_weight:               # target % of equity per stock before multipliers
+    high_beta: 0.10
+    general: 0.075
+  max_position_pct: 0.15     # hard cap per stock
+  min_cash_pct: 0.02         # always keep 2% cash
+  min_trade_value: 500       # skip orders smaller than $500
+  stop_atr_mult: 2.0         # stop loss = entry - 2 x ATR
+  take_profit_atr_mult: 4.0  # take profit = entry + 4 x ATR
+  earnings_days_cut: 1       # trading days before earnings when size is cut
+  earnings_size_mult: 0.5
+  hard_stop_loss_pct: -0.08  # force exit if unrealised loss is worse than -8%
+  force_exit_score: -0.30    # force exit if composite score falls below this
+  trim_fraction: 0.5         # TRIM sells this share of the position
+  min_buy_composite: 0.0     # hard floor: never BUY a stock with a negative composite score
+
+execution:
+  allow_extended_hours: true # outside 9:30-16:00 ET use limit orders (no brackets)
+  ext_limit_slippage: 0.003  # limit price = last price +/- 0.3%
+  require_approval: false    # true = orders wait for approval in the web UI
+  dry_run: false             # true = plan and log orders but never send them
+  trading_enabled: true      # kill switch (also: create file records/KILL)
+  fallback_on_llm_failure: true  # if the LLM crew fails, trade on the rule-based plan
+
+news:
+  hours: 24
+  max_articles: 100
+  use_newsapi: false         # needs NEWSAPI_KEY in .env
+
+schedule:
+  slots_et: ["10:00", "12:30", "15:30"]
+  member_order: [A, B, C]
+  member_offset_minutes: 5   # A at :00, B at :05, C at :10
+  eod_et: "16:15"
+  run_timeout_minutes: 12
+
+llm:
+  profiles:
+    analyst:
+      provider: ollama       # ollama | groq | openrouter | mistral
+      model: "llama3.1:8b"
+      temperature: 0.2
+    decision:
+      provider: groq
+      model: "openai/gpt-oss-120b"
+      temperature: 0.1
+    operator:                # cheap, fast model for simple tool-calling steps
+      provider: groq
+      model: "openai/gpt-oss-20b"
+      temperature: 0.0
+  agents:                    # which profile each agent uses
+    regime_analyst: analyst
+    technical_analyst: analyst
+    sentiment_analyst: analyst
+    portfolio_manager: decision
+    risk_manager: decision
+    execution_trader: operator
+  fallback_profile: decision # used for analysts if Ollama is not reachable
+  max_rpm: 20                # crew-wide request cap (protects Groq free tier)
+  # Groq free tier limits tokens PER DAY per account. Give each member their own key
+  # (GROQ_API_KEY_A / _B / _C in .env); GROQ_API_KEY is the shared fallback.
+
+crew:
+  analysts_parallel: true    # 3 analysts run at the same time (async tasks)
+  analyst_tools: false       # give analysts MCP drill-down tools (experiment)
+  planning: false            # CrewAI planning step (uses the decision LLM)
+  verbose: false
+
+logging:
+  # Guideline format is agentNameDDMMYYYY-HH:MM.md. Colons are fine on macOS
+  # and Linux. Set to "-" if anyone will open the logs on Windows.
+  filename_time_sep: ":"

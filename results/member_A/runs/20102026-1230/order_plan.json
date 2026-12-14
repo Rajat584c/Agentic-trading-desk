@@ -1,0 +1,135 @@
+{
+  "plan_id": "A-20102026-1230",
+  "run_id": "20102026-1230",
+  "member": "A",
+  "experiment_id": "E2a",
+  "created_at_et": "2026-10-20T12:31:10-04:00",
+  "status": "submitted",
+  "strategy": "rotation",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 98992.67,
+  "cash": 10984.2,
+  "orders": [],
+  "skipped": [
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "why": "already near target ($17,569 of $17,819)"
+    },
+    {
+      "symbol": "V",
+      "action": "BUY",
+      "why": "already near target ($17,494 of $17,819)"
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "why": "already near target ($18,191 of $17,819)"
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "why": "not enough cash (available $9,004)"
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "why": "already near target ($17,693 of $17,819)"
+    }
+  ],
+  "risk_notes": [
+    "rotation targets (top 5): VEEV, MPC, TEAM, V, RVTY"
+  ],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Composite is low and momentum weak, so we avoid adding high\u2011beta exposure in a risk\u2011off market."
+    },
+    {
+      "symbol": "HPE",
+      "action": "HOLD",
+      "conviction": 0.1,
+      "reason": "Negative composite score signals weakness; no position is warranted."
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.1,
+      "reason": "Composite is negative and trend down, so we stay out."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 5, score +0.38, composite +0.45, in top 5 (PM said TRIM: High\u2011beta stock with modest upside; trim to reduce risk as the market turns down.)"
+    },
+    {
+      "symbol": "MSFT",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite modest but earnings risk and weak momentum suggest no new exposure."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 3, score +0.73, composite +0.79, in top 5 (PM said HOLD: Strong composite and defensive profile; keep the position.)"
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 2, score +0.75, composite +0.71, in top 5 (PM said HOLD: High composite and solid trend; remain fully invested.)"
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 1, score +0.94, composite +0.90, in top 5 (PM said HOLD: Top composite and defensive nature; retain the position.)"
+    },
+    {
+      "symbol": "TMO",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Decent composite but earnings caution; stay flat for now."
+    },
+    {
+      "symbol": "V",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY rotation: rank 4, score +0.70, composite +0.87, in top 5 (PM said HOLD: Highest composite and defensive; keep the position.)"
+    },
+    {
+      "symbol": "NDSN",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and no upside; no position."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Earnings VETO and weak trend; avoid buying."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": [
+      "MSFT",
+      "PLTR"
+    ]
+  },
+  "built_by": "risk_manager_agent"
+}

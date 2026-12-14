@@ -1,0 +1,151 @@
+{
+  "plan_id": "B-22102026-1005",
+  "run_id": "22102026-1005",
+  "member": "B",
+  "experiment_id": "E2b",
+  "created_at_et": "2026-10-22T10:06:08-04:00",
+  "status": "submitted",
+  "strategy": "long_short",
+  "regime": "neutral",
+  "risk_off": false,
+  "size_multiplier": 1.0,
+  "equity": 98708.79,
+  "cash": 58556.26,
+  "orders": [
+    {
+      "symbol": "RGA",
+      "side": "buy",
+      "qty": 16,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 269.77,
+      "est_value": 4316.32,
+      "conviction": 0.8,
+      "composite": 0.824,
+      "sentiment": "no news",
+      "reason": "High composite 0.82, strong trend and momentum merit increasing the stake.",
+      "client_order_id": "B-22102026-1005-RGA-buy",
+      "status": "pending_new",
+      "stop_loss": 262.23,
+      "take_profit": 284.85,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "4e7f0942-cd62-4c66-a5db-b32c829e12fb"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "why": "already near target ($8,778 of $8,884)"
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "why": "already near target ($6,553 of $6,293)"
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "why": "already near target ($5,682 of $5,923)"
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "why": "already near target ($7,609 of $7,897)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite -0.36 and negative trend make it a candidate for shorting, not buying."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite -0.44 and downtrend suggest keeping it for short exposure only."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite 0.39 with positive trend and high\u2011beta profile fits aggressive risk\u2011on buying."
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Strong composite 0.77, solid momentum and trend justify adding to the position."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite -0.32 and downtrend keep it on the short side."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite 0.17 and flat trend make it unsuitable for new long exposure."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite 0.45 is acceptable but earnings caution advises against adding now."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite 0.42 with positive trend and no earnings risk supports a modest addition."
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Strong composite 0.83 but earnings caution suggests waiting before expanding."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "High composite 0.82, strong trend and momentum merit increasing the stake."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Composite 0.61 is positive but momentum is weakening, so keep current exposure."
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Composite 0.70 with solid trend and volume justifies adding to the position."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 4316.32,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-22T10:06:14-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

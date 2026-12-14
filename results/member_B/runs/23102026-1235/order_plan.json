@@ -1,0 +1,155 @@
+{
+  "plan_id": "B-23102026-1235",
+  "run_id": "23102026-1235",
+  "member": "B",
+  "experiment_id": "E3",
+  "created_at_et": "2026-10-23T12:36:18-04:00",
+  "status": "submitted",
+  "strategy": "bounce",
+  "regime": "bear",
+  "risk_off": true,
+  "size_multiplier": 0.6,
+  "equity": 98034.91,
+  "cash": 3766.41,
+  "orders": [],
+  "skipped": [
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "why": "already near target ($12,028 of $12,254)"
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "why": "already near target ($12,135 of $12,254)"
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "why": "already near target ($11,913 of $12,254)"
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "why": "not enough cash (available $1,806)"
+    },
+    {
+      "symbol": "SNOW",
+      "action": "BUY",
+      "why": "already near target ($14,712 of $14,705)"
+    },
+    {
+      "symbol": "AMD",
+      "action": "BUY",
+      "why": "already near target ($14,543 of $14,705)"
+    },
+    {
+      "symbol": "ANET",
+      "action": "BUY",
+      "why": "already near target ($14,790 of $14,705)"
+    }
+  ],
+  "risk_notes": [
+    "bounce basket: AMD, ANET, NTRA, SNOW; leaders: SN, CRL, RGA"
+  ],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Composite -0.42 and negative trend in a risk\u2011off market warrant exiting the position.)"
+    },
+    {
+      "symbol": "ANET",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Weak composite -0.56 and downtrend signal a loss\u2011cut in the bear regime.)"
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Not held and composite below 0.5, so no new exposure."
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said TRIM: Strong composite 0.82 but RSI 72 indicates overbought; reduce size to lock gains.)"
+    },
+    {
+      "symbol": "SNOW",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Negative composite and trend make it a losing bet; exit fully.)"
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Low composite 0.12 and weak trend do not justify a position."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Neutral composite and upcoming earnings create event risk; stay out."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said TRIM: Positive trend but low composite 0.34; cut half to manage risk.)"
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "High composite but earnings risk; avoid new entry in risk\u2011off mode."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Composite 0.61 and solid momentum support keeping the position.)"
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Weak composite 0.40 and no upside; no action."
+    },
+    {
+      "symbol": "SN",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Positive trend and decent composite justify maintaining the holding.)"
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [
+      "AMD",
+      "ANET",
+      "CRL",
+      "NTRA",
+      "RGA",
+      "SN",
+      "SNOW"
+    ],
+    "sold": [
+      "EXPD",
+      "MTD",
+      "VLO",
+      "ZBRA"
+    ]
+  },
+  "built_by": "risk_manager_agent"
+}

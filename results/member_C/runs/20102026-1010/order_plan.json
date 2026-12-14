@@ -1,0 +1,190 @@
+{
+  "plan_id": "C-20102026-1010",
+  "run_id": "20102026-1010",
+  "member": "C",
+  "experiment_id": "E2c",
+  "created_at_et": "2026-10-20T10:11:14-04:00",
+  "status": "submitted",
+  "strategy": "standard",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 98809.04,
+  "cash": 60896.9,
+  "orders": [
+    {
+      "symbol": "ZS",
+      "side": "sell",
+      "qty": 13,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 211.99,
+      "est_value": 2755.87,
+      "conviction": 0.5,
+      "composite": 0.339,
+      "sentiment": "positive",
+      "reason": "Overbought and stretched; trimming locks gains while staying exposed.",
+      "client_order_id": "C-20102026-1010-ZS-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "bd7658d6-7599-46fb-9552-0b3eb13eae18"
+    },
+    {
+      "symbol": "XOM",
+      "side": "sell",
+      "qty": 24,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 178.09,
+      "est_value": 4274.04,
+      "conviction": 0.6,
+      "composite": 0.832,
+      "sentiment": "negative",
+      "reason": "High composite but overbought and earnings risk; reduce exposure.",
+      "client_order_id": "C-20102026-1010-XOM-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "2c278d30-61fe-49f2-8d72-f63b98ca705a"
+    },
+    {
+      "symbol": "MCK",
+      "side": "sell",
+      "qty": 4,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 1015.01,
+      "est_value": 4060.04,
+      "conviction": 0.7,
+      "composite": 0.879,
+      "sentiment": "neutral",
+      "reason": "Top composite but overbought; trim to lock in gains.",
+      "client_order_id": "C-20102026-1010-MCK-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "fa33adf8-57d5-42bf-b5d2-2f9a313b1f10"
+    },
+    {
+      "symbol": "ABBV",
+      "side": "buy",
+      "qty": 20,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 287.29,
+      "est_value": 5745.8,
+      "conviction": 0.6,
+      "composite": 0.787,
+      "sentiment": "neutral",
+      "reason": "Strong composite and trend outweigh earnings caution; add to portfolio.",
+      "client_order_id": "C-20102026-1010-ABBV-buy",
+      "status": "pending_new",
+      "stop_loss": 275.03,
+      "take_profit": 311.82,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "c774c2cc-0466-403e-8997-10b73bae49d3"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak negative composite and downtrend make it unsuitable in a risk\u2011off environment."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Low composite and negative trend provide no upside in the current regime."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and earnings\u2011related caution suggest staying out."
+    },
+    {
+      "symbol": "EMR",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite barely positive and trend weak, not strong enough for a new position."
+    },
+    {
+      "symbol": "ZS",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Overbought and stretched; trimming locks gains while staying exposed."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and weak momentum make it unattractive now."
+    },
+    {
+      "symbol": "XOM",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "High composite but overbought and earnings risk; reduce exposure."
+    },
+    {
+      "symbol": "PSX",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Solid composite and trend despite low volume; keep the position."
+    },
+    {
+      "symbol": "A",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Modest composite and low momentum warrant staying invested."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Strong composite and trend outweigh earnings caution; add to portfolio."
+    },
+    {
+      "symbol": "MCK",
+      "action": "TRIM",
+      "conviction": 0.7,
+      "reason": "Top composite but overbought; trim to lock in gains."
+    },
+    {
+      "symbol": "MET",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Positive composite but weak trend; retain the position."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 3,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 5745.8,
+    "sell_value": 11089.95
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-20T10:11:25-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

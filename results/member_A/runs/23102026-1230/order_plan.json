@@ -1,0 +1,178 @@
+{
+  "plan_id": "A-23102026-1230",
+  "run_id": "23102026-1230",
+  "member": "A",
+  "experiment_id": "E3",
+  "created_at_et": "2026-10-23T12:31:21-04:00",
+  "status": "submitted",
+  "strategy": "bounce",
+  "regime": "bear",
+  "risk_off": true,
+  "size_multiplier": 0.6,
+  "equity": 99651.56,
+  "cash": 1565.35,
+  "orders": [],
+  "skipped": [
+    {
+      "symbol": "LITE",
+      "action": "SELL",
+      "why": "no position to sell"
+    },
+    {
+      "symbol": "MSFT",
+      "action": "SELL",
+      "why": "no position to sell"
+    },
+    {
+      "symbol": "MPC",
+      "action": "SELL",
+      "why": "no position to sell"
+    },
+    {
+      "symbol": "V",
+      "action": "SELL",
+      "why": "no position to sell"
+    },
+    {
+      "symbol": "SCCO",
+      "action": "SELL",
+      "why": "no position to sell"
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    },
+    {
+      "symbol": "TMO",
+      "action": "BUY",
+      "why": "already near target ($14,656 of $14,948)"
+    },
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "why": "already near target ($14,821 of $14,948)"
+    },
+    {
+      "symbol": "NDSN",
+      "action": "BUY",
+      "why": "already near target ($15,007 of $14,948)"
+    },
+    {
+      "symbol": "HPE",
+      "action": "BUY",
+      "why": "already near target ($15,290 of $14,948)"
+    }
+  ],
+  "risk_notes": [
+    "bounce basket: HPE, NDSN, PLTR, TMO; leaders: TEAM, VEEV, RVTY"
+  ],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Composite is weak (0.24) with a downtrend, so we cut the loser in a risk\u2011off market.)"
+    },
+    {
+      "symbol": "HPE",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Negative composite and trend; cut the high\u2011beta loser as the regime turns risk\u2011off.)"
+    },
+    {
+      "symbol": "LITE",
+      "action": "SELL",
+      "conviction": 0.7,
+      "reason": "Very weak composite (-0.61) and negative sentiment, not a candidate in the bounce basket."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Solid composite (0.56) and positive 20\u2011day return; keep the winner while limiting new risk.)"
+    },
+    {
+      "symbol": "MSFT",
+      "action": "SELL",
+      "conviction": 0.9,
+      "reason": "VETO due to imminent earnings and a weak composite; stay out in the current risk\u2011off environment."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Strong composite (0.81) and clear uptrend; retain the position as a core high\u2011beta play.)"
+    },
+    {
+      "symbol": "MPC",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Although composite is above 0.5, the stock is outside the fixed bounce basket and is therefore sold."
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: High composite (0.83) with strong trend and volume; keep the position as a top performer.)"
+    },
+    {
+      "symbol": "TMO",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Weak composite (0.35) and part of the hard\u2011fall list; exit to reduce downside risk.)"
+    },
+    {
+      "symbol": "V",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Not in the bounce basket and flagged with negative sentiment despite a high composite."
+    },
+    {
+      "symbol": "NDSN",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Composite is negative and the stock is on the hard\u2011fall list; cut the position.)"
+    },
+    {
+      "symbol": "SCCO",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Weak composite (-0.43) and not part of the core basket; exit any exposure."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [
+      "HPE",
+      "NDSN",
+      "PLTR",
+      "TMO"
+    ],
+    "sold": [
+      "MPC",
+      "RVTY",
+      "TEAM",
+      "V",
+      "VEEV"
+    ]
+  },
+  "built_by": "risk_manager_agent"
+}

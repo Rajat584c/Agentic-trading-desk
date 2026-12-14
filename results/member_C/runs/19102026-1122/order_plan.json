@@ -1,0 +1,164 @@
+{
+  "plan_id": "C-19102026-1122",
+  "run_id": "19102026-1122",
+  "member": "C",
+  "experiment_id": "E2c",
+  "created_at_et": "2026-10-19T12:07:59-04:00",
+  "status": "submitted",
+  "strategy": "standard",
+  "regime": "neutral",
+  "risk_off": true,
+  "size_multiplier": 1.0,
+  "equity": 98776.31,
+  "cash": 51762.33,
+  "orders": [
+    {
+      "symbol": "A",
+      "side": "sell",
+      "qty": 20,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 171.76,
+      "est_value": 3435.2,
+      "conviction": 0.6,
+      "composite": 0.435,
+      "sentiment": "positive",
+      "reason": "Low composite and weak momentum suggest reducing size while keeping a foothold.",
+      "client_order_id": "C-19102026-1122-A-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "dd2154f6-c422-4e7f-badd-845d3b29eff7"
+    },
+    {
+      "symbol": "ABBV",
+      "side": "sell",
+      "qty": 27,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 283.46,
+      "est_value": 7653.42,
+      "conviction": 1.0,
+      "composite": 0.768,
+      "sentiment": "negative",
+      "reason": "VETO flag from negative news and upcoming earnings forces a full exit.",
+      "client_order_id": "C-19102026-1122-ABBV-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "1ef07051-2238-42b5-a25b-74bd79f7ac3b"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "why": "already near target ($7,969 of $7,038)"
+    },
+    {
+      "symbol": "XOM",
+      "action": "BUY",
+      "why": "already near target ($8,527 of $7,038)"
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "why": "already near target ($8,187 of $6,667)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Negative composite and weak trend make it unsuitable in a risk\u2011off market."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite is negative and momentum is poor, so we avoid adding high\u2011beta exposure."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite and upcoming earnings increase event risk, so we stay on the sidelines."
+    },
+    {
+      "symbol": "EMR",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Positive composite but high beta; in risk\u2011off we prefer not to initiate a new position."
+    },
+    {
+      "symbol": "ZS",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite just above threshold but low volume and weak momentum, so we wait."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and weak trend make it unattractive in the current environment."
+    },
+    {
+      "symbol": "XOM",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Strong composite, trend and momentum justify adding to the defensive core."
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "High composite and solid trend make it one of the few names to increase exposure."
+    },
+    {
+      "symbol": "A",
+      "action": "TRIM",
+      "conviction": 0.6,
+      "reason": "Low composite and weak momentum suggest reducing size while keeping a foothold."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "VETO flag from negative news and upcoming earnings forces a full exit."
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top\u2011ranked with strong composite, trend and momentum; add to the core position."
+    },
+    {
+      "symbol": "MET",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Moderate composite and neutral trend; we keep the existing position but add no new capital."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 2,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 11088.62
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-19T12:08:05-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

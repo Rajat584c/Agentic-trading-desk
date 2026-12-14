@@ -1,0 +1,23 @@
+# Lab fallback:  docker compose up -d --build
+# Ollama runs on the HOST (ollama serve); containers reach it via host.docker.internal.
+# records/ and config/ are mounted so logs and CSVs survive container restarts.
+services:
+  scheduler:
+    build: { context: ., dockerfile: docker/Dockerfile }
+    command: python -m jobs.scheduler
+    env_file: .env
+    environment:
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: ["./records:/app/records", "./config:/app/config"]
+    restart: unless-stopped
+  ui:
+    build: { context: ., dockerfile: docker/Dockerfile }
+    command: streamlit run ui/app.py --server.headless true --server.port 8501 --server.address 0.0.0.0
+    env_file: .env
+    environment:
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: ["./records:/app/records", "./config:/app/config"]
+    ports: ["8501:8501"]
+    restart: unless-stopped

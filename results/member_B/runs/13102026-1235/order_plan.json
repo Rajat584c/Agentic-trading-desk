@@ -1,0 +1,166 @@
+{
+  "plan_id": "B-13102026-1235",
+  "run_id": "13102026-1235",
+  "member": "B",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-13T12:36:13-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 100000.0,
+  "cash": 100000.0,
+  "orders": [
+    {
+      "symbol": "RGA",
+      "side": "buy",
+      "qty": 29,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 261.68,
+      "est_value": 7588.72,
+      "conviction": 0.7,
+      "composite": 0.724,
+      "sentiment": "no news",
+      "reason": "Strong composite, positive trend and not overbought make it a top pick.",
+      "client_order_id": "B-13102026-1235-RGA-buy",
+      "status": "pending_new",
+      "stop_loss": 253.23,
+      "take_profit": 278.57,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "485a0e2d-b66f-43b6-91af-ac9395a54a2c"
+    },
+    {
+      "symbol": "SNOW",
+      "side": "buy",
+      "qty": 20,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 357.88,
+      "est_value": 7157.6,
+      "conviction": 0.6,
+      "composite": 0.634,
+      "sentiment": "positive",
+      "reason": "Strong composite, positive sentiment and solid momentum support an aggressive buy.",
+      "client_order_id": "B-13102026-1235-SNOW-buy",
+      "status": "pending_new",
+      "stop_loss": 330.69,
+      "take_profit": 412.25,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "23b6875c-bc98-4b39-a8c8-21c3b45c5fbb"
+    },
+    {
+      "symbol": "CRL",
+      "side": "buy",
+      "qty": 29,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 300.05,
+      "est_value": 8701.45,
+      "conviction": 0.5,
+      "composite": 0.5,
+      "sentiment": "neutral",
+      "reason": "Decent composite and high\u2011beta with a positive trend justify a moderate\u2011size entry.",
+      "client_order_id": "B-13102026-1235-CRL-buy",
+      "status": "pending_new",
+      "stop_loss": 279.94,
+      "take_profit": 340.28,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "f9f7db0c-ac2f-4397-bf7c-8a0981c49f79"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Composite is below 0.3 and momentum is weak, so we avoid adding a position."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Low composite and weak trend make it unattractive despite a positive sentiment."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "High\u2011beta but overbought and negative sentiment suggest a pullback risk."
+    },
+    {
+      "symbol": "CRL",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Decent composite and high\u2011beta with a positive trend justify a moderate\u2011size entry."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Strong composite, positive sentiment and solid momentum support an aggressive buy."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Top composite but RSI is overbought, so we wait for a pullback."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Strong fundamentals but upcoming earnings add short\u2011term risk."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Moderate composite, negative sentiment and stretched price make it a wait\u2011and\u2011see case."
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "High composite but earnings soon and overbought conditions suggest patience."
+    },
+    {
+      "symbol": "RGA",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Strong composite, positive trend and not overbought make it a top pick."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Neutral composite and weak momentum advise staying on the sidelines."
+    },
+    {
+      "symbol": "SN",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Solid composite but stretched RSI suggests a potential pullback."
+    }
+  ],
+  "summary": {
+    "buys": 3,
+    "sells": 0,
+    "buy_value": 23447.77,
+    "sell_value": 0
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-13T12:36:29-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

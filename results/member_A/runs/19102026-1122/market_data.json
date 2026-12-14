@@ -1,0 +1,641 @@
+{
+  "bars": {
+    "member": "A",
+    "request": "single batched StockBarsRequest",
+    "symbols": 16,
+    "lookback_days": 420,
+    "summary": [
+      {
+        "symbol": "PLTR",
+        "last_close": 194.9,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 195.11
+      },
+      {
+        "symbol": "HPE",
+        "last_close": 56.8,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 56.81
+      },
+      {
+        "symbol": "LITE",
+        "last_close": 861.72,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 860.535
+      },
+      {
+        "symbol": "RVTY",
+        "last_close": 153.585,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 153.585
+      },
+      {
+        "symbol": "MSFT",
+        "last_close": 533.85,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 533.98
+      },
+      {
+        "symbol": "TEAM",
+        "last_close": 211.43,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 211.43
+      },
+      {
+        "symbol": "MPC",
+        "last_close": 478.69,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 478.51
+      },
+      {
+        "symbol": "VEEV",
+        "last_close": 315.72,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 315.72
+      },
+      {
+        "symbol": "TMO",
+        "last_close": 679.66,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 679.18
+      },
+      {
+        "symbol": "V",
+        "last_close": 401.755,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 401.77
+      },
+      {
+        "symbol": "NDSN",
+        "last_close": 323.41,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 323.41
+      },
+      {
+        "symbol": "SCCO",
+        "last_close": 201.33,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": 201.33
+      },
+      {
+        "symbol": "QQQ",
+        "last_close": 722.92,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": null
+      },
+      {
+        "symbol": "SPY",
+        "last_close": 769.26,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": null
+      },
+      {
+        "symbol": "SPHB",
+        "last_close": 142.115,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": null
+      },
+      {
+        "symbol": "VIXY",
+        "last_close": 16.84,
+        "last_date": "2026-10-19",
+        "bars": 289,
+        "latest_price": null
+      }
+    ]
+  },
+  "regime": {
+    "regime": "neutral",
+    "points": -1,
+    "size_multiplier": 1.0,
+    "risk_off": true,
+    "mode": "fast",
+    "notes": [
+      "SPY above EMA50",
+      "EMA50 above EMA200 (long-term uptrend)",
+      "SPY below EMA20 (short-term downtrend)",
+      "High beta lagging SPY by 4.7 pp over 5 days (risk aversion)",
+      "QQQ below EMA50",
+      "VIXY above 20-day average",
+      "RISK-OFF: SPHB lagging SPY by 4.7 pp in 5 days"
+    ],
+    "detail": {
+      "spy": {
+        "close": 769.26,
+        "ema20": 770.25,
+        "ema50": 764.99,
+        "ema200": 729.54,
+        "ret5_pct": -1.13,
+        "ret20_pct": -0.55
+      },
+      "high_beta_vs_spy_5d_pct": -4.69,
+      "qqq_above_ema50": false,
+      "vixy": {
+        "close": 16.84,
+        "sma20": 16.61
+      }
+    }
+  },
+  "account": {
+    "account": {
+      "equity": 98062.49,
+      "last_equity": 97803.68,
+      "cash": 49079.41,
+      "buying_power": 333470.25,
+      "status": "AccountStatus.ACTIVE",
+      "trading_blocked": false,
+      "pattern_day_trader": false
+    },
+    "market_open": true,
+    "positions": [
+      {
+        "symbol": "MPC",
+        "qty": 18.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 469.9467,
+        "current_price": 478.715,
+        "market_value": 8616.87,
+        "unrealized_pl": 157.83,
+        "unrealized_plpc": 0.0187,
+        "unrealized_plpc_pct": 1.87,
+        "weight_pct": 8.79
+      },
+      {
+        "symbol": "MSFT",
+        "qty": 8.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 546.45,
+        "current_price": 534.03,
+        "market_value": 4272.24,
+        "unrealized_pl": -99.36,
+        "unrealized_plpc": -0.0227,
+        "unrealized_plpc_pct": -2.27,
+        "weight_pct": 4.36
+      },
+      {
+        "symbol": "RVTY",
+        "qty": 61.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 155.4589,
+        "current_price": 153.555,
+        "market_value": 9366.855,
+        "unrealized_pl": -116.135,
+        "unrealized_plpc": -0.0123,
+        "unrealized_plpc_pct": -1.23,
+        "weight_pct": 9.55
+      },
+      {
+        "symbol": "TEAM",
+        "qty": 36.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 211.0992,
+        "current_price": 211.18,
+        "market_value": 7602.48,
+        "unrealized_pl": 2.91,
+        "unrealized_plpc": 0.0004,
+        "unrealized_plpc_pct": 0.04,
+        "weight_pct": 7.75
+      },
+      {
+        "symbol": "TMO",
+        "qty": 6.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 674.52,
+        "current_price": 679.15,
+        "market_value": 4074.9,
+        "unrealized_pl": 27.78,
+        "unrealized_plpc": 0.0069,
+        "unrealized_plpc_pct": 0.69,
+        "weight_pct": 4.16
+      },
+      {
+        "symbol": "V",
+        "qty": 17.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 390.4,
+        "current_price": 401.71,
+        "market_value": 6829.07,
+        "unrealized_pl": 192.27,
+        "unrealized_plpc": 0.029,
+        "unrealized_plpc_pct": 2.9,
+        "weight_pct": 6.96
+      },
+      {
+        "symbol": "VEEV",
+        "qty": 26.0,
+        "qty_available": 0.0,
+        "avg_entry_price": 306.35,
+        "current_price": 316.14,
+        "market_value": 8219.64,
+        "unrealized_pl": 254.54,
+        "unrealized_plpc": 0.032,
+        "unrealized_plpc_pct": 3.2,
+        "weight_pct": 8.38
+      }
+    ]
+  },
+  "scores": {
+    "regime": "neutral",
+    "weights": {
+      "trend": 0.25,
+      "momentum": 0.25,
+      "volume": 0.15,
+      "volatility": 0.15,
+      "statistics": 0.2
+    },
+    "indicators_used": 15,
+    "buy_threshold": 0.35,
+    "rows": [
+      {
+        "symbol": "VEEV",
+        "type": "general",
+        "price": 315.72,
+        "composite": 0.886,
+        "trend": 0.999,
+        "momentum": 0.814,
+        "volume": 0.759,
+        "volatility": 0.821,
+        "statistics": 0.978,
+        "rsi": 73.3922,
+        "adx": 43.4408,
+        "ret20_pct": 20.6281,
+        "ret60_pct": 69.414,
+        "natr_pct": 2.8945,
+        "atr": 9.1385,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "V",
+        "type": "general",
+        "price": 401.77,
+        "composite": 0.831,
+        "trend": 0.87,
+        "momentum": 0.864,
+        "volume": 0.635,
+        "volatility": 0.944,
+        "statistics": 0.803,
+        "rsi": 72.3514,
+        "adx": 27.8222,
+        "ret20_pct": 8.6133,
+        "ret60_pct": 13.1832,
+        "natr_pct": 1.6077,
+        "atr": 6.4589,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "MPC",
+        "type": "general",
+        "price": 478.51,
+        "composite": 0.812,
+        "trend": 1.0,
+        "momentum": 0.809,
+        "volume": 0.55,
+        "volatility": 0.776,
+        "statistics": 0.804,
+        "rsi": 74.7447,
+        "adx": 42.9697,
+        "ret20_pct": 19.1127,
+        "ret60_pct": 55.2475,
+        "natr_pct": 3.0926,
+        "atr": 14.8039,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "TEAM",
+        "type": "general",
+        "price": 211.43,
+        "composite": 0.694,
+        "trend": 0.897,
+        "momentum": 0.579,
+        "volume": 0.471,
+        "volatility": 0.606,
+        "statistics": 0.817,
+        "rsi": 62.9634,
+        "adx": 27.6754,
+        "ret20_pct": 8.0157,
+        "ret60_pct": 143.6953,
+        "natr_pct": 4.1509,
+        "atr": 8.7762,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "TMO",
+        "type": "general",
+        "price": 679.18,
+        "composite": 0.551,
+        "trend": 0.924,
+        "momentum": 0.301,
+        "volume": 0.592,
+        "volatility": 0.244,
+        "statistics": 0.597,
+        "rsi": 58.7701,
+        "adx": 35.6392,
+        "ret20_pct": 3.1288,
+        "ret60_pct": 19.7196,
+        "natr_pct": 2.464,
+        "atr": 16.747,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "MSFT",
+        "type": "general",
+        "price": 533.98,
+        "composite": 0.515,
+        "trend": 0.923,
+        "momentum": 0.361,
+        "volume": 0.123,
+        "volatility": 0.294,
+        "statistics": 0.656,
+        "rsi": 59.7431,
+        "adx": 36.2116,
+        "ret20_pct": 6.4209,
+        "ret60_pct": 40.085,
+        "natr_pct": 2.1591,
+        "atr": 11.5262,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "RVTY",
+        "type": "high_beta",
+        "price": 153.585,
+        "composite": 0.484,
+        "trend": 0.983,
+        "momentum": 0.169,
+        "volume": -0.022,
+        "volatility": 0.586,
+        "statistics": 0.559,
+        "rsi": 60.4962,
+        "adx": 39.2719,
+        "ret20_pct": 6.9533,
+        "ret60_pct": 39.0539,
+        "natr_pct": 3.3662,
+        "atr": 5.1699,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "PLTR",
+        "type": "high_beta",
+        "price": 195.11,
+        "composite": 0.435,
+        "trend": 0.893,
+        "momentum": 0.251,
+        "volume": 0.169,
+        "volatility": 0.275,
+        "statistics": 0.412,
+        "rsi": 54.1667,
+        "adx": 30.5733,
+        "ret20_pct": 6.4562,
+        "ret60_pct": 58.5455,
+        "natr_pct": 3.9865,
+        "atr": 7.7698,
+        "hint": "BUY"
+      },
+      {
+        "symbol": "SCCO",
+        "type": "general",
+        "price": 201.33,
+        "composite": 0.071,
+        "trend": 0.089,
+        "momentum": -0.069,
+        "volume": 0.015,
+        "volatility": 0.378,
+        "statistics": 0.033,
+        "rsi": 49.3695,
+        "adx": 11.2962,
+        "ret20_pct": 1.6177,
+        "ret60_pct": 12.9038,
+        "natr_pct": 3.3739,
+        "atr": 6.7926,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "NDSN",
+        "type": "general",
+        "price": 323.41,
+        "composite": -0.012,
+        "trend": 0.058,
+        "momentum": -0.109,
+        "volume": -0.357,
+        "volatility": 0.389,
+        "statistics": -0.021,
+        "rsi": 48.2362,
+        "adx": 16.5157,
+        "ret20_pct": 2.8527,
+        "ret60_pct": 9.7235,
+        "natr_pct": 1.6616,
+        "atr": 5.3738,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "HPE",
+        "type": "high_beta",
+        "price": 56.81,
+        "composite": -0.43,
+        "trend": -0.347,
+        "momentum": -0.508,
+        "volume": -0.677,
+        "volatility": -0.476,
+        "statistics": -0.219,
+        "rsi": 40.5825,
+        "adx": 26.4259,
+        "ret20_pct": -8.0236,
+        "ret60_pct": 19.2776,
+        "natr_pct": 6.7037,
+        "atr": 3.8077,
+        "hint": "HOLD"
+      },
+      {
+        "symbol": "LITE",
+        "type": "high_beta",
+        "price": 860.535,
+        "composite": -0.431,
+        "trend": -0.353,
+        "momentum": -0.553,
+        "volume": -0.329,
+        "volatility": -0.698,
+        "statistics": -0.252,
+        "rsi": 41.4524,
+        "adx": 19.6782,
+        "ret20_pct": -9.7316,
+        "ret60_pct": 12.8955,
+        "natr_pct": 7.9346,
+        "atr": 68.3743,
+        "hint": "HOLD"
+      }
+    ]
+  },
+  "news": {
+    "hours": 24,
+    "articles": 17,
+    "per_symbol": {
+      "PLTR": {
+        "score": 0.49,
+        "label": "positive",
+        "articles": 3,
+        "negative_articles": 0,
+        "top_headline": "Why Is Palantir Technologies Stock Gaining Monday?"
+      },
+      "HPE": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "LITE": {
+        "score": -0.67,
+        "label": "negative",
+        "articles": 1,
+        "negative_articles": 1,
+        "top_headline": "GE Aerospace Stock Nears Death Cross Amid Valuation Concerns and Strong Earnings Outlook"
+      },
+      "RVTY": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "MSFT": {
+        "score": 0.082,
+        "label": "neutral",
+        "articles": 10,
+        "negative_articles": 2,
+        "top_headline": "IREN Stock Drops Below Key Support as AI Pivot Faces Major Headwinds"
+      },
+      "TEAM": {
+        "score": -0.361,
+        "label": "negative",
+        "articles": 1,
+        "negative_articles": 1,
+        "top_headline": "Keybanc Maintains Overweight on Atlassian, Raises Price Target to $235"
+      },
+      "MPC": {
+        "score": 0.841,
+        "label": "positive",
+        "articles": 2,
+        "negative_articles": 0,
+        "top_headline": "Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet"
+      },
+      "VEEV": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "TMO": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "V": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "NDSN": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      },
+      "SCCO": {
+        "score": 0.0,
+        "label": "no news",
+        "articles": 0,
+        "top_headline": ""
+      }
+    }
+  },
+  "earnings": {
+    "per_symbol": {
+      "PLTR": {
+        "next_earnings": "2026-11-02",
+        "trading_days_to": 10,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "HPE": {
+        "next_earnings": "2026-12-02",
+        "trading_days_to": 32,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "LITE": {
+        "next_earnings": "2026-11-10",
+        "trading_days_to": 16,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "RVTY": {
+        "next_earnings": "2026-11-03",
+        "trading_days_to": 11,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "MSFT": {
+        "next_earnings": "2026-10-28",
+        "trading_days_to": 7,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "TEAM": {
+        "next_earnings": "2026-11-05",
+        "trading_days_to": 13,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "MPC": {
+        "next_earnings": "2026-11-03",
+        "trading_days_to": 11,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "VEEV": {
+        "next_earnings": "2026-11-25",
+        "trading_days_to": 27,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "TMO": {
+        "next_earnings": "2026-10-22",
+        "trading_days_to": 3,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "V": {
+        "next_earnings": "2026-10-27",
+        "trading_days_to": 6,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "NDSN": {
+        "next_earnings": "2026-11-18",
+        "trading_days_to": 22,
+        "confirmed": "no",
+        "cut_size": false
+      },
+      "SCCO": {
+        "next_earnings": "2026-10-20",
+        "trading_days_to": 1,
+        "confirmed": "no",
+        "cut_size": true
+      }
+    }
+  }
+}

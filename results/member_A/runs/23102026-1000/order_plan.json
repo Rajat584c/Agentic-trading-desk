@@ -1,0 +1,317 @@
+{
+  "plan_id": "A-23102026-1000",
+  "run_id": "23102026-1000",
+  "member": "A",
+  "experiment_id": "E3",
+  "created_at_et": "2026-10-23T10:01:20-04:00",
+  "status": "submitted",
+  "strategy": "bounce",
+  "regime": "bear",
+  "risk_off": true,
+  "size_multiplier": 0.6,
+  "equity": 99467.78,
+  "cash": 18233.61,
+  "orders": [
+    {
+      "symbol": "MPC",
+      "side": "sell",
+      "qty": 20,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 462.7,
+      "est_value": 9254.0,
+      "conviction": 1.0,
+      "composite": 0.546,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Not in the risk\u2011tool list and only modestly positive; exit to free cash.)",
+      "client_order_id": "A-23102026-1000-MPC-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "67ed7afb-3f44-4624-8666-13adc4abcd51"
+    },
+    {
+      "symbol": "V",
+      "side": "sell",
+      "qty": 43,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 410.34,
+      "est_value": 17644.62,
+      "conviction": 1.0,
+      "composite": 0.849,
+      "sentiment": "negative",
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: VETO flag from negative news and bearish regime; exit the position immediately.)",
+      "client_order_id": "A-23102026-1000-V-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "f6de6ade-bc1e-4c34-ad40-d82ec59047a1"
+    },
+    {
+      "symbol": "TEAM",
+      "side": "sell",
+      "qty": 27,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 223.49,
+      "est_value": 6034.23,
+      "conviction": 1.0,
+      "composite": 0.79,
+      "sentiment": "neutral",
+      "reason": "STRATEGY bounce: rebalance to 12.5% of equity",
+      "client_order_id": "A-23102026-1000-TEAM-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "fe8efc10-c062-4ee2-a689-6be59a5a8911"
+    },
+    {
+      "symbol": "VEEV",
+      "side": "sell",
+      "qty": 16,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "general",
+      "est_price": 322.75,
+      "est_value": 5164.0,
+      "conviction": 1.0,
+      "composite": 0.832,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: rebalance to 12.5% of equity",
+      "client_order_id": "A-23102026-1000-VEEV-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "2d67910c-9b80-4dcc-9832-6665ef5f1646"
+    },
+    {
+      "symbol": "RVTY",
+      "side": "sell",
+      "qty": 35,
+      "action": "TRIM",
+      "order_kind": "trim",
+      "stock_type": "high_beta",
+      "est_price": 158.44,
+      "est_value": 5545.23,
+      "conviction": 1.0,
+      "composite": 0.568,
+      "sentiment": "no news",
+      "reason": "STRATEGY bounce: rebalance to 12.5% of equity",
+      "client_order_id": "A-23102026-1000-RVTY-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "96283e60-8760-4d70-9111-18a16eb92fe9"
+    },
+    {
+      "symbol": "TMO",
+      "side": "buy",
+      "qty": 22,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 674.98,
+      "est_value": 14849.56,
+      "conviction": 1.0,
+      "composite": 0.506,
+      "sentiment": "neutral",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Neutral composite and modest momentum do not merit new buying in a bear market.)",
+      "client_order_id": "A-23102026-1000-TMO-buy",
+      "status": "pending_new",
+      "stop_loss": 647.98,
+      "take_profit": 750.62,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "d8a26071-6aff-4964-aaad-38f0b7e4d4fb"
+    },
+    {
+      "symbol": "PLTR",
+      "side": "buy",
+      "qty": 76,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 194.98,
+      "est_value": 14818.48,
+      "conviction": 1.0,
+      "composite": 0.245,
+      "sentiment": "neutral",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Composite is low and trend weak, not worth adding in a risk\u2011off market.)",
+      "client_order_id": "A-23102026-1000-PLTR-buy",
+      "status": "pending_new",
+      "stop_loss": 187.18,
+      "take_profit": 224.23,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "592c2d22-8703-4786-a05e-9b289ffec620"
+    },
+    {
+      "symbol": "NDSN",
+      "side": "buy",
+      "qty": 47,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 316.41,
+      "est_value": 14871.27,
+      "conviction": 1.0,
+      "composite": -0.174,
+      "sentiment": "neutral",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Weak composite and no clear upside; stay out.)",
+      "client_order_id": "A-23102026-1000-NDSN-buy",
+      "status": "pending_new",
+      "stop_loss": 303.8,
+      "take_profit": 341.62,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)"
+      ],
+      "broker_order_id": "77b51ef2-028f-4e79-865c-31a1f7342262"
+    },
+    {
+      "symbol": "HPE",
+      "side": "buy",
+      "qty": 266,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 55.94,
+      "est_value": 14880.04,
+      "conviction": 1.0,
+      "composite": -0.391,
+      "sentiment": "positive",
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Weak fundamentals and negative composite outweigh any positive sentiment.)",
+      "client_order_id": "A-23102026-1000-HPE-buy",
+      "status": "pending_new",
+      "stop_loss": 53.7,
+      "take_profit": 64.33,
+      "rule_notes": [
+        "bounce target 15.0% (no regime multiplier)",
+        "stop capped at 4%"
+      ],
+      "broker_order_id": "22b77627-d5f6-4061-a189-3271894f8db7"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "why": "already near target ($17,751 of $12,433)"
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "why": "already near target ($18,550 of $12,433)"
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "why": "already near target ($18,062 of $12,433)"
+    }
+  ],
+  "risk_notes": [
+    "bounce basket: HPE, NDSN, PLTR, TMO; leaders: TEAM, VEEV, RVTY"
+  ],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Composite is low and trend weak, not worth adding in a risk\u2011off market.)"
+    },
+    {
+      "symbol": "HPE",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Weak fundamentals and negative composite outweigh any positive sentiment.)"
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Very negative composite and downtrend; stay out of this stock."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Positive trend and decent composite make it a core high\u2011beta holding in a bear market.)"
+    },
+    {
+      "symbol": "MSFT",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and upcoming earnings create uncertainty; no position is taken."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: High composite and strong trend justify keeping this core position.)"
+    },
+    {
+      "symbol": "MPC",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: Not in the risk\u2011tool list and only modestly positive; exit to free cash.)"
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said TRIM: Strong composite but RSI overbought; reduce exposure while staying invested.)"
+    },
+    {
+      "symbol": "TMO",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Neutral composite and modest momentum do not merit new buying in a bear market.)"
+    },
+    {
+      "symbol": "V",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: not in the final basket, exit (PM said SELL: VETO flag from negative news and bearish regime; exit the position immediately.)"
+    },
+    {
+      "symbol": "NDSN",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said HOLD: Weak composite and no clear upside; stay out.)"
+    },
+    {
+      "symbol": "SCCO",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and upcoming earnings risk; avoid taking a position."
+    }
+  ],
+  "summary": {
+    "buys": 4,
+    "sells": 5,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 59419.35,
+    "sell_value": 43642.08
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-23T10:01:58-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

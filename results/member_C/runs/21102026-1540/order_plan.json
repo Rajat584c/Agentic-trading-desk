@@ -1,0 +1,149 @@
+{
+  "plan_id": "C-21102026-1540",
+  "run_id": "21102026-1540",
+  "member": "C",
+  "experiment_id": "E2c",
+  "created_at_et": "2026-10-21T15:41:18-04:00",
+  "status": "submitted",
+  "strategy": "standard",
+  "regime": "neutral",
+  "risk_off": false,
+  "size_multiplier": 1.0,
+  "equity": 99332.59,
+  "cash": 47317.95,
+  "orders": [],
+  "skipped": [
+    {
+      "symbol": "XOM",
+      "action": "TRIM",
+      "why": "anti-churn: bought today, minimum hold 1 day"
+    },
+    {
+      "symbol": "PSX",
+      "action": "TRIM",
+      "why": "anti-churn: bought today, minimum hold 1 day"
+    },
+    {
+      "symbol": "A",
+      "action": "TRIM",
+      "why": "anti-churn: bought today, minimum hold 1 day"
+    },
+    {
+      "symbol": "ABBV",
+      "action": "TRIM",
+      "why": "anti-churn: bought today, minimum hold 1 day"
+    },
+    {
+      "symbol": "MET",
+      "action": "TRIM",
+      "why": "anti-churn: bought today, minimum hold 1 day"
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "why": "already near target ($7,822 of $7,947)"
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "why": "already near target ($6,017 of $5,587)"
+    }
+  ],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite and negative trend make it unsuitable for buying."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite below threshold and negative momentum suggest no new exposure."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "VETO due to imminent earnings and weak composite prevent a trade."
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Positive composite and trend provide upside; room to add to the existing position."
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Solid composite and momentum justify increasing exposure."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite and negative trend advise staying out."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "ANTI-CHURN bought today -> HOLD (was TRIM: Stretched RSI and caution news prompt locking in gains by selling half.)"
+    },
+    {
+      "symbol": "PSX",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "ANTI-CHURN bought today -> HOLD (was TRIM: High RSI and strong recent returns suggest trimming to manage risk.)"
+    },
+    {
+      "symbol": "A",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "ANTI-CHURN bought today -> HOLD (was TRIM: Stretched RSI and elevated 20\u2011day return warrant reducing the position.)"
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "ANTI-CHURN bought today -> HOLD (was TRIM: Stretched RSI and strong recent performance call for a half\u2011position sale.)"
+    },
+    {
+      "symbol": "MCK",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Highest composite but currently stretched; hold the existing small position."
+    },
+    {
+      "symbol": "MET",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "ANTI-CHURN bought today -> HOLD (was TRIM: Stretched RSI despite strong composite suggests trimming half.)"
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [
+      "A",
+      "ABBV",
+      "EMR",
+      "MCK",
+      "MET",
+      "PSX",
+      "XOM",
+      "ZS"
+    ],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent"
+}

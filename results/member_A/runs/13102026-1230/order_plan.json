@@ -1,0 +1,342 @@
+{
+  "plan_id": "A-13102026-1230",
+  "run_id": "13102026-1230",
+  "member": "A",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-13T12:31:13-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 100000.0,
+  "cash": 100000.0,
+  "orders": [
+    {
+      "symbol": "MPC",
+      "side": "buy",
+      "qty": 18,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 469.91,
+      "est_value": 8458.38,
+      "conviction": 0.9,
+      "composite": 0.872,
+      "sentiment": "positive",
+      "reason": "Top composite (0.87) with very strong trend and momentum makes it a flagship long position.",
+      "client_order_id": "A-13102026-1230-MPC-buy",
+      "status": "pending_new",
+      "stop_loss": 440.09,
+      "take_profit": 529.54,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "1891f982-4089-44f5-b1e7-c7652720350a"
+    },
+    {
+      "symbol": "PLTR",
+      "side": "buy",
+      "qty": 51,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 207.71,
+      "est_value": 10593.21,
+      "conviction": 0.8,
+      "composite": 0.832,
+      "sentiment": "no news",
+      "reason": "Composite 0.83, strong trend and momentum make it a top high\u2011beta pick in the risk\u2011on environment.",
+      "client_order_id": "A-13102026-1230-PLTR-buy",
+      "status": "pending_new",
+      "stop_loss": 194.89,
+      "take_profit": 233.34,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "b673f3a2-75a2-4209-b850-ec5e522297a2"
+    },
+    {
+      "symbol": "VEEV",
+      "side": "buy",
+      "qty": 26,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 305.81,
+      "est_value": 7951.19,
+      "conviction": 0.8,
+      "composite": 0.832,
+      "sentiment": "neutral",
+      "reason": "Composite 0.83 and robust trend justify a sizable allocation.",
+      "client_order_id": "A-13102026-1230-VEEV-buy",
+      "status": "pending_new",
+      "stop_loss": 288.99,
+      "take_profit": 339.46,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "bd248d6b-c4f4-4bcf-a0f2-eb5ceee31091"
+    },
+    {
+      "symbol": "TEAM",
+      "side": "buy",
+      "qty": 36,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 211.25,
+      "est_value": 7605.0,
+      "conviction": 0.7,
+      "composite": 0.808,
+      "sentiment": "negative",
+      "reason": "High composite (0.81) and strong volume support a confident buy in the bullish regime.",
+      "client_order_id": "A-13102026-1230-TEAM-buy",
+      "status": "pending_new",
+      "stop_loss": 195.48,
+      "take_profit": 242.79,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "4587125a-de73-481d-8f6a-d4ddb6f9aa4f"
+    },
+    {
+      "symbol": "MSFT",
+      "side": "buy",
+      "qty": 13,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 546.35,
+      "est_value": 7102.49,
+      "conviction": 0.6,
+      "composite": 0.831,
+      "sentiment": "neutral",
+      "reason": "Strong composite (0.83) and trend, but earnings caution lowers conviction slightly.",
+      "client_order_id": "A-13102026-1230-MSFT-buy",
+      "status": "pending_new",
+      "stop_loss": 523.72,
+      "take_profit": 591.6,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "79afa54d-49b5-49d7-8194-01837983e9d8"
+    },
+    {
+      "symbol": "V",
+      "side": "buy",
+      "qty": 18,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 393.3,
+      "est_value": 7079.4,
+      "conviction": 0.6,
+      "composite": 0.716,
+      "sentiment": "positive",
+      "reason": "Composite 0.72 and decent trend provide a balanced exposure despite neutral momentum.",
+      "client_order_id": "A-13102026-1230-V-buy",
+      "status": "pending_new",
+      "stop_loss": 380.93,
+      "take_profit": 418.03,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "da9996ae-9c9d-439d-bee8-e600ac47ba9f"
+    },
+    {
+      "symbol": "RVTY",
+      "side": "buy",
+      "qty": 61,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 155.5,
+      "est_value": 9485.5,
+      "conviction": 0.6,
+      "composite": 0.603,
+      "sentiment": "neutral",
+      "reason": "Composite 0.60 and bullish trend give a solid high\u2011beta exposure, though momentum is modest.",
+      "client_order_id": "A-13102026-1230-RVTY-buy",
+      "status": "pending_new",
+      "stop_loss": 145.3,
+      "take_profit": 175.9,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "278aa9ed-86f9-4cee-bb2f-cdbd2ec92675"
+    },
+    {
+      "symbol": "HPE",
+      "side": "buy",
+      "qty": 130,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 69.11,
+      "est_value": 8984.3,
+      "conviction": 0.5,
+      "composite": 0.574,
+      "sentiment": "no news",
+      "reason": "Decent composite (0.57) and beta, with a positive trend, merit a moderate position despite weaker momentum.",
+      "client_order_id": "A-13102026-1230-HPE-buy",
+      "status": "pending_new",
+      "stop_loss": 62.08,
+      "take_profit": 83.17,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "96c5fc1e-fe19-4281-9043-401cfb43ee96"
+    },
+    {
+      "symbol": "TMO",
+      "side": "buy",
+      "qty": 9,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 662.93,
+      "est_value": 5966.37,
+      "conviction": 0.4,
+      "composite": 0.356,
+      "sentiment": "neutral",
+      "reason": "Composite just above 0.3 with a positive trend, but earnings risk tempers conviction.",
+      "client_order_id": "A-13102026-1230-TMO-buy",
+      "status": "pending_new",
+      "stop_loss": 631.07,
+      "take_profit": 726.65,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "97b3aea1-18c1-428a-99ce-b18f6031db5d"
+    },
+    {
+      "symbol": "SCCO",
+      "side": "buy",
+      "qty": 30,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 205.01,
+      "est_value": 6150.3,
+      "conviction": 0.4,
+      "composite": 0.353,
+      "sentiment": "no news",
+      "reason": "Composite 0.35 and bullish trend support a modest buy, though earnings caution reduces conviction.",
+      "client_order_id": "A-13102026-1230-SCCO-buy",
+      "status": "pending_new",
+      "stop_loss": 192.14,
+      "take_profit": 230.74,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "79e5bd30-13b6-4db9-8dd7-a83b38f8aeb4"
+    },
+    {
+      "symbol": "NDSN",
+      "side": "buy",
+      "qty": 19,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 326.26,
+      "est_value": 6198.94,
+      "conviction": 0.4,
+      "composite": 0.337,
+      "sentiment": "no news",
+      "reason": "Composite 0.34 meets the threshold and trend is positive, suitable for a small position.",
+      "client_order_id": "A-13102026-1230-NDSN-buy",
+      "status": "pending_new",
+      "stop_loss": 315.88,
+      "take_profit": 347.03,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "c4685044-f6df-4fd1-8cf9-5a3fd5e1e6d6"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Composite 0.83, strong trend and momentum make it a top high\u2011beta pick in the risk\u2011on environment."
+    },
+    {
+      "symbol": "HPE",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Decent composite (0.57) and beta, with a positive trend, merit a moderate position despite weaker momentum."
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Composite 0.06 and weak trend indicate it is stretched; better to wait for clearer upside."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite 0.60 and bullish trend give a solid high\u2011beta exposure, though momentum is modest."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Strong composite (0.83) and trend, but earnings caution lowers conviction slightly."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "High composite (0.81) and strong volume support a confident buy in the bullish regime."
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top composite (0.87) with very strong trend and momentum makes it a flagship long position."
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Composite 0.83 and robust trend justify a sizable allocation."
+    },
+    {
+      "symbol": "TMO",
+      "action": "BUY",
+      "conviction": 0.4,
+      "reason": "Composite just above 0.3 with a positive trend, but earnings risk tempers conviction."
+    },
+    {
+      "symbol": "V",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite 0.72 and decent trend provide a balanced exposure despite neutral momentum."
+    },
+    {
+      "symbol": "NDSN",
+      "action": "BUY",
+      "conviction": 0.4,
+      "reason": "Composite 0.34 meets the threshold and trend is positive, suitable for a small position."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "BUY",
+      "conviction": 0.4,
+      "reason": "Composite 0.35 and bullish trend support a modest buy, though earnings caution reduces conviction."
+    }
+  ],
+  "summary": {
+    "buys": 11,
+    "sells": 0,
+    "buy_value": 85575.08,
+    "sell_value": 0
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-13T12:31:35-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

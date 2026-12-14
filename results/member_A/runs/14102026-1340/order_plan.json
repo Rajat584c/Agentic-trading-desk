@@ -1,0 +1,206 @@
+{
+  "plan_id": "A-14102026-1340",
+  "run_id": "14102026-1340",
+  "member": "A",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-14T13:41:20-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 98399.03,
+  "cash": 36517.93,
+  "orders": [
+    {
+      "symbol": "HPE",
+      "side": "sell",
+      "qty": 130,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "high_beta",
+      "est_price": 63.51,
+      "est_value": 8256.3,
+      "conviction": 1.0,
+      "composite": 0.211,
+      "sentiment": "neutral",
+      "reason": "RISK RULE hard stop: unrealised -8.4% <= -8% (PM said TRIM)",
+      "client_order_id": "A-14102026-1340-HPE-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "fc864d2f-9e41-42aa-9a71-5f1b78f58f62"
+    },
+    {
+      "symbol": "V",
+      "side": "sell",
+      "qty": 18,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 392.76,
+      "est_value": 7069.68,
+      "conviction": 0.9,
+      "composite": 0.811,
+      "sentiment": "negative",
+      "reason": "VETO flag from negative sentiment and upcoming earnings forces exit.",
+      "client_order_id": "A-14102026-1340-V-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "4f1faece-4f9d-4ac6-98b9-d7c9edfe9a57"
+    },
+    {
+      "symbol": "TMO",
+      "side": "buy",
+      "qty": 9,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 674.38,
+      "est_value": 6069.42,
+      "conviction": 0.5,
+      "composite": 0.506,
+      "sentiment": "neutral",
+      "reason": "Composite 0.51 positive despite earnings caution, add modestly.",
+      "client_order_id": "A-14102026-1340-TMO-buy",
+      "status": "pending_new",
+      "stop_loss": 641.8,
+      "take_profit": 739.53,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "94f387f8-e6ce-4b20-a6c4-680bdfe899be"
+    },
+    {
+      "symbol": "NDSN",
+      "side": "buy",
+      "qty": 17,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 327.85,
+      "est_value": 5573.45,
+      "conviction": 0.3,
+      "composite": 0.341,
+      "sentiment": "no news",
+      "reason": "Composite 0.34 just above threshold, small buy to diversify.",
+      "client_order_id": "A-14102026-1340-NDSN-buy",
+      "status": "error: {\"code\":40310000,\"message\":\"cannot open a long buy while a short sell order is open\"}",
+      "stop_loss": 317.63,
+      "take_profit": 348.28,
+      "rule_notes": [
+        "regime x1.2"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "why": "already near target ($8,605 of $8,413)"
+    },
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "why": "already near target ($10,284 of $10,037)"
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "why": "already near target ($7,708 of $7,085)"
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "why": "already near target ($9,355 of $8,856)"
+    }
+  ],
+  "risk_notes": [
+    "HPE: forced exit, hard stop: unrealised -8.4% <= -8%"
+  ],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Composite 0.70, strong trend and momentum in a bullish regime, so add to winner."
+    },
+    {
+      "symbol": "HPE",
+      "action": "SELL",
+      "conviction": 1.0,
+      "reason": "RISK RULE hard stop: unrealised -8.4% <= -8% (PM said TRIM)"
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and weak trend make it unsuitable for buying."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Composite 0.55 and positive sentiment justify adding to high\u2011beta position."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive composite but earnings caution advises staying flat."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Neutral view and moderate composite suggest no change."
+    },
+    {
+      "symbol": "MPC",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top composite 0.88, strong trend, and momentum merit a large addition."
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite 0.74 and strong trend support increasing the position."
+    },
+    {
+      "symbol": "TMO",
+      "action": "BUY",
+      "conviction": 0.5,
+      "reason": "Composite 0.51 positive despite earnings caution, add modestly."
+    },
+    {
+      "symbol": "V",
+      "action": "SELL",
+      "conviction": 0.9,
+      "reason": "VETO flag from negative sentiment and upcoming earnings forces exit."
+    },
+    {
+      "symbol": "NDSN",
+      "action": "BUY",
+      "conviction": 0.3,
+      "reason": "Composite 0.34 just above threshold, small buy to diversify."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Weak composite and no catalyst, keep out of portfolio."
+    }
+  ],
+  "summary": {
+    "buys": 2,
+    "sells": 2,
+    "buy_value": 11642.87,
+    "sell_value": 15325.98
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-14T13:41:34-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

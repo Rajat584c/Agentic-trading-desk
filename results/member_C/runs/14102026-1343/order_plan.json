@@ -1,0 +1,142 @@
+{
+  "plan_id": "C-14102026-1343",
+  "run_id": "14102026-1343",
+  "member": "C",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-14T13:44:10-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 98556.6,
+  "cash": 33544.03,
+  "orders": [
+    {
+      "symbol": "FCX",
+      "side": "sell",
+      "qty": 107,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "high_beta",
+      "est_price": 69.5,
+      "est_value": 7436.5,
+      "conviction": 0.9,
+      "composite": -0.103,
+      "sentiment": "no news",
+      "reason": "VETO due to imminent earnings and negative composite warrant a full exit.",
+      "client_order_id": "C-14102026-1343-FCX-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "9b82a68f-70a0-484f-aee7-7ef05af8bf70"
+    },
+    {
+      "symbol": "A",
+      "side": "buy",
+      "qty": 41,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 172.68,
+      "est_value": 7079.88,
+      "conviction": 0.6,
+      "composite": 0.543,
+      "sentiment": "positive",
+      "reason": "Solid composite and positive sentiment make it a good addition in a risk\u2011on market.",
+      "client_order_id": "C-14102026-1343-A-buy",
+      "status": "pending_new",
+      "stop_loss": 163.92,
+      "take_profit": 190.21,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "574f427d-3484-4d9b-987b-45fd42f69b36"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Negative composite and caution flag make a new position unattractive."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.4,
+      "reason": "Weak trend but still positive and no red flags, so we keep the existing stake."
+    },
+    {
+      "symbol": "FCX",
+      "action": "SELL",
+      "conviction": 0.9,
+      "reason": "VETO due to imminent earnings and negative composite warrant a full exit."
+    },
+    {
+      "symbol": "EMR",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Modest composite and positive trend justify maintaining the position."
+    },
+    {
+      "symbol": "ZS",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Solid composite despite overbought RSI; we stay invested but watch for reversal."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and negative sentiment suggest no new exposure."
+    },
+    {
+      "symbol": "XOM",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Strong composite but earnings caution leads us to keep the current position."
+    },
+    {
+      "symbol": "PSX",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Top composite score and strong momentum merit staying fully invested."
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Solid composite and positive sentiment make it a good addition in a risk\u2011on market."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "High composite and trend outweigh earnings caution, so we keep the stake."
+    },
+    {
+      "symbol": "MCK",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Strongest composite and momentum support maintaining the position."
+    },
+    {
+      "symbol": "MET",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Neutral composite with no red flags justifies holding the current allocation."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 1,
+    "buy_value": 7079.88,
+    "sell_value": 7436.5
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-14T13:44:13-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

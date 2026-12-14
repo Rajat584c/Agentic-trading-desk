@@ -1,0 +1,180 @@
+{
+  "plan_id": "B-16102026-1535",
+  "run_id": "16102026-1535",
+  "member": "B",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-16T15:36:10-04:00",
+  "status": "submitted",
+  "regime": "neutral",
+  "size_multiplier": 1.0,
+  "equity": 97623.55,
+  "cash": 35624.33,
+  "orders": [
+    {
+      "symbol": "ZBRA",
+      "side": "sell",
+      "qty": 25,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "high_beta",
+      "est_price": 369.35,
+      "est_value": 9233.62,
+      "conviction": 0.6,
+      "composite": 0.305,
+      "sentiment": "no news",
+      "reason": "Low composite and weak trend; trim exposure to preserve capital in a defensive stance.",
+      "client_order_id": "B-16102026-1535-ZBRA-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "cf47344c-5741-4fe1-b6f0-1deac59d8a62"
+    },
+    {
+      "symbol": "NTAP",
+      "side": "sell",
+      "qty": 15,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 204.96,
+      "est_value": 3074.4,
+      "conviction": 0.6,
+      "composite": -0.025,
+      "sentiment": "no news",
+      "reason": "Near\u2011zero composite and weak trend; exit to reduce risk in the portfolio.",
+      "client_order_id": "B-16102026-1535-NTAP-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "1c461752-7f94-446d-b207-4ee99b11fb38"
+    },
+    {
+      "symbol": "VLO",
+      "side": "sell",
+      "qty": 11,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 445.19,
+      "est_value": 4897.09,
+      "conviction": 0.9,
+      "composite": 0.727,
+      "sentiment": "negative",
+      "reason": "VETO flag due to upcoming earnings and negative sentiment; cut the position immediately.",
+      "client_order_id": "B-16102026-1535-VLO-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "b30fc6d5-a6dc-494d-b91c-c3a598bc459f"
+    },
+    {
+      "symbol": "NTRA",
+      "side": "sell",
+      "qty": 15,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 392.96,
+      "est_value": 5894.4,
+      "conviction": 0.6,
+      "composite": 0.323,
+      "sentiment": "no news",
+      "reason": "Weak composite and low momentum; eliminate the holding in a risk\u2011off regime.",
+      "client_order_id": "B-16102026-1535-NTRA-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "3f60fc23-96d0-4480-800e-956d9f370f0d"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and caution flag make it unsuitable for new exposure in a risk\u2011off market."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Weak composite and no catalyst; better to stay out during the current risk\u2011off bias."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Low composite and weak trend; trim exposure to preserve capital in a defensive stance."
+    },
+    {
+      "symbol": "CRL",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Moderate composite remains positive; keep the position but avoid adding more."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite and weak momentum; no reason to initiate or increase exposure."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Near\u2011zero composite and weak trend; exit to reduce risk in the portfolio."
+    },
+    {
+      "symbol": "VLO",
+      "action": "SELL",
+      "conviction": 0.9,
+      "reason": "VETO flag due to upcoming earnings and negative sentiment; cut the position immediately."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "SELL",
+      "conviction": 0.6,
+      "reason": "Weak composite and low momentum; eliminate the holding in a risk\u2011off regime."
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Strong composite and trend make it a core holding despite earnings caution."
+    },
+    {
+      "symbol": "RGA",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "Highest composite and robust trend; retain as a key long position."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Positive composite and decent momentum; keep the existing position."
+    },
+    {
+      "symbol": "SN",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Decent composite and moderate trend; maintain the current stake."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 4,
+    "buy_value": 0,
+    "sell_value": 23099.51
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-16T15:36:18-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

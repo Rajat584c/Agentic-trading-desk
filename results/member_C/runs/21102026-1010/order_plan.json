@@ -1,0 +1,287 @@
+{
+  "plan_id": "C-21102026-1010",
+  "run_id": "21102026-1010",
+  "member": "C",
+  "experiment_id": "E2c",
+  "created_at_et": "2026-10-21T10:11:14-04:00",
+  "status": "submitted",
+  "strategy": "standard",
+  "regime": "neutral",
+  "risk_off": false,
+  "size_multiplier": 1.0,
+  "equity": 99093.96,
+  "cash": 73360.62,
+  "orders": [
+    {
+      "symbol": "MCK",
+      "side": "buy",
+      "qty": 5,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 1020.18,
+      "est_value": 5100.9,
+      "conviction": 0.9,
+      "composite": 0.874,
+      "sentiment": "positive",
+      "reason": "Top composite and strong trend warrant the largest allocation.",
+      "client_order_id": "C-21102026-1010-MCK-buy",
+      "status": "pending_new",
+      "stop_loss": 980.38,
+      "take_profit": 1099.78,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "6352c188-0843-407c-9612-8ccf03297a25"
+    },
+    {
+      "symbol": "XOM",
+      "side": "buy",
+      "qty": 14,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 177.78,
+      "est_value": 2488.85,
+      "conviction": 0.85,
+      "composite": 0.804,
+      "sentiment": "neutral",
+      "reason": "High composite and strong trend/volume make it a core long with high conviction.",
+      "client_order_id": "C-21102026-1010-XOM-buy",
+      "status": "pending_new",
+      "stop_loss": 170.94,
+      "take_profit": 191.44,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "c20a0f18-79e2-4e83-92ee-5683180bbd19"
+    },
+    {
+      "symbol": "ABBV",
+      "side": "buy",
+      "qty": 3,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 285.57,
+      "est_value": 856.71,
+      "conviction": 0.8,
+      "composite": 0.739,
+      "sentiment": "positive",
+      "reason": "Strong composite and momentum make it a core position with high conviction.",
+      "client_order_id": "C-21102026-1010-ABBV-buy",
+      "status": "pending_new",
+      "stop_loss": 273.47,
+      "take_profit": 309.78,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "d595b4b4-6610-4fd0-84fb-0cfd272fbff5"
+    },
+    {
+      "symbol": "PSX",
+      "side": "buy",
+      "qty": 8,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 291.76,
+      "est_value": 2334.08,
+      "conviction": 0.75,
+      "composite": 0.668,
+      "sentiment": "neutral",
+      "reason": "Strong composite and positive 20\u2011day return merit a solid addition.",
+      "client_order_id": "C-21102026-1010-PSX-buy",
+      "status": "pending_new",
+      "stop_loss": 277.17,
+      "take_profit": 324.03,
+      "rule_notes": [
+        "regime x1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "dabfd16a-f771-4fff-8460-f04f7c007791"
+    },
+    {
+      "symbol": "MET",
+      "side": "buy",
+      "qty": 24,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 101.72,
+      "est_value": 2441.16,
+      "conviction": 0.7,
+      "composite": 0.651,
+      "sentiment": "neutral",
+      "reason": "Good composite and positive return support a sizable addition.",
+      "client_order_id": "C-21102026-1010-MET-buy",
+      "status": "pending_new",
+      "stop_loss": 98.17,
+      "take_profit": 108.8,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "141f830f-ff79-4f8f-8e05-1f9a07a928c1"
+    },
+    {
+      "symbol": "A",
+      "side": "buy",
+      "qty": 12,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 175.8,
+      "est_value": 2109.6,
+      "conviction": 0.65,
+      "composite": 0.61,
+      "sentiment": "no news",
+      "reason": "Solid composite and trend despite weaker momentum justify a moderate buy.",
+      "client_order_id": "C-21102026-1010-A-buy",
+      "status": "pending_new",
+      "stop_loss": 167.01,
+      "take_profit": 193.5,
+      "rule_notes": [
+        "regime x1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "617b9928-c450-46aa-b09c-06979f01984c"
+    },
+    {
+      "symbol": "ZS",
+      "side": "buy",
+      "qty": 13,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 223.75,
+      "est_value": 2908.75,
+      "conviction": 0.6,
+      "composite": 0.437,
+      "sentiment": "positive",
+      "reason": "Composite above 0.35 with positive trend and decent 20\u2011day return, supporting a moderate addition.",
+      "client_order_id": "C-21102026-1010-ZS-buy",
+      "status": "pending_new",
+      "stop_loss": 212.56,
+      "take_profit": 257.31,
+      "rule_notes": [
+        "regime x1.0",
+        "stop capped at 5%"
+      ],
+      "broker_order_id": "7f215e85-1a9d-4b36-95dc-a07396d2eb97"
+    },
+    {
+      "symbol": "EMR",
+      "side": "buy",
+      "qty": 43,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "high_beta",
+      "est_price": 161.23,
+      "est_value": 6932.89,
+      "conviction": 0.4,
+      "composite": 0.26,
+      "sentiment": "no news",
+      "reason": "Positive composite (0.26) and modest 20\u2011day return, high\u2011beta exposure fits the risk\u2011on regime.",
+      "client_order_id": "C-21102026-1010-EMR-buy",
+      "status": "pending_new",
+      "stop_loss": 154.15,
+      "take_profit": 175.39,
+      "rule_notes": [
+        "regime x1.0"
+      ],
+      "broker_order_id": "aa8784fa-deec-4a56-bd49-40964a0f19f5"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "DELL",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite is strongly negative and trend is down, so no buy."
+    },
+    {
+      "symbol": "KEYS",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and weak momentum make a purchase unjustified."
+    },
+    {
+      "symbol": "FCX",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "VETO due to earnings risk and negative composite, so we stay out."
+    },
+    {
+      "symbol": "EMR",
+      "action": "BUY",
+      "conviction": 0.4,
+      "reason": "Positive composite (0.26) and modest 20\u2011day return, high\u2011beta exposure fits the risk\u2011on regime."
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite above 0.35 with positive trend and decent 20\u2011day return, supporting a moderate addition."
+    },
+    {
+      "symbol": "CRWD",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and weak momentum, best to stay out."
+    },
+    {
+      "symbol": "XOM",
+      "action": "BUY",
+      "conviction": 0.85,
+      "reason": "High composite and strong trend/volume make it a core long with high conviction."
+    },
+    {
+      "symbol": "PSX",
+      "action": "BUY",
+      "conviction": 0.75,
+      "reason": "Strong composite and positive 20\u2011day return merit a solid addition."
+    },
+    {
+      "symbol": "A",
+      "action": "BUY",
+      "conviction": 0.65,
+      "reason": "Solid composite and trend despite weaker momentum justify a moderate buy."
+    },
+    {
+      "symbol": "ABBV",
+      "action": "BUY",
+      "conviction": 0.8,
+      "reason": "Strong composite and momentum make it a core position with high conviction."
+    },
+    {
+      "symbol": "MCK",
+      "action": "BUY",
+      "conviction": 0.9,
+      "reason": "Top composite and strong trend warrant the largest allocation."
+    },
+    {
+      "symbol": "MET",
+      "action": "BUY",
+      "conviction": 0.7,
+      "reason": "Good composite and positive return support a sizable addition."
+    }
+  ],
+  "summary": {
+    "buys": 8,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 25172.94,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [],
+    "sold": []
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-21T10:11:26-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

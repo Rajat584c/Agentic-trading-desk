@@ -1,0 +1,79 @@
+{
+  "decided_by": "portfolio_manager_agent",
+  "market_view": "The market remains in a long\u2011term uptrend with short\u2011term weakness, supporting aggressive high\u2011beta bets while trimming stretched leaders.",
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "conviction": 0.6,
+      "reason": "Composite 0.42, positive trend and no earnings, fits aggressive high\u2011beta play."
+    },
+    {
+      "symbol": "HPE",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and weak trend, no position to hold."
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Negative composite and poor momentum, stay out."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "HOLD",
+      "conviction": 0.8,
+      "reason": "Strong composite and positive trend, keep position."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "BUY",
+      "conviction": 0.4,
+      "reason": "Composite 0.40 and earnings upcoming, buy modestly."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "HOLD",
+      "conviction": 0.9,
+      "reason": "Top\u2011ranked with strong trend, hold."
+    },
+    {
+      "symbol": "MPC",
+      "action": "HOLD",
+      "conviction": 0.5,
+      "reason": "Positive composite but weak momentum, hold."
+    },
+    {
+      "symbol": "VEEV",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "High composite but RSI near overbought, trim half to lock gains."
+    },
+    {
+      "symbol": "TMO",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Earnings VETO today, avoid new position."
+    },
+    {
+      "symbol": "V",
+      "action": "TRIM",
+      "conviction": 0.5,
+      "reason": "Leader with high composite but overbought RSI, trim half."
+    },
+    {
+      "symbol": "NDSN",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite, no upside, hold."
+    },
+    {
+      "symbol": "SCCO",
+      "action": "HOLD",
+      "conviction": 0.2,
+      "reason": "Negative composite, hold."
+    }
+  ],
+  "issues": []
+}

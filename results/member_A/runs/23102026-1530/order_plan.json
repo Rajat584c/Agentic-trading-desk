@@ -1,0 +1,153 @@
+{
+  "plan_id": "A-23102026-1530",
+  "run_id": "23102026-1530",
+  "member": "A",
+  "experiment_id": "E3",
+  "created_at_et": "2026-10-23T15:31:20-04:00",
+  "status": "submitted",
+  "strategy": "bounce",
+  "regime": "bear",
+  "risk_off": true,
+  "size_multiplier": 0.6,
+  "equity": 99719.54,
+  "cash": 1565.35,
+  "orders": [],
+  "skipped": [
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "why": "anti-churn: sold or stopped out today, re-entry tomorrow"
+    },
+    {
+      "symbol": "TMO",
+      "action": "BUY",
+      "why": "already near target ($14,787 of $14,958)"
+    },
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "why": "already near target ($14,879 of $14,958)"
+    },
+    {
+      "symbol": "NDSN",
+      "action": "BUY",
+      "why": "already near target ($15,009 of $14,958)"
+    },
+    {
+      "symbol": "HPE",
+      "action": "BUY",
+      "why": "already near target ($15,106 of $14,958)"
+    }
+  ],
+  "risk_notes": [
+    "bounce basket: HPE, NDSN, PLTR, TMO; leaders: TEAM, VEEV, RVTY"
+  ],
+  "decisions": [
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said TRIM: Composite is low and momentum is weakening despite a positive trend, so we cut half the position.)"
+    },
+    {
+      "symbol": "HPE",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Composite -0.35 and broken trend signal a losing position that should be exited.)"
+    },
+    {
+      "symbol": "LITE",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Weak composite and negative sentiment make it unsuitable for new exposure."
+    },
+    {
+      "symbol": "RVTY",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Solid composite and positive trend justify maintaining the existing stake.)"
+    },
+    {
+      "symbol": "MSFT",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Low composite and upcoming earnings create uncertainty, so we stay flat."
+    },
+    {
+      "symbol": "TEAM",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said HOLD: Strong composite and trend support keeping the position unchanged.)"
+    },
+    {
+      "symbol": "MPC",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Neutral composite below 0.5 makes it a lower priority in a risk\u2011off market."
+    },
+    {
+      "symbol": "VEEV",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: leader, target 12.5% of equity (PM said BUY: High composite, strong trend and momentum merit adding to the position.)"
+    },
+    {
+      "symbol": "TMO",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said TRIM: Composite just under 0.5 and fading momentum suggest reducing exposure.)"
+    },
+    {
+      "symbol": "V",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Not part of the allowed bounce basket despite strong metrics, so we stay flat."
+    },
+    {
+      "symbol": "NDSN",
+      "action": "BUY",
+      "conviction": 1.0,
+      "reason": "STRATEGY bounce: bounce basket, target 15.0% of equity (PM said SELL: Weak composite and negative trend warrant exiting the position.)"
+    },
+    {
+      "symbol": "SCCO",
+      "action": "HOLD",
+      "conviction": 0.0,
+      "reason": "Weak composite and no existing position mean no action is taken."
+    }
+  ],
+  "summary": {
+    "buys": 0,
+    "sells": 0,
+    "shorts": 0,
+    "covers": 0,
+    "buy_value": 0,
+    "sell_value": 0
+  },
+  "traded_today": {
+    "bought": [
+      "HPE",
+      "NDSN",
+      "PLTR",
+      "TMO"
+    ],
+    "sold": [
+      "MPC",
+      "RVTY",
+      "TEAM",
+      "V",
+      "VEEV"
+    ]
+  },
+  "built_by": "risk_manager_agent"
+}

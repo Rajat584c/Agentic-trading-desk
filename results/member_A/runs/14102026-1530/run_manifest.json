@@ -1,0 +1,172 @@
+{
+  "run_id": "14102026-1530",
+  "member": "A",
+  "experiment_id": "E1",
+  "started_et": "2026-10-14T15:30:00-04:00",
+  "started_ist": "2026-10-15T01:00:00+05:30",
+  "symbols": [
+    "PLTR",
+    "HPE",
+    "LITE",
+    "RVTY",
+    "MSFT",
+    "TEAM",
+    "MPC",
+    "VEEV",
+    "TMO",
+    "V",
+    "NDSN",
+    "SCCO"
+  ],
+  "settings": {
+    "experiment_id": "E1",
+    "weights": {
+      "trend": 0.25,
+      "momentum": 0.25,
+      "volume": 0.15,
+      "volatility": 0.15,
+      "statistics": 0.2
+    },
+    "enabled_indicators": [
+      "ema_alignment",
+      "adx_direction",
+      "dist_ema50",
+      "rsi",
+      "macd_hist",
+      "roc10",
+      "tsi",
+      "cmf",
+      "obv_slope",
+      "mfi",
+      "bb_pctb",
+      "natr",
+      "bb_expansion",
+      "zscore20",
+      "risk_adj_mom60"
+    ],
+    "thresholds": {
+      "buy": {
+        "bull": 0.3,
+        "neutral": 0.35,
+        "bear": 0.5
+      },
+      "sell": -0.2
+    },
+    "regime_multipliers": {
+      "bull": 1.2,
+      "neutral": 1.0,
+      "bear": 0.6
+    },
+    "risk": {
+      "base_weight": {
+        "high_beta": 0.1,
+        "general": 0.075
+      },
+      "max_position_pct": 0.15,
+      "min_cash_pct": 0.02,
+      "min_trade_value": 500,
+      "stop_atr_mult": 2.0,
+      "take_profit_atr_mult": 4.0,
+      "earnings_days_cut": 1,
+      "earnings_size_mult": 0.5,
+      "hard_stop_loss_pct": -0.08,
+      "force_exit_score": -0.3,
+      "trim_fraction": 0.5,
+      "min_buy_composite": 0.0
+    },
+    "llm_profiles": {
+      "analyst": {
+        "provider": "ollama",
+        "model": "llama3.1:8b",
+        "temperature": 0.2
+      },
+      "decision": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.1
+      },
+      "operator": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "temperature": 0.0
+      }
+    },
+    "llm_agents": {
+      "regime_analyst": "analyst",
+      "technical_analyst": "analyst",
+      "sentiment_analyst": "analyst",
+      "portfolio_manager": "decision",
+      "risk_manager": "decision",
+      "execution_trader": "operator"
+    },
+    "crew": {
+      "analysts_parallel": true,
+      "analyst_tools": false,
+      "planning": false,
+      "verbose": false
+    },
+    "dry_run": false,
+    "require_approval": false,
+    "broker_mode": "alpaca"
+  },
+  "status": "ok",
+  "fallbacks": [],
+  "warnings": [],
+  "session": "regular",
+  "mcp_tools": [
+    "build_order_plan",
+    "compute_scores",
+    "ensure_stop_losses",
+    "get_account_and_positions",
+    "get_bars_batch",
+    "get_earnings_flags",
+    "get_indicator_detail",
+    "get_market_regime",
+    "get_news_sentiment",
+    "get_portfolio_history",
+    "submit_orders"
+  ],
+  "regime": "neutral",
+  "llms": {
+    "regime_analyst": "ollama:llama3.1:8b",
+    "technical_analyst": "ollama:llama3.1:8b",
+    "sentiment_analyst": "ollama:llama3.1:8b",
+    "portfolio_manager": "groq:openai/gpt-oss-120b",
+    "risk_manager": "groq:openai/gpt-oss-120b",
+    "execution_trader": "groq:openai/gpt-oss-20b"
+  },
+  "token_usage": {
+    "total_tokens": 32797,
+    "prompt_tokens": 23526,
+    "cached_prompt_tokens": 42,
+    "completion_tokens": 9271,
+    "reasoning_tokens": 4584,
+    "cache_creation_tokens": 0,
+    "successful_requests": 18
+  },
+  "stops": {
+    "stops_placed": [],
+    "count": 0
+  },
+  "logs": [
+    "technicalAnalyst14102026-15:30.md",
+    "regimeAnalyst14102026-15:30.md",
+    "sentimentAnalyst14102026-15:31.md",
+    "portfolioManager14102026-15:31.md",
+    "riskManager14102026-15:31.md",
+    "executionTrader14102026-15:31.md"
+  ],
+  "pm_decided_by": "portfolio_manager_agent",
+  "pm_issues": [],
+  "plan_status": "submitted",
+  "plan_summary": {
+    "buys": 1,
+    "sells": 0,
+    "buy_value": 6639.86,
+    "sell_value": 0
+  },
+  "plan_built_by": "risk_manager_agent",
+  "crew_completed": true,
+  "ended_et": "2026-10-14T15:31:41-04:00",
+  "duration_s": 100.7
+}

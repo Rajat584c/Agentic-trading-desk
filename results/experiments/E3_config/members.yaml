@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------
+# One block per group member. Each member trades a separate Alpaca
+# paper account with their own keys (set in .env).
+# 'overrides' lets one member run a different experiment config
+# in the same window, e.g. different weights or LLM.
+# ---------------------------------------------------------------
+
+A:
+  name: Member A
+  alpaca_key_env: ALPACA_KEY_A
+  alpaca_secret_env: ALPACA_SECRET_A
+  high_beta: [PLTR, HPE, LITE, RVTY]
+  general: [MSFT, TEAM, MPC, VEEV, TMO, V, NDSN, SCCO]
+  overrides:                 # E3 (23 to 27 Oct): bounce basket after the 22 Oct crash + leaders
+    strategy:
+      mode: bounce
+      basket: [HPE, NDSN, PLTR, TMO]   # hardest hit on 22 Oct, still above the 200-day average
+      leaders: [TEAM, VEEV, RVTY]      # strongest holdings (V left out: earnings due 27 Oct)
+      basket_weight: 0.15
+      leader_weight: 0.125
+    risk:
+      max_stop_pct: 0.04
+      force_exit_score: -1.01          # bounce names have weak scores by design; stops protect instead
+
+B:
+  name: Member B
+  alpaca_key_env: ALPACA_KEY_B
+  alpaca_secret_env: ALPACA_SECRET_B
+  high_beta: [AMD, ANET, ZBRA, CRL]
+  general: [SNOW, NTAP, VLO, NTRA, MTD, RGA, EXPD, SN]
+  overrides:                 # E3 (23 to 27 Oct): bounce basket after the 22 Oct crash + leaders
+    strategy:
+      mode: bounce
+      basket: [AMD, ANET, NTRA, SNOW]
+      leaders: [SN, CRL, RGA]
+      basket_weight: 0.15
+      leader_weight: 0.125
+    risk:
+      max_stop_pct: 0.04
+      force_exit_score: -1.01
+
+C:
+  name: Member C
+  alpaca_key_env: ALPACA_KEY_C
+  alpaca_secret_env: ALPACA_SECRET_C
+  high_beta: [DELL, KEYS, FCX, EMR]
+  general: [ZS, CRWD, XOM, PSX, A, ABBV, MCK, MET]
+  overrides:                 # E3 (23 to 27 Oct): bounce basket after the 22 Oct crash + leaders
+    strategy:
+      mode: bounce
+      basket: [DELL, A, PSX, EMR]
+      leaders: [ZS, MCK, MET]
+      basket_weight: 0.15
+      leader_weight: 0.125
+    risk:
+      max_stop_pct: 0.04
+      force_exit_score: -1.01

@@ -1,0 +1,162 @@
+{
+  "plan_id": "B-14102026-1341",
+  "run_id": "14102026-1341",
+  "member": "B",
+  "experiment_id": "E1",
+  "created_at_et": "2026-10-14T13:42:53-04:00",
+  "status": "submitted",
+  "regime": "bull",
+  "size_multiplier": 1.2,
+  "equity": 98645.5,
+  "cash": 23160.53,
+  "orders": [
+    {
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": 14,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "high_beta",
+      "est_price": 571.49,
+      "est_value": 8000.86,
+      "conviction": 0.8,
+      "composite": -0.04,
+      "sentiment": "positive",
+      "reason": "Negative composite and weak trend with a 5% loss, so exit to cut the loser.",
+      "client_order_id": "B-14102026-1341-AMD-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "3576f25d-1e74-4f14-830e-3438c66c21f8"
+    },
+    {
+      "symbol": "SNOW",
+      "side": "sell",
+      "qty": 20,
+      "action": "SELL",
+      "order_kind": "close",
+      "stock_type": "general",
+      "est_price": 339.77,
+      "est_value": 6795.4,
+      "conviction": 0.8,
+      "composite": 0.257,
+      "sentiment": "no news",
+      "reason": "Weak composite and losing 5% loss, exit to preserve capital.",
+      "client_order_id": "B-14102026-1341-SNOW-sell",
+      "status": "pending_new",
+      "stop_loss": null,
+      "take_profit": null,
+      "rule_notes": [],
+      "broker_order_id": "e8d108d0-fee9-4727-9c41-df96ed9703ab"
+    },
+    {
+      "symbol": "NTRA",
+      "side": "buy",
+      "qty": 15,
+      "action": "BUY",
+      "order_kind": "bracket",
+      "stock_type": "general",
+      "est_price": 398.7,
+      "est_value": 5980.5,
+      "conviction": 0.4,
+      "composite": 0.349,
+      "sentiment": "no news",
+      "reason": "Positive composite above 0.3 with room for upside, add modest exposure.",
+      "client_order_id": "B-14102026-1341-NTRA-buy",
+      "status": "pending_new",
+      "stop_loss": 369.45,
+      "take_profit": 457.2,
+      "rule_notes": [
+        "regime x1.2"
+      ],
+      "broker_order_id": "6bb584d7-7718-463f-be3c-41023225ea14"
+    }
+  ],
+  "skipped": [],
+  "risk_notes": [],
+  "decisions": [
+    {
+      "symbol": "AMD",
+      "action": "SELL",
+      "conviction": 0.8,
+      "reason": "Negative composite and weak trend with a 5% loss, so exit to cut the loser."
+    },
+    {
+      "symbol": "ANET",
+      "action": "HOLD",
+      "conviction": 0.3,
+      "reason": "Composite -0.12 and weak momentum, no position to add, so hold."
+    },
+    {
+      "symbol": "ZBRA",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Strong composite and positive trend, let the winner run."
+    },
+    {
+      "symbol": "CRL",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Positive composite and trend despite modest overbought, maintain position."
+    },
+    {
+      "symbol": "SNOW",
+      "action": "SELL",
+      "conviction": 0.8,
+      "reason": "Weak composite and losing 5% loss, exit to preserve capital."
+    },
+    {
+      "symbol": "NTAP",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Composite 0.60 and positive trend outweigh short\u2011term dip, keep position."
+    },
+    {
+      "symbol": "VLO",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Highest composite but earnings upcoming, hold until results."
+    },
+    {
+      "symbol": "NTRA",
+      "action": "BUY",
+      "conviction": 0.4,
+      "reason": "Positive composite above 0.3 with room for upside, add modest exposure."
+    },
+    {
+      "symbol": "MTD",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Strong composite but earnings caution, hold current stake."
+    },
+    {
+      "symbol": "RGA",
+      "action": "HOLD",
+      "conviction": 0.7,
+      "reason": "Strong composite and trend, continue holding."
+    },
+    {
+      "symbol": "EXPD",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Positive composite and trend, maintain position."
+    },
+    {
+      "symbol": "SN",
+      "action": "HOLD",
+      "conviction": 0.6,
+      "reason": "Positive composite and trend, keep position."
+    }
+  ],
+  "summary": {
+    "buys": 1,
+    "sells": 2,
+    "buy_value": 5980.5,
+    "sell_value": 14796.26
+  },
+  "built_by": "risk_manager_agent",
+  "submitted_at_et": "2026-10-14T13:42:59-04:00",
+  "session": "regular",
+  "approved_by": "auto"
+}

@@ -1,0 +1,228 @@
+{
+  "run_id": "13102026-1230",
+  "member": "A",
+  "experiment_id": "E1",
+  "started_et": "2026-10-13T12:30:00-04:00",
+  "started_ist": "2026-10-13T22:00:00+05:30",
+  "symbols": [
+    "PLTR",
+    "HPE",
+    "LITE",
+    "RVTY",
+    "MSFT",
+    "TEAM",
+    "MPC",
+    "VEEV",
+    "TMO",
+    "V",
+    "NDSN",
+    "SCCO"
+  ],
+  "settings": {
+    "experiment_id": "E1",
+    "weights": {
+      "trend": 0.25,
+      "momentum": 0.25,
+      "volume": 0.15,
+      "volatility": 0.15,
+      "statistics": 0.2
+    },
+    "enabled_indicators": [
+      "ema_alignment",
+      "adx_direction",
+      "dist_ema50",
+      "rsi",
+      "macd_hist",
+      "roc10",
+      "tsi",
+      "cmf",
+      "obv_slope",
+      "mfi",
+      "bb_pctb",
+      "natr",
+      "bb_expansion",
+      "zscore20",
+      "risk_adj_mom60"
+    ],
+    "thresholds": {
+      "buy": {
+        "bull": 0.3,
+        "neutral": 0.35,
+        "bear": 0.5
+      },
+      "sell": -0.2
+    },
+    "regime_multipliers": {
+      "bull": 1.2,
+      "neutral": 1.0,
+      "bear": 0.6
+    },
+    "risk": {
+      "base_weight": {
+        "high_beta": 0.1,
+        "general": 0.075
+      },
+      "max_position_pct": 0.15,
+      "min_cash_pct": 0.02,
+      "min_trade_value": 500,
+      "stop_atr_mult": 2.0,
+      "take_profit_atr_mult": 4.0,
+      "earnings_days_cut": 1,
+      "earnings_size_mult": 0.5,
+      "hard_stop_loss_pct": -0.08,
+      "force_exit_score": -0.3,
+      "trim_fraction": 0.5,
+      "min_buy_composite": 0.0
+    },
+    "llm_profiles": {
+      "analyst": {
+        "provider": "ollama",
+        "model": "llama3.1:8b",
+        "temperature": 0.2
+      },
+      "decision": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.1
+      },
+      "operator": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "temperature": 0.0
+      }
+    },
+    "llm_agents": {
+      "regime_analyst": "analyst",
+      "technical_analyst": "analyst",
+      "sentiment_analyst": "analyst",
+      "portfolio_manager": "decision",
+      "risk_manager": "decision",
+      "execution_trader": "operator"
+    },
+    "crew": {
+      "analysts_parallel": true,
+      "analyst_tools": false,
+      "planning": false,
+      "verbose": false
+    },
+    "dry_run": false,
+    "require_approval": false,
+    "broker_mode": "alpaca"
+  },
+  "status": "ok",
+  "fallbacks": [],
+  "warnings": [],
+  "session": "regular",
+  "mcp_tools": [
+    "build_order_plan",
+    "compute_scores",
+    "ensure_stop_losses",
+    "get_account_and_positions",
+    "get_bars_batch",
+    "get_earnings_flags",
+    "get_indicator_detail",
+    "get_market_regime",
+    "get_news_sentiment",
+    "get_portfolio_history",
+    "submit_orders"
+  ],
+  "regime": "bull",
+  "llms": {
+    "regime_analyst": "ollama:llama3.1:8b",
+    "technical_analyst": "ollama:llama3.1:8b",
+    "sentiment_analyst": "ollama:llama3.1:8b",
+    "portfolio_manager": "groq:openai/gpt-oss-120b",
+    "risk_manager": "groq:openai/gpt-oss-120b",
+    "execution_trader": "groq:openai/gpt-oss-20b"
+  },
+  "token_usage": {
+    "total_tokens": 34500,
+    "prompt_tokens": 25624,
+    "cached_prompt_tokens": 42,
+    "completion_tokens": 8876,
+    "reasoning_tokens": 2869,
+    "cache_creation_tokens": 0,
+    "successful_requests": 18
+  },
+  "stops": {
+    "stops_placed": [
+      {
+        "symbol": "HPE",
+        "qty": 130,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"130\",\"held_for_orders\":\"130\",\"message\":\"insufficient qty available for order (requested: 130, availab"
+      },
+      {
+        "symbol": "MPC",
+        "qty": 18,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"18\",\"held_for_orders\":\"18\",\"message\":\"insufficient qty available for order (requested: 18, available:"
+      },
+      {
+        "symbol": "MSFT",
+        "qty": 13,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"13\",\"held_for_orders\":\"13\",\"message\":\"insufficient qty available for order (requested: 13, available:"
+      },
+      {
+        "symbol": "NDSN",
+        "qty": 19,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"19\",\"held_for_orders\":\"19\",\"message\":\"insufficient qty available for order (requested: 19, available:"
+      },
+      {
+        "symbol": "PLTR",
+        "qty": 51,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"51\",\"held_for_orders\":\"51\",\"message\":\"insufficient qty available for order (requested: 51, available:"
+      },
+      {
+        "symbol": "RVTY",
+        "qty": 61,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"61\",\"held_for_orders\":\"61\",\"message\":\"insufficient qty available for order (requested: 61, available:"
+      },
+      {
+        "symbol": "SCCO",
+        "qty": 30,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"30\",\"held_for_orders\":\"30\",\"message\":\"insufficient qty available for order (requested: 30, available:"
+      },
+      {
+        "symbol": "TEAM",
+        "qty": 36,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"36\",\"held_for_orders\":\"36\",\"message\":\"insufficient qty available for order (requested: 36, available:"
+      },
+      {
+        "symbol": "TMO",
+        "qty": 9,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"9\",\"held_for_orders\":\"9\",\"message\":\"insufficient qty available for order (requested: 9, available: 0)"
+      },
+      {
+        "symbol": "V",
+        "qty": 18,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"18\",\"held_for_orders\":\"18\",\"message\":\"insufficient qty available for order (requested: 18, available:"
+      },
+      {
+        "symbol": "VEEV",
+        "qty": 26,
+        "error": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"26\",\"held_for_orders\":\"26\",\"message\":\"insufficient qty available for order (requested: 26, available:"
+      }
+    ],
+    "count": 11
+  },
+  "logs": [
+    "technicalAnalyst13102026-12:30.md",
+    "regimeAnalyst13102026-12:30.md",
+    "sentimentAnalyst13102026-12:31.md",
+    "portfolioManager13102026-12:31.md",
+    "riskManager13102026-12:31.md",
+    "executionTrader13102026-12:31.md"
+  ],
+  "pm_decided_by": "portfolio_manager_agent",
+  "pm_issues": [],
+  "plan_status": "submitted",
+  "plan_summary": {
+    "buys": 11,
+    "sells": 0,
+    "buy_value": 85575.08,
+    "sell_value": 0
+  },
+  "plan_built_by": "risk_manager_agent",
+  "crew_completed": true,
+  "ended_et": "2026-10-13T12:31:48-04:00",
+  "duration_s": 108.3
+}

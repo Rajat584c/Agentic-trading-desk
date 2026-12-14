@@ -1,0 +1,382 @@
+{
+  "source": "agent+rules",
+  "evidence": {
+    "member": "B",
+    "as_of": "2026-10-26",
+    "lookback_days": 10,
+    "totals": {
+      "closed_trades": 57,
+      "wins": 18,
+      "realised_pnl": -2661.0,
+      "early_sells": 12,
+      "flip_flops": 1,
+      "stop_outs_recent": 2
+    },
+    "per_symbol": [
+      {
+        "symbol": "AMD",
+        "trips": 3,
+        "wins": 0,
+        "losses": 3,
+        "pnl": -486.31,
+        "worst_pct": -4.99,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "ANET",
+        "trips": 2,
+        "wins": 1,
+        "losses": 1,
+        "pnl": -23.64,
+        "worst_pct": -0.51,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "ZBRA",
+        "trips": 9,
+        "wins": 1,
+        "losses": 8,
+        "pnl": -494.57,
+        "worst_pct": -4.29,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 2,
+        "missed_pct": [
+          4.7,
+          2.3
+        ],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "CRL",
+        "trips": 7,
+        "wins": 4,
+        "losses": 3,
+        "pnl": 311.02,
+        "worst_pct": -1.92,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 4,
+        "missed_pct": [
+          17.2,
+          14.8,
+          11.5,
+          3.8
+        ],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "SNOW",
+        "trips": 3,
+        "wins": 0,
+        "losses": 3,
+        "pnl": -580.03,
+        "worst_pct": -5.13,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "NTAP",
+        "trips": 3,
+        "wins": 0,
+        "losses": 3,
+        "pnl": -1127.46,
+        "worst_pct": -9.13,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 2,
+        "missed_pct": [
+          8.6,
+          8.6
+        ],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "VLO",
+        "trips": 11,
+        "wins": 1,
+        "losses": 10,
+        "pnl": -222.98,
+        "worst_pct": -5.07,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 1
+      },
+      {
+        "symbol": "NTRA",
+        "trips": 2,
+        "wins": 0,
+        "losses": 2,
+        "pnl": -359.1,
+        "worst_pct": -4.67,
+        "stop_outs_recent": 1,
+        "last_stop": "2026-10-22",
+        "early_sells": 1,
+        "missed_pct": [
+          2.7
+        ],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "MTD",
+        "trips": 10,
+        "wins": 6,
+        "losses": 4,
+        "pnl": 182.76,
+        "worst_pct": -1.94,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 2,
+        "missed_pct": [
+          2.6,
+          2.4
+        ],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "RGA",
+        "trips": 5,
+        "wins": 4,
+        "losses": 1,
+        "pnl": 114.54,
+        "worst_pct": -2.33,
+        "stop_outs_recent": 1,
+        "last_stop": "2026-10-23",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "EXPD",
+        "trips": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl": -11.9,
+        "worst_pct": -0.18,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 0,
+        "missed_pct": [],
+        "flip_flops": 0
+      },
+      {
+        "symbol": "SN",
+        "trips": 1,
+        "wins": 1,
+        "losses": 0,
+        "pnl": 36.67,
+        "worst_pct": 0.0,
+        "stop_outs_recent": 0,
+        "last_stop": "",
+        "early_sells": 1,
+        "missed_pct": [
+          4.2
+        ],
+        "flip_flops": 0
+      }
+    ],
+    "rule_flags": {
+      "avoid": [
+        "AMD",
+        "ZBRA",
+        "SNOW",
+        "NTAP",
+        "NTRA"
+      ],
+      "caution": [
+        "VLO",
+        "RGA"
+      ],
+      "hold": [
+        "CRL",
+        "SN"
+      ],
+      "why": {
+        "AMD": "AVOID: lost money in 3 of 3 closed trades ($-486)",
+        "ZBRA": "AVOID: lost money in 8 of 9 closed trades ($-495)",
+        "CRL": "HOLD: sold early 4 time(s), price rose up to 17.2% afterwards",
+        "SNOW": "AVOID: lost money in 3 of 3 closed trades ($-580)",
+        "NTAP": "AVOID: lost money in 3 of 3 closed trades ($-1,127)",
+        "VLO": "CAUTION: losing record (1 wins, 10 losses, $-223)",
+        "NTRA": "AVOID: lost money in 2 of 2 closed trades ($-359)",
+        "RGA": "CAUTION: stopped out on 2026-10-23",
+        "SN": "HOLD: sold early 1 time(s), price rose up to 4.2% afterwards"
+      }
+    },
+    "rule_lessons": [
+      "We sold or trimmed 12 positions in the last 10 days that then rose 2.0% or more: protect winners instead of trimming them.",
+      "1 same-day buy-and-sell flips in the last 10 days: they only cost spread.",
+      "Repeated losers for us: AMD, ZBRA, SNOW, NTAP, NTRA. No new money until their record improves.",
+      "2 stop-outs in the last week: re-enter those names only at smaller size."
+    ],
+    "group_results": {
+      "A": [
+        {
+          "experiment": "E1",
+          "start": "2026-10-13",
+          "end": "2026-10-16",
+          "start_equity": 100000.0,
+          "end_equity": 97803.68,
+          "return_pct": -2.2
+        },
+        {
+          "experiment": "E2a",
+          "start": "2026-10-19",
+          "end": "2026-10-22",
+          "start_equity": 97803.68,
+          "end_equity": 99437.4,
+          "return_pct": 1.67
+        },
+        {
+          "experiment": "E3",
+          "start": "2026-10-23",
+          "end": "2026-10-23",
+          "start_equity": 99437.4,
+          "end_equity": 99983.69,
+          "return_pct": 0.55
+        }
+      ],
+      "B": [
+        {
+          "experiment": "E1",
+          "start": "2026-10-13",
+          "end": "2026-10-16",
+          "start_equity": 100000.0,
+          "end_equity": 97636.69,
+          "return_pct": -2.36
+        },
+        {
+          "experiment": "E2b",
+          "start": "2026-10-19",
+          "end": "2026-10-22",
+          "start_equity": 97636.69,
+          "end_equity": 98242.47,
+          "return_pct": 0.62
+        },
+        {
+          "experiment": "E3",
+          "start": "2026-10-23",
+          "end": "2026-10-23",
+          "start_equity": 98242.47,
+          "end_equity": 97966.49,
+          "return_pct": -0.28
+        }
+      ],
+      "C": [
+        {
+          "experiment": "E1",
+          "start": "2026-10-13",
+          "end": "2026-10-16",
+          "start_equity": 100000.0,
+          "end_equity": 99056.72,
+          "return_pct": -0.94
+        },
+        {
+          "experiment": "E2c",
+          "start": "2026-10-19",
+          "end": "2026-10-22",
+          "start_equity": 99056.72,
+          "end_equity": 98858.06,
+          "return_pct": -0.2
+        },
+        {
+          "experiment": "E3",
+          "start": "2026-10-23",
+          "end": "2026-10-23",
+          "start_equity": 98858.06,
+          "end_equity": 98829.3,
+          "return_pct": -0.03
+        }
+      ]
+    },
+    "memory": [
+      {
+        "run_id": "26102026-1151",
+        "at_et": "2026-10-26T12:06:44-04:00",
+        "source": "agent+rules",
+        "lessons": [
+          "NTAP had 3 closed trades, all losses totaling $-1,127, and 2 early sells that missed up to +8.7% gains \u2013 avoid adding more capital.",
+          "CRL recorded 4 early exits where the price later rose up to 17.7%, despite 4 wins \u2013 keep existing shares but stop adding new ones.",
+          "VLO\u2019s 11 closed trades produced only 1 win and a net loss of $-223, indicating a 10\u2011loss record \u2013 limit new buys to half size.",
+          "RGA experienced a stop\u2011out on 2026\u201110\u201123 after 5 trades with 4 winners, showing even strong setups can be cut \u2013 treat fresh entries cautiously."
+        ],
+        "avoid": [
+          "AMD",
+          "NTAP",
+          "NTRA",
+          "SNOW",
+          "ZBRA"
+        ],
+        "caution": [
+          "RGA",
+          "VLO"
+        ],
+        "hold": [
+          "CRL",
+          "SN"
+        ]
+      }
+    ]
+  },
+  "agent": {
+    "lessons": [
+      "1. NTAP\u2019s three consecutive losses and two early exits that missed up to +8.6% gains confirm it should be excluded from future allocations.",
+      "2. VLO\u2019s 10 losses out of 11 trades and a net $\u2011223 loss indicate any new VLO exposure should be cut to half the usual size.",
+      "3. CRL\u2019s four premature sales, each followed by price jumps up to 17.2%, suggest we keep current CRL shares but stop adding new ones.",
+      "4. RGA\u2019s recent stop\u2011out on 2026\u201110\u201123 despite a 4\u2011win record means fresh RGA entries should be approached with extra caution."
+    ],
+    "avoid_symbols": [
+      "NTAP",
+      "SNOW",
+      "ZBRA",
+      "AMD",
+      "NTRA"
+    ],
+    "caution_symbols": [
+      "VLO",
+      "RGA"
+    ],
+    "hold_symbols": [
+      "SN",
+      "CRL"
+    ],
+    "message_to_risk_manager": "Avoid new capital in NTAP, SNOW, ZBRA, AMD, and NTRA; halve exposure to VLO and RGA; keep existing CRL and SN positions but stop adding more."
+  },
+  "lessons": [
+    "1. NTAP\u2019s three consecutive losses and two early exits that missed up to +8.6% gains confirm it should be excluded from future allocations.",
+    "2. VLO\u2019s 10 losses out of 11 trades and a net $\u2011223 loss indicate any new VLO exposure should be cut to half the usual size.",
+    "3. CRL\u2019s four premature sales, each followed by price jumps up to 17.2%, suggest we keep current CRL shares but stop adding new ones.",
+    "4. RGA\u2019s recent stop\u2011out on 2026\u201110\u201123 despite a 4\u2011win record means fresh RGA entries should be approached with extra caution."
+  ],
+  "final": {
+    "avoid": [
+      "AMD",
+      "NTAP",
+      "NTRA",
+      "SNOW",
+      "ZBRA"
+    ],
+    "caution": [
+      "RGA",
+      "VLO"
+    ],
+    "hold": [
+      "CRL",
+      "SN"
+    ]
+  },
+  "message_to_risk_manager": "Avoid new capital in NTAP, SNOW, ZBRA, AMD, and NTRA; halve exposure to VLO and RGA; keep existing CRL and SN positions but stop adding more."
+}
